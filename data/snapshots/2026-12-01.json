@@ -1,0 +1,1140 @@
+{
+  "capturedAt": "2026-12-01T17:02:45.427Z",
+  "captureDate": "2026-12-01",
+  "origin": "TPE",
+  "tripLength": 7,
+  "requestedCurrency": "TWD",
+  "note": "TalorData 價格實測回 USD；requestedCurrency 僅記錄請求值，實際幣別見各 source.currency。",
+  "routes": [
+    {
+      "destination": "NRT",
+      "city": "東京成田",
+      "region": "日本",
+      "queries": [
+        {
+          "leadDays": 30,
+          "outboundDate": "2026-12-31",
+          "returnDate": "2027-01-07",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 25,
+              "minPrice": 256,
+              "cheapest": {
+                "price": 256,
+                "airline": "Peach Aviation",
+                "direct": true,
+                "stops": 0
+              },
+              "top": [
+                {
+                  "price": 256,
+                  "priceRaw": "$256",
+                  "airline": "Peach Aviation",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 2:45"
+                },
+                {
+                  "price": 256,
+                  "priceRaw": "$256",
+                  "airline": "Peach Aviation",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 17:15"
+                },
+                {
+                  "price": 268,
+                  "priceRaw": "$268",
+                  "airline": "Peach Aviation",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 10:40"
+                },
+                {
+                  "price": 272,
+                  "priceRaw": "$272",
+                  "airline": "Scoot",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 14:25"
+                },
+                {
+                  "price": 279,
+                  "priceRaw": "$279",
+                  "airline": "Tigerair Taiwan",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 6:35"
+                }
+              ],
+              "attempts": 1
+            }
+          }
+        },
+        {
+          "leadDays": 60,
+          "outboundDate": "2027-01-30",
+          "returnDate": "2027-02-06",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 23,
+              "minPrice": 460,
+              "cheapest": {
+                "price": 460,
+                "airline": "Scoot",
+                "direct": true,
+                "stops": 0
+              },
+              "top": [
+                {
+                  "price": 460,
+                  "priceRaw": "$460",
+                  "airline": "Scoot",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 6:50"
+                },
+                {
+                  "price": 460,
+                  "priceRaw": "$460",
+                  "airline": "Scoot",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 14:25"
+                },
+                {
+                  "price": 463,
+                  "priceRaw": "$463",
+                  "airline": "Jetstar",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 12:50"
+                },
+                {
+                  "price": 463,
+                  "priceRaw": "$463",
+                  "airline": "Jetstar",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 16:45"
+                },
+                {
+                  "price": 470,
+                  "priceRaw": "$470",
+                  "airline": "Peach Aviation",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 2:25"
+                }
+              ],
+              "attempts": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "destination": "ICN",
+      "city": "首爾仁川",
+      "region": "韓國",
+      "queries": [
+        {
+          "leadDays": 30,
+          "outboundDate": "2026-12-31",
+          "returnDate": "2027-01-07",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 12,
+              "minPrice": 252,
+              "cheapest": {
+                "price": 252,
+                "airline": "Tigerair Taiwan",
+                "direct": true,
+                "stops": 0
+              },
+              "top": [
+                {
+                  "price": 252,
+                  "priceRaw": "$252",
+                  "airline": "Tigerair Taiwan",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 20:00"
+                },
+                {
+                  "price": 287,
+                  "priceRaw": "$287",
+                  "airline": "Scoot",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 18:10"
+                },
+                {
+                  "price": 389,
+                  "priceRaw": "$389",
+                  "airline": "EVA Air",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 15:15"
+                },
+                {
+                  "price": 409,
+                  "priceRaw": "$409",
+                  "airline": "China Airlines",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 15:40"
+                },
+                {
+                  "price": 458,
+                  "priceRaw": "$458",
+                  "airline": "Jin Air",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 12:40"
+                }
+              ],
+              "attempts": 2
+            }
+          }
+        },
+        {
+          "leadDays": 60,
+          "outboundDate": "2027-01-30",
+          "returnDate": "2027-02-06",
+          "sources": {
+            "talordata": {
+              "ok": false,
+              "error": "code 300: error, not search（重試 4 次）",
+              "attempts": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "destination": "KIX",
+      "city": "大阪關西",
+      "region": "日本",
+      "queries": [
+        {
+          "leadDays": 30,
+          "outboundDate": "2026-12-31",
+          "returnDate": "2027-01-07",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 19,
+              "minPrice": 232,
+              "cheapest": {
+                "price": 232,
+                "airline": "Peach Aviation",
+                "direct": true,
+                "stops": 0
+              },
+              "top": [
+                {
+                  "price": 232,
+                  "priceRaw": "$232",
+                  "airline": "Peach Aviation",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 18:50"
+                },
+                {
+                  "price": 246,
+                  "priceRaw": "$246",
+                  "airline": "Jetstar",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 18:15"
+                },
+                {
+                  "price": 246,
+                  "priceRaw": "$246",
+                  "airline": "Jetstar",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 2:30"
+                },
+                {
+                  "price": 248,
+                  "priceRaw": "$248",
+                  "airline": "Thai Lion Air",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 9:00"
+                },
+                {
+                  "price": 250,
+                  "priceRaw": "$250",
+                  "airline": "Peach Aviation",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 2:00"
+                }
+              ],
+              "attempts": 1
+            }
+          }
+        },
+        {
+          "leadDays": 60,
+          "outboundDate": "2027-01-30",
+          "returnDate": "2027-02-06",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 20,
+              "minPrice": 359,
+              "cheapest": {
+                "price": 359,
+                "airline": "Peach Aviation",
+                "direct": true,
+                "stops": 0
+              },
+              "top": [
+                {
+                  "price": 359,
+                  "priceRaw": "$359",
+                  "airline": "Peach Aviation",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 18:50"
+                },
+                {
+                  "price": 391,
+                  "priceRaw": "$391",
+                  "airline": "Jetstar",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 18:15"
+                },
+                {
+                  "price": 414,
+                  "priceRaw": "$414",
+                  "airline": "Peach Aviation",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 2:00"
+                },
+                {
+                  "price": 438,
+                  "priceRaw": "$438",
+                  "airline": "Peach Aviation",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 9:40"
+                },
+                {
+                  "price": 438,
+                  "priceRaw": "$438",
+                  "airline": "Peach Aviation",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 13:40"
+                }
+              ],
+              "attempts": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "destination": "OKA",
+      "city": "沖繩那霸",
+      "region": "日本",
+      "queries": [
+        {
+          "leadDays": 30,
+          "outboundDate": "2026-12-31",
+          "returnDate": "2027-01-07",
+          "sources": {
+            "talordata": {
+              "ok": false,
+              "error": "code 300: error, not search（重試 4 次）",
+              "attempts": 4
+            }
+          }
+        },
+        {
+          "leadDays": 60,
+          "outboundDate": "2027-01-30",
+          "returnDate": "2027-02-06",
+          "sources": {
+            "talordata": {
+              "ok": false,
+              "error": "code 300: error, not search（重試 4 次）",
+              "attempts": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "destination": "BKK",
+      "city": "曼谷",
+      "region": "東南亞",
+      "queries": [
+        {
+          "leadDays": 30,
+          "outboundDate": "2026-12-31",
+          "returnDate": "2027-01-07",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 16,
+              "minPrice": 327,
+              "cheapest": {
+                "price": 327,
+                "airline": "China Airlines",
+                "direct": true,
+                "stops": 0
+              },
+              "top": [
+                {
+                  "price": 327,
+                  "priceRaw": "$327",
+                  "airline": "China Airlines",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 13:50"
+                },
+                {
+                  "price": 345,
+                  "priceRaw": "$345",
+                  "airline": "EVA Air",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 22:30"
+                },
+                {
+                  "price": 359,
+                  "priceRaw": "$359",
+                  "airline": "Cathay Pacific / Cathay Pacific",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2026-12-31 22:25"
+                },
+                {
+                  "price": 367,
+                  "priceRaw": "$367",
+                  "airline": "China Airlines",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 22:30"
+                },
+                {
+                  "price": 401,
+                  "priceRaw": "$401",
+                  "airline": "STARLUX Airlines",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 13:25"
+                }
+              ],
+              "attempts": 3
+            }
+          }
+        },
+        {
+          "leadDays": 60,
+          "outboundDate": "2027-01-30",
+          "returnDate": "2027-02-06",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 17,
+              "minPrice": 375,
+              "cheapest": {
+                "price": 375,
+                "airline": "EVA Air",
+                "direct": true,
+                "stops": 0
+              },
+              "top": [
+                {
+                  "price": 375,
+                  "priceRaw": "$375",
+                  "airline": "EVA Air",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 20:45"
+                },
+                {
+                  "price": 375,
+                  "priceRaw": "$375",
+                  "airline": "EVA Air",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 22:30"
+                },
+                {
+                  "price": 394,
+                  "priceRaw": "$394",
+                  "airline": "Cathay Pacific / Cathay Pacific",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2027-1-30 22:25"
+                },
+                {
+                  "price": 421,
+                  "priceRaw": "$421",
+                  "airline": "Scoot / Scoot",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2027-1-30 23:20"
+                },
+                {
+                  "price": 437,
+                  "priceRaw": "$437",
+                  "airline": "THAI",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 18:50"
+                }
+              ],
+              "attempts": 1
+            }
+          }
+        }
+      ]
+    },
+    {
+      "destination": "SIN",
+      "city": "新加坡",
+      "region": "東南亞",
+      "queries": [
+        {
+          "leadDays": 30,
+          "outboundDate": "2026-12-31",
+          "returnDate": "2027-01-07",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 9,
+              "minPrice": 377,
+              "cheapest": {
+                "price": 377,
+                "airline": "Scoot",
+                "direct": true,
+                "stops": 0
+              },
+              "top": [
+                {
+                  "price": 377,
+                  "priceRaw": "$377",
+                  "airline": "Scoot",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 1:50"
+                },
+                {
+                  "price": 440,
+                  "priceRaw": "$440",
+                  "airline": "Scoot",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 0:10"
+                },
+                {
+                  "price": 440,
+                  "priceRaw": "$440",
+                  "airline": "Scoot",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 23:20"
+                },
+                {
+                  "price": 466,
+                  "priceRaw": "$466",
+                  "airline": "Scoot",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 16:15"
+                },
+                {
+                  "price": 506,
+                  "priceRaw": "$506",
+                  "airline": "STARLUX Airlines",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 8:25"
+                }
+              ],
+              "attempts": 2
+            }
+          }
+        },
+        {
+          "leadDays": 60,
+          "outboundDate": "2027-01-30",
+          "returnDate": "2027-02-06",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 13,
+              "minPrice": 413,
+              "cheapest": {
+                "price": 413,
+                "airline": "Scoot",
+                "direct": true,
+                "stops": 0
+              },
+              "top": [
+                {
+                  "price": 413,
+                  "priceRaw": "$413",
+                  "airline": "Scoot",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 23:20"
+                },
+                {
+                  "price": 435,
+                  "priceRaw": "$435",
+                  "airline": "Scoot",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 0:15"
+                },
+                {
+                  "price": 435,
+                  "priceRaw": "$435",
+                  "airline": "Scoot",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 1:50"
+                },
+                {
+                  "price": 436,
+                  "priceRaw": "$436",
+                  "airline": "Cathay Pacific / Cathay Pacific",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2027-1-30 22:25"
+                },
+                {
+                  "price": 444,
+                  "priceRaw": "$444",
+                  "airline": "Scoot",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 16:40"
+                }
+              ],
+              "attempts": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "destination": "CTS",
+      "city": "札幌新千歲",
+      "region": "日本",
+      "queries": [
+        {
+          "leadDays": 30,
+          "outboundDate": "2026-12-31",
+          "returnDate": "2027-01-07",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 9,
+              "minPrice": 369,
+              "cheapest": {
+                "price": 369,
+                "airline": "Thai AirAsia",
+                "direct": true,
+                "stops": 0
+              },
+              "top": [
+                {
+                  "price": 369,
+                  "priceRaw": "$369",
+                  "airline": "Thai AirAsia",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 7:15"
+                },
+                {
+                  "price": 371,
+                  "priceRaw": "$371",
+                  "airline": "Scoot",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 12:15"
+                },
+                {
+                  "price": 407,
+                  "priceRaw": "$407",
+                  "airline": "Tigerair Taiwan",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 6:20"
+                },
+                {
+                  "price": 519,
+                  "priceRaw": "$519",
+                  "airline": "Jetstar / Jetstar",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2026-12-31 18:15"
+                },
+                {
+                  "price": 626,
+                  "priceRaw": "$626",
+                  "airline": "EVA Air",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 6:15"
+                }
+              ],
+              "attempts": 1
+            }
+          }
+        },
+        {
+          "leadDays": 60,
+          "outboundDate": "2027-01-30",
+          "returnDate": "2027-02-06",
+          "sources": {
+            "talordata": {
+              "ok": false,
+              "error": "code 300: error, not search（重試 4 次）",
+              "attempts": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "destination": "FUK",
+      "city": "福岡",
+      "region": "日本",
+      "queries": [
+        {
+          "leadDays": 30,
+          "outboundDate": "2026-12-31",
+          "returnDate": "2027-01-07",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "TWD",
+              "offerCount": 0,
+              "minPrice": null,
+              "cheapest": null,
+              "top": [],
+              "attempts": 1
+            }
+          }
+        },
+        {
+          "leadDays": 60,
+          "outboundDate": "2027-01-30",
+          "returnDate": "2027-02-06",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 9,
+              "minPrice": 499,
+              "cheapest": {
+                "price": 499,
+                "airline": "Cebu Pacific / Cebu Pacific",
+                "direct": false,
+                "stops": 1
+              },
+              "top": [
+                {
+                  "price": 499,
+                  "priceRaw": "$499",
+                  "airline": "Cebu Pacific / Cebu Pacific",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2027-1-30 3:15"
+                },
+                {
+                  "price": 570,
+                  "priceRaw": "$570",
+                  "airline": "Tigerair Taiwan",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 6:45"
+                },
+                {
+                  "price": 576,
+                  "priceRaw": "$576",
+                  "airline": "AirAsia",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 11:55"
+                },
+                {
+                  "price": 739,
+                  "priceRaw": "$739",
+                  "airline": "China Airlines",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 6:50"
+                },
+                {
+                  "price": 786,
+                  "priceRaw": "$786",
+                  "airline": "EVA Air",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 16:25"
+                }
+              ],
+              "attempts": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "destination": "NGO",
+      "city": "名古屋",
+      "region": "日本",
+      "queries": [
+        {
+          "leadDays": 30,
+          "outboundDate": "2026-12-31",
+          "returnDate": "2027-01-07",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 8,
+              "minPrice": 292,
+              "cheapest": {
+                "price": 292,
+                "airline": "Peach Aviation",
+                "direct": true,
+                "stops": 0
+              },
+              "top": [
+                {
+                  "price": 292,
+                  "priceRaw": "$292",
+                  "airline": "Peach Aviation",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 2:55"
+                },
+                {
+                  "price": 358,
+                  "priceRaw": "$358",
+                  "airline": "Tigerair Taiwan",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 15:05"
+                },
+                {
+                  "price": 445,
+                  "priceRaw": "$445",
+                  "airline": "Cathay Pacific",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 12:00"
+                },
+                {
+                  "price": 474,
+                  "priceRaw": "$474",
+                  "airline": "China Airlines",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 17:15"
+                },
+                {
+                  "price": 489,
+                  "priceRaw": "$489",
+                  "airline": "China Airlines",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2026-12-31 7:40"
+                }
+              ],
+              "attempts": 1
+            }
+          }
+        },
+        {
+          "leadDays": 60,
+          "outboundDate": "2027-01-30",
+          "returnDate": "2027-02-06",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 10,
+              "minPrice": 596,
+              "cheapest": {
+                "price": 596,
+                "airline": "Korean Air / Korean Air",
+                "direct": false,
+                "stops": 1
+              },
+              "top": [
+                {
+                  "price": 596,
+                  "priceRaw": "$596",
+                  "airline": "Korean Air / Korean Air",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2027-1-30 19:25"
+                },
+                {
+                  "price": 622,
+                  "priceRaw": "$622",
+                  "airline": "Jin Air / Jin Air",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2027-1-30 12:40"
+                },
+                {
+                  "price": 640,
+                  "priceRaw": "$640",
+                  "airline": "Korean Air / Korean Air",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2027-1-30 19:25"
+                },
+                {
+                  "price": 664,
+                  "priceRaw": "$664",
+                  "airline": "Korean Air / Korean Air",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2027-1-30 12:25"
+                },
+                {
+                  "price": 671,
+                  "priceRaw": "$671",
+                  "airline": "Peach Aviation",
+                  "direct": true,
+                  "stops": 0,
+                  "departAt": "2027-1-30 2:55"
+                }
+              ],
+              "attempts": 3
+            }
+          }
+        }
+      ]
+    },
+    {
+      "destination": "CJU",
+      "city": "濟州",
+      "region": "韓國",
+      "queries": [
+        {
+          "leadDays": 30,
+          "outboundDate": "2026-12-31",
+          "returnDate": "2027-01-07",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "TWD",
+              "offerCount": 0,
+              "minPrice": null,
+              "cheapest": null,
+              "top": [],
+              "attempts": 3
+            }
+          }
+        },
+        {
+          "leadDays": 60,
+          "outboundDate": "2027-01-30",
+          "returnDate": "2027-02-06",
+          "sources": {
+            "talordata": {
+              "ok": false,
+              "error": "code 300: error, not search（重試 4 次）",
+              "attempts": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "destination": "LHR",
+      "city": "倫敦",
+      "region": "歐洲",
+      "queries": [
+        {
+          "leadDays": 30,
+          "outboundDate": "2026-12-31",
+          "returnDate": "2027-01-07",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 11,
+              "minPrice": 1194,
+              "cheapest": {
+                "price": 1194,
+                "airline": "China Airlines / KLM",
+                "direct": false,
+                "stops": 1
+              },
+              "top": [
+                {
+                  "price": 1194,
+                  "priceRaw": "$1,194",
+                  "airline": "China Airlines / KLM",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2026-12-31 22:40"
+                },
+                {
+                  "price": 1327,
+                  "priceRaw": "$1,327",
+                  "airline": "KLM / KLM",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2026-12-31 0:50"
+                },
+                {
+                  "price": 1416,
+                  "priceRaw": "$1,416",
+                  "airline": "Turkish Airlines / Turkish Airlines",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2026-12-31 22:00"
+                },
+                {
+                  "price": 1418,
+                  "priceRaw": "$1,418",
+                  "airline": "Cathay Pacific / Cathay Pacific",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2026-12-31 22:25"
+                },
+                {
+                  "price": 1516,
+                  "priceRaw": "$1,516",
+                  "airline": "Emirates / Emirates",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2026-12-31 23:00"
+                }
+              ],
+              "attempts": 3
+            }
+          }
+        },
+        {
+          "leadDays": 60,
+          "outboundDate": "2027-01-30",
+          "returnDate": "2027-02-06",
+          "sources": {
+            "talordata": {
+              "ok": false,
+              "error": "code 300: error, not search（重試 4 次）",
+              "attempts": 4
+            }
+          }
+        }
+      ]
+    },
+    {
+      "destination": "LAX",
+      "city": "洛杉磯",
+      "region": "北美",
+      "queries": [
+        {
+          "leadDays": 30,
+          "outboundDate": "2026-12-31",
+          "returnDate": "2027-01-07",
+          "sources": {
+            "talordata": {
+              "ok": true,
+              "currency": "USD?",
+              "offerCount": 12,
+              "minPrice": 1304,
+              "cheapest": {
+                "price": 1304,
+                "airline": "Delta / Delta",
+                "direct": false,
+                "stops": 1
+              },
+              "top": [
+                {
+                  "price": 1304,
+                  "priceRaw": "$1,304",
+                  "airline": "Delta / Delta",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2026-12-31 10:55"
+                },
+                {
+                  "price": 1378,
+                  "priceRaw": "$1,378",
+                  "airline": "United / United / United",
+                  "direct": false,
+                  "stops": 2,
+                  "departAt": "2026-12-31 11:10"
+                },
+                {
+                  "price": 1378,
+                  "priceRaw": "$1,378",
+                  "airline": "United / United / United",
+                  "direct": false,
+                  "stops": 2,
+                  "departAt": "2026-12-31 11:10"
+                },
+                {
+                  "price": 1415,
+                  "priceRaw": "$1,415",
+                  "airline": "Jetstar / American",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2026-12-31 2:30"
+                },
+                {
+                  "price": 1431,
+                  "priceRaw": "$1,431",
+                  "airline": "United / United",
+                  "direct": false,
+                  "stops": 1,
+                  "departAt": "2026-12-31 11:10"
+                }
+              ],
+              "attempts": 1
+            }
+          }
+        },
+        {
+          "leadDays": 60,
+          "outboundDate": "2027-01-30",
+          "returnDate": "2027-02-06",
+          "sources": {
+            "talordata": {
+              "ok": false,
+              "error": "code 300: error, not search（重試 4 次）",
+              "attempts": 4
+            }
+          }
+        }
+      ]
+    }
+  ]
+}
