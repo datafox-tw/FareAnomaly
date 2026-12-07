@@ -14,7 +14,7 @@ on:
         default: "talor"
       lead_days:
         description: "出發距今天數（逗號分隔）"
-        default: "30,60"
+        default: "30,60,90"
 
 permissions:
   contents: write # 需要寫入才能 commit 快照
@@ -26,6 +26,7 @@ concurrency:
 jobs:
   fetch:
     runs-on: ubuntu-latest
+    timeout-minutes: 120
     steps:
       - uses: actions/checkout@v4
 
@@ -39,7 +40,7 @@ jobs:
           TALOR_TOKEN: ${{ secrets.TALOR_TOKEN }}
           # 手動觸發可覆寫；排程預設 talor（TP 從 GitHub IP 會 401）。
           ONLY: ${{ github.event.inputs.only || 'talor' }}
-          LEAD_DAYS: ${{ github.event.inputs.lead_days || '30,60' }}
+          LEAD_DAYS: ${{ github.event.inputs.lead_days || '30,60,90' }}
           TRIP_LEN: "7"
           CURRENCY: "twd"
         run: node scripts/fetch-daily.mjs

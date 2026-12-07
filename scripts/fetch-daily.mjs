@@ -9,10 +9,11 @@
 //
 // 環境變數：
 //   TP_TOKEN / TALOR_TOKEN   資料源 token（Actions 走 secrets）
-//   LEAD_DAYS   出發距今天數清單，逗號分隔，預設 "30,60"
+//   LEAD_DAYS   出發距今天數清單，逗號分隔，預設 "30,60,90"
 //   TRIP_LEN    旅程天數（回程=出發+此值），預設 7
 //   CURRENCY    要求幣別，預設 twd（註：TalorData 實測仍回 USD，見研究文件）
 //   ONLY        talor | tp | both（預設 both）
+//   MAX_QUERIES 單日查詢數上限（保護月額度 5000），預設 150
 //   TALOR_RETRY 單次查詢重試次數（指數退避），預設 7
 //   EXTRA_PASSES 全部跑完後對失敗槽位的補抓輪數，預設 2
 
@@ -32,7 +33,7 @@ const ROOT = join(__dirname, "..");
 loadEnvFile(join(ROOT, ".env.local"));
 loadEnvFile(join(ROOT, ".env"));
 
-const LEAD_DAYS = (process.env.LEAD_DAYS || "30,60")
+const LEAD_DAYS = (process.env.LEAD_DAYS || "30,60,90")
   .split(",")
   .map((s) => Number(s.trim()))
   .filter((n) => Number.isFinite(n) && n > 0);
@@ -43,20 +44,37 @@ const useTalor = (ONLY === "both" || ONLY === "talor") && Boolean(process.env.TA
 const useTP = (ONLY === "both" || ONLY === "tp") && Boolean(process.env.TP_TOKEN);
 
 const ORIGIN = "TPE";
-// 第一階目的地（12 條，對應 lib/airports.ts 的代碼）。
+// 目的地：lib/airports.ts 的全部 30 條（TPE 出發）。
 const DESTS = [
   { code: "NRT", city: "東京成田", region: "日本" },
-  { code: "ICN", city: "首爾仁川", region: "韓國" },
+  { code: "HND", city: "東京羽田", region: "日本" },
   { code: "KIX", city: "大阪關西", region: "日本" },
-  { code: "OKA", city: "沖繩那霸", region: "日本" },
-  { code: "BKK", city: "曼谷", region: "東南亞" },
-  { code: "SIN", city: "新加坡", region: "東南亞" },
-  { code: "CTS", city: "札幌新千歲", region: "日本" },
   { code: "FUK", city: "福岡", region: "日本" },
-  { code: "NGO", city: "名古屋", region: "日本" },
+  { code: "CTS", city: "札幌新千歲", region: "日本" },
+  { code: "OKA", city: "沖繩那霸", region: "日本" },
+  { code: "NGO", city: "名古屋中部", region: "日本" },
+  { code: "ICN", city: "首爾仁川", region: "韓國" },
+  { code: "GMP", city: "首爾金浦", region: "韓國" },
+  { code: "PUS", city: "釜山", region: "韓國" },
   { code: "CJU", city: "濟州", region: "韓國" },
-  { code: "LHR", city: "倫敦", region: "歐洲" },
+  { code: "BKK", city: "曼谷蘇凡納布", region: "東南亞" },
+  { code: "DMK", city: "曼谷廊曼", region: "東南亞" },
+  { code: "SIN", city: "新加坡樟宜", region: "東南亞" },
+  { code: "KUL", city: "吉隆坡", region: "東南亞" },
+  { code: "SGN", city: "胡志明市", region: "東南亞" },
+  { code: "HAN", city: "河內", region: "東南亞" },
+  { code: "DAD", city: "峴港", region: "東南亞" },
+  { code: "MNL", city: "馬尼拉", region: "東南亞" },
+  { code: "CEB", city: "宿霧", region: "東南亞" },
+  { code: "HKG", city: "香港", region: "港澳" },
+  { code: "MFM", city: "澳門", region: "港澳" },
   { code: "LAX", city: "洛杉磯", region: "北美" },
+  { code: "SFO", city: "舊金山", region: "北美" },
+  { code: "YVR", city: "溫哥華", region: "北美" },
+  { code: "LHR", city: "倫敦", region: "歐洲" },
+  { code: "CDG", city: "巴黎", region: "歐洲" },
+  { code: "AMS", city: "阿姆斯特丹", region: "歐洲" },
+  { code: "HEL", city: "赫爾辛基", region: "歐洲" },
 ];
 
 const pad = (n) => String(n).padStart(2, "0");
@@ -152,6 +170,28 @@ async function run() {
     process.exit(1);
   }
 
+  const MAX_QUERIES = Number(process.env.MAX_QUERIES || 150);
+  if (DESTS.length * LEAD_DAYS.length > MAX_QUERIES) {
+    console.error(
+      `查詢數 ${DESTS.length * LEAD_DAYS.length} 超過單日上限 ${MAX_QUERIES}（MAX_QUERIES），中止以保護月額度。`,
+    );
+    process.exit(1);
+  }
+
+  // 同日已有快照：已成功的槽位直接沿用、不再扣額度（第二次排程只補洞）。
+  const prevFile = join(ROOT, "data", "snapshots", `${captureDate}.json`);
+  const prevOk = new Map();
+  if (existsSync(prevFile)) {
+    try {
+      for (const pr of JSON.parse(readFileSync(prevFile, "utf8")).routes || [])
+        for (const pq of pr.queries || [])
+          if (srcOk(pq.sources?.talordata))
+            prevOk.set(`${pr.destination}|${pq.leadDays}`, pq.sources.talordata);
+    } catch {
+      /* 壞檔忽略 */
+    }
+  }
+
   const windows = LEAD_DAYS.map((lead) => {
     const outbound = addDays(now, lead);
     const ret = addDays(outbound, TRIP_LEN);
@@ -167,7 +207,11 @@ async function run() {
     for (const w of windows) {
       const sources = {};
 
-      if (useTalor) {
+      const reuse = prevOk.get(`${dest.code}|${w.leadDays}`);
+      if (useTalor && reuse) {
+        sources.talordata = reuse;
+        talorHit++;
+      } else if (useTalor) {
         const r = await fetchTalor({
           origin: ORIGIN,
           dest: dest.code,
@@ -258,6 +302,18 @@ async function run() {
     `\n完成：${routes.length} 條路線寫入 ${outFile}` +
       `（命中 Talor ${talorHit} / TP ${tpHit}，共 ${DESTS.length * windows.length} 次查詢/來源）`,
   );
+
+  // 成功率過低（或方案過期）→ 非零結束，讓 Actions 亮紅燈、寄通知，不再靜默「成功」。
+  const total = DESTS.length * windows.length;
+  const expired = routes.some((r) =>
+    r.queries.some((q) => /expired|quota|balance/i.test(q.sources.talordata?.error || "")),
+  );
+  if (useTalor && (expired || talorHit < total * 0.5)) {
+    console.error(
+      `::error::Talor 成功 ${talorHit}/${total}${expired ? "（方案過期/額度不足）" : ""}，低於 50% 門檻。`,
+    );
+    process.exitCode = 1;
+  }
 }
 
 run().catch((e) => {

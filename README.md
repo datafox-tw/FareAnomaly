@@ -56,8 +56,8 @@ npm run dev      # http://localhost:3000
 開始接真實票價、累積自己的歷史基準。資料源選型與實測見
 [`docs/phase1-data-source-research.md`](docs/phase1-data-source-research.md)。
 
-**每日快照排程**（第一階：只抓 TPE 出發 12 條）
-- `scripts/fetch-daily.mjs` — 對 TPE→東京/首爾/大阪/沖繩/曼谷/新加坡/北海道/福岡/名古屋/濟州/倫敦/洛杉磯，
+**每日快照排程**（TPE 出發，`lib/airports.ts` 全部 29 條 × 出發 30/60/90 天 = 87 查詢/天，月額度 5000 內約用 2,700）
+- `scripts/fetch-daily.mjs` — 對 TPE→29 個目的地（日韓、東南亞、港澳、北美、歐洲），
   抓 TalorData（Google Flights）+ Travelpayouts，存成 `data/snapshots/<date>.json`。
 - `.github/workflows/fetch-daily.yml` — 每天 01:00 UTC（09:00 台灣）自動跑並把快照 commit 回 repo。
 - `scripts/lib/flight-sources.mjs` — 兩個資料源的呼叫/正規化（含 TalorData 間歇性失敗的重試）。
