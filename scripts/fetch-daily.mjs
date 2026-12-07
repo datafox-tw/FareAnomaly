@@ -241,7 +241,7 @@ async function run() {
     const parts = [];
     const last = queries[0].sources;
     if (last.talordata)
-      parts.push(`Talor ${last.talordata.ok ? `${last.talordata.offerCount}筆/最低${last.talordata.minPrice ?? "—"}` : "✗"}`);
+      parts.push(`Talor ${last.talordata.ok ? `${last.talordata.offerCount}筆/最低${last.talordata.minPrice ?? "—"}` : `✗ ${String(last.talordata.error).slice(0, 120)}`}`);
     if (last.travelpayouts)
       parts.push(`TP ${last.travelpayouts.ok ? `${last.travelpayouts.offerCount}筆/最低${last.travelpayouts.minPrice ?? "—"}` : "✗"}`);
     console.log(`  ${ORIGIN}→${dest.code} ${dest.city}: ${parts.join(" · ")}`);
