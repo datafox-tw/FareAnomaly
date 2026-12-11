@@ -21,6 +21,10 @@ npm run dev              # http://localhost:3000
 pip install -r sim/requirements.txt
 python3 -m sim.run                    # 模擬 → 偵測 → 評估 → 圖表 → data/sim/deals.json
 python3 -m sim.run --scenario hard    # 敏感度分析：折扣較淺、雜訊較大
+
+# 票價雷達 → Discord 推播（設定見下方「Phase 2 — 通知」）
+npm run notify -- --dry-run           # 只印出會發什麼
+npm run notify                        # 真的送出（同一張票同價只通知一次）
 ```
 
 ## What's here
@@ -37,7 +41,7 @@ python3 -m sim.run --scenario hard    # 敏感度分析：折扣較淺、雜訊�
 - **Origins:** TPE **and** TSA/KHH — Taiwan-wide.
 - **Auth:** simple `email`-only mock magic-link (localStorage). Real magic-link + DB in Phase 3;
   intent is an email list of subscribers.
-- **Notifications:** LINE (ideal) / Telegram (fast prototype via @BotFather) / Discord / Email — channel picker with per-channel setup notes.
+- **Notifications:** **Discord 已接通**（bot 私訊或頻道 webhook，見「Phase 2 — 通知」）；LINE / Telegram / Email 仍只有設定畫面。
 - **Deal Score:** kept, with a **new UI** — circular gauge + a stacked bar where each segment's
   width *is* its weighted contribution to the final score.
 - **Scoring factors:** hotel cost dropped; **請假天數 (leave days)** shown as a reference factor.
@@ -104,5 +108,21 @@ python3 -m sim.run --scenario hard    # 敏感度分析：折扣較淺、雜訊�
 結果摘要：混合版 AP 0.97（天真版 0.40）；上線規則在評估期內 93 個促銷事件全數抓到、當天就抓到。
 細節與限制見 [`docs/simulation/README.md`](docs/simulation/README.md)。
 
+## Phase 2 — 通知（Discord）
+
+`scripts/notify-discord.ts` 讀網站同一份榜單（`lib/deals.ts`，Deal Score 與標籤完全一致），
+挑出符合 [`config/radars.json`](config/radars.json) 條件、還沒通知過的票，整理成一則 Discord 訊息
+（每張票一張卡片：價格 vs 平常價、日期與請假天數、航班、Deal Score、z-score、命中哪個雷達，標題連到 Deal 詳情頁）。
+
+- **雷達條件放設定檔**：網站 `/alerts` 的雷達存在瀏覽器 localStorage，伺服器端讀不到；
+  在 `/alerts` 按「複製成設定檔」貼進 `config/radars.json` 即可。
+- **公平分配**：每則最多 `maxPerRun` 張，每個雷達先保證拿到自己最好的一張，剩下名額依 Deal Score 補。
+- **去重**：`data/alerts/sent.json` 記錄 `票 id@價格`，同一張票同價不重發、降價會再通知；送出失敗不記錄。`--force` 忽略去重（demo 用）。
+- **送到哪裡**（`.env.local`，擇一）：
+  - `DISCORD_WEBHOOK_URL` — 頻道 webhook（頻道設定 → 整合 → Webhook → 複製網址）
+  - `DISCORD_BOT_TOKEN` + `DISCORD_USER_ID` — 用 bot 私訊（bot 必須和你在同一個伺服器，否則 Discord 回 50278）
+  - `DISCORD_BOT_TOKEN` + `DISCORD_CHANNEL_ID` — 用 bot 發到頻道（需要 Send Messages 權限）
+- 網址連結用 `SITE_URL`（預設 `http://localhost:3000`）。
+
 ## Not in scope (yet)
-Persistence, real auth, actual notifications. See PRD §14 Phase 1–3.
+資料庫與真正的登入（雷達仍需手動貼進設定檔）、LINE / Telegram / Email 推播、排程自動推播。See PRD §14 Phase 3.

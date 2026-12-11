@@ -10,3 +10,4 @@ next-env.d.ts
 /scripts/probe-output
 __pycache__/
 *.pyc
+/data/alerts/sent.json

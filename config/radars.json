@@ -1,0 +1,39 @@
+{
+  "_說明": "票價雷達條件。欄位與網站 /alerts 頁相同（那邊可以一鍵複製成這個格式）。scripts/notify-discord.ts 每次執行會把符合條件、還沒通知過的票推播到 Discord。",
+  "maxPerRun": 5,
+  "radars": [
+    {
+      "name": "日本神票（一萬內）",
+      "origin": "ALL",
+      "region": "日本",
+      "dateStart": "",
+      "dateEnd": "",
+      "tripMin": 2,
+      "tripMax": 8,
+      "maxPrice": 10000,
+      "maxZ": -2
+    },
+    {
+      "name": "東南亞・港澳很便宜以上",
+      "origin": "TPE",
+      "region": "東南亞",
+      "dateStart": "",
+      "dateEnd": "",
+      "tripMin": 2,
+      "tripMax": 9,
+      "maxPrice": 12000,
+      "maxZ": -1.5
+    },
+    {
+      "name": "歐洲很便宜以上（長途異常較少，門檻放寬）",
+      "origin": "TPE",
+      "region": "歐洲",
+      "dateStart": "",
+      "dateEnd": "",
+      "tripMin": 7,
+      "tripMax": 14,
+      "maxPrice": 35000,
+      "maxZ": -1.5
+    }
+  ]
+}
