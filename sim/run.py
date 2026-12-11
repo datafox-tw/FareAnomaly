@@ -3,6 +3,7 @@
     python3 -m sim.run                      # 基準情境，會更新 data/sim/ 與 docs/simulation/
     python3 -m sim.run --scenario hard      # 困難情境（折扣較淺、雜訊較大），只輸出評估數字
     python3 -m sim.run --seed 7             # 換亂數種子看結果穩不穩
+    python3 -m sim.run --as-of 2026-12-15   # 把「今天」設成指定日期重新產生（網站的最後更新日跟著變）
 """
 
 from __future__ import annotations
@@ -11,7 +12,7 @@ import argparse
 import json
 import time
 import warnings
-from datetime import datetime, timezone
+from datetime import date, datetime, timezone
 from pathlib import Path
 
 import numpy as np
@@ -41,7 +42,10 @@ def main():
     ap.add_argument("--scenario", default="baseline", choices=["baseline", "hard"])
     ap.add_argument("--seed", type=int, default=C.SEED)
     ap.add_argument("--no-export", action="store_true", help="不更新網站資料與圖")
+    ap.add_argument("--as-of", type=date.fromisoformat, default=C.AS_OF,
+                    help=f"模擬的「今天」（最後一個觀測日），預設 {C.AS_OF}")
     args = ap.parse_args()
+    C.AS_OF = args.as_of
     warnings.simplefilter("ignore", RuntimeWarning)
     apply_scenario(args.scenario)
     export = args.scenario == "baseline" and args.seed == C.SEED and not args.no_export

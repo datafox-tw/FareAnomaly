@@ -1,6 +1,10 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import AccountButton from "@/components/AccountButton";
+import { StaleBar } from "@/components/Freshness";
+import { COLLECTION } from "@/lib/collection";
+import { SIM_META, TODAY } from "@/lib/deals";
+import { slashDate } from "@/lib/format";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -28,15 +32,18 @@ export default function RootLayout({
             <nav className="nav">
               <Link href="/">今日神票榜</Link>
               <Link href="/alerts">票價雷達</Link>
+              <Link href="/status">資料狀態</Link>
               <AccountButton />
             </nav>
           </div>
         </header>
+        <StaleBar asOf={TODAY.toISOString()} asOfLabel={slashDate(SIM_META.asOf)} />
         {children}
         <footer className="site">
           <div className="container">
-            FareAnomaly · Phase 0 原型（示範資料）· 不提供訂票，僅提供外部查詢連結 ·
-            票價可能隨時變動，請以訂票頁面為準。
+            FareAnomaly · 資料最後更新 {slashDate(SIM_META.asOf)}（模擬資料）· 真實收集紀錄{" "}
+            {slashDate(COLLECTION.firstDay)}–{slashDate(COLLECTION.lastDataDay)} ·{" "}
+            <Link href="/status">資料狀態與我們的保證</Link> · 不提供訂票，票價請以訂票頁面為準。
           </div>
         </footer>
       </body>

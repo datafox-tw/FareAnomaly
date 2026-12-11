@@ -21,6 +21,7 @@ npm run dev              # http://localhost:3000
 pip install -r sim/requirements.txt
 python3 -m sim.run                    # 模擬 → 偵測 → 評估 → 圖表 → data/sim/deals.json
 python3 -m sim.run --scenario hard    # 敏感度分析：折扣較淺、雜訊較大
+python3 -m sim.run --as-of 2026-12-15 # 把「今天」設成指定日期重新產生（網站最後更新日跟著變）
 
 # 票價雷達 → Discord 推播（設定見下方「Phase 2 — 通知」）
 npm run notify -- --dry-run           # 只印出會發什麼
@@ -35,6 +36,7 @@ npm run notify                        # 真的送出（同一張票同價只通�
 | Deal detail (new score gauge + weighted breakdown, stats, trust) | `/deals/[id]` | §11.2, §11.4 |
 | 票價雷達 alert setup (multi-channel) + saved radars | `/alerts` | §7.5, User Story 6 |
 | Simple email login (mock magic-link) | `/login` | new |
+| 資料狀態與保證：最後更新、真實收集紀錄（每日成功率）、我們保證／不保證什麼 | `/status` | new |
 
 ### Recent decisions (from product owner)
 - **Name:** FlightFox → **FareAnomaly** (fox mascot + 狐狸銳評 retained).
@@ -71,7 +73,8 @@ npm run notify                        # 真的送出（同一張票同價只通�
 **每日快照排程**（TPE 出發，`lib/airports.ts` 全部 29 條 × 出發 30/60/90 天 = 87 查詢/天，月額度 5000 內約用 2,700）
 - `scripts/fetch-daily.mjs` — 對 TPE→29 個目的地（日韓、東南亞、港澳、北美、歐洲），
   抓 TalorData（Google Flights）+ Travelpayouts，存成 `data/snapshots/<date>.json`。
-- `.github/workflows/fetch-daily.yml` — 每天 01:00 UTC（09:00 台灣）自動跑並把快照 commit 回 repo。
+- `.github/workflows/fetch-daily.yml` — 原本每天 01:00 UTC（09:00 台灣）自動跑並把快照 commit 回 repo；
+  **2026-12 起排程已暫停**（見下方），只保留手動觸發。
 - `scripts/lib/flight-sources.mjs` — 兩個資料源的呼叫/正規化（含 TalorData 間歇性失敗的重試）。
 - `scripts/probe-data-sources.mjs` — 一次性的覆蓋實測工具（選型階段用）。
 
@@ -89,8 +92,14 @@ npm run notify                        # 真的送出（同一張票同價只通�
 故**排程預設只跑 TalorData**；TP 留作本機/手動補充。
 
 **2026-12 更新**：TalorData 成功率 11 月下旬掉到約兩成，12/4 起回 `Package has expired`，
-所以網站改用模擬資料。真實資料的定位（可行但需補充）與「買二手爬蟲資料」的法律風險見
+所以網站改用模擬資料，每日排程也暫停（之後每次都會失敗）。手上有一個月的真實紀錄
+（11/03–12/02，30 天快照、5,676 筆航班報價），網站 `/status` 直接從 `data/snapshots/` 算出每日成功率公開
+（`lib/collection.ts`）。真實資料的定位（可行但需補充）與「買二手爬蟲資料」的法律風險見
 [`docs/real-data-feasibility.md`](docs/real-data-feasibility.md)。
+
+**資料新鮮度保證**：每頁都看得到最後更新日；資料超過 48 小時沒更新，每一頁頂端會出現警示
+（`components/Freshness.tsx`，在使用者瀏覽器用當下時間判斷，所以靜態網站放久了也抓得到）。
+demo 當天想讓資料是「今天」，跑 `python3 -m sim.run --as-of <當天日期>` 再重新 build。
 
 **已知待辦**：抓取改成「固定出發日每天重抓」（偵測器需要同一張票的軌跡）、存全部航班、USD→TWD、
 寫 adapter 把快照轉成模擬器的觀測 schema、換有授權的資料源。

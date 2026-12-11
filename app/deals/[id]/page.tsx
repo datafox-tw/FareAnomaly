@@ -133,7 +133,10 @@ export default async function DealDetail({
 
             <div className="notice">
               最後檢查：{checkedAtLabel(deal.checkedAt)}（來源：{deal.source}）。
-              目前為模擬資料，價格不是真實報價；外部連結僅供示意。FareAnomaly 不負責訂票。
+              目前為模擬資料，價格不是真實報價；外部連結僅供示意。FareAnomaly 不負責訂票。{" "}
+              <Link href="/status" style={{ color: "inherit", textDecoration: "underline" }}>
+                資料狀態與我們的保證
+              </Link>
             </div>
           </div>
 

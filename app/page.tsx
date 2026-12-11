@@ -1,6 +1,7 @@
 import Link from "next/link";
 import DealBoard from "@/components/DealBoard";
-import { DEALS, SIM_META } from "@/lib/deals";
+import { FreshnessBadge } from "@/components/Freshness";
+import { DEALS, SIM_META, TODAY } from "@/lib/deals";
 import { slashDate } from "@/lib/format";
 
 export default function Home() {
@@ -36,6 +37,11 @@ export default function Home() {
             recall {Math.round(SIM_META.eval.recall * 100)}%；評估期 {SIM_META.eval.evalDays} 天內的{" "}
             {SIM_META.eval.evalEvents} 個促銷／錯誤票價事件抓到 {Math.round(SIM_META.eval.eventRecall * 100)}%。
           </span>
+        </div>
+        <div className="data-line">
+          <span>最後更新 {slashDate(SIM_META.asOf)} 09:00</span>
+          <FreshnessBadge asOf={TODAY.toISOString()} />
+          <Link href="/status">資料狀態與我們的保證 →</Link>
         </div>
       </div>
 
