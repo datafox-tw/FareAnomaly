@@ -794,3 +794,92 @@ footer.site {
   font-size: 12.5px;
   text-align: center;
 }
+
+/* ---- 模擬資料 ---- */
+.sim-banner {
+  display: flex;
+  gap: 12px;
+  align-items: baseline;
+  flex-wrap: wrap;
+  margin: 18px 0 0;
+  padding: 12px 16px;
+  border: 1px dashed var(--border);
+  border-radius: var(--radius);
+  background: var(--bg-soft);
+  color: var(--text-dim);
+  font-size: 13px;
+  line-height: 1.6;
+}
+.sim-banner strong {
+  color: var(--text);
+  white-space: nowrap;
+}
+.panel-sub {
+  color: var(--text-faint);
+  font-size: 12.5px;
+  margin: 0 0 14px;
+  line-height: 1.6;
+}
+.history {
+  margin: 0;
+}
+.history svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.history .h-grid {
+  stroke: var(--border);
+  stroke-width: 1;
+}
+.history .h-tick {
+  fill: var(--text-faint);
+  font-size: 11px;
+}
+.history .h-band {
+  fill: var(--fox-glow);
+}
+.history .h-base {
+  stroke: var(--fox-soft);
+  stroke-width: 1.5;
+  stroke-dasharray: 5 4;
+}
+.history .h-line {
+  fill: none;
+  stroke: var(--ok);
+  stroke-width: 2;
+  stroke-linejoin: round;
+}
+.history .h-dot {
+  fill: var(--ok);
+  stroke: var(--card);
+  stroke-width: 2;
+}
+.history figcaption {
+  margin-top: 8px;
+  color: var(--text-faint);
+  font-size: 12px;
+}
+.history .key {
+  display: inline-block;
+  width: 14px;
+  height: 0;
+  vertical-align: middle;
+  margin-right: 4px;
+}
+.history .key-line {
+  border-top: 2px solid var(--ok);
+}
+.history .key-base {
+  border-top: 2px dashed var(--fox-soft);
+}
+.truth-panel {
+  border-style: dashed;
+}
+.kv .k {
+  white-space: nowrap;
+  margin-right: 12px;
+}
+.history .key-base {
+  margin-left: 14px;
+}

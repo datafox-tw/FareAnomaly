@@ -2,17 +2,25 @@
 
 > 不要問去哪裡，先看哪裡便宜到不合理。
 
-**Phase 0 fake-data prototype** (PRD §14). A daily-updating dashboard that surfaces
-statistically *abnormally cheap* round-trip flights from Taiwan (TPE/TSA/KHH), ranked by an
-anomaly-driven Deal Score. No real fares yet — everything is deterministic demo data,
-so the UI validates the product narrative without any API cost. (Fox mascot kept; named
+A daily-updating dashboard that surfaces statistically *abnormally cheap* round-trip flights
+from Taiwan (TPE/TSA/KHH), ranked by an anomaly-driven Deal Score. (Fox mascot kept; named
 FareAnomaly since the FlightFox name was taken.)
+
+**目前資料：Python 票價模擬器**（`sim/`）— 36 條航線、每天多個航班、336 萬筆模擬報價，
+並埋入已知的促銷/錯誤票價當 ground truth，用來量化異常偵測器準不準。
+→ [模擬器假設、實驗與結果](docs/simulation/README.md) ·
+[真實資料可行性與法律風險](docs/real-data-feasibility.md)
 
 ## Run
 
 ```bash
 npm install
-npm run dev      # http://localhost:3000
+npm run dev              # http://localhost:3000
+
+# 重新產生模擬資料（需要 Python 3.10+、numpy、pandas、matplotlib）
+pip install -r sim/requirements.txt
+python3 -m sim.run                    # 模擬 → 偵測 → 評估 → 圖表 → data/sim/deals.json
+python3 -m sim.run --scenario hard    # 敏感度分析：折扣較淺、雜訊較大
 ```
 
 ## What's here
@@ -48,7 +56,7 @@ npm run dev      # http://localhost:3000
 
 ### Data model (`lib/`)
 - `airports.ts` — 30 destinations across 日本/韓國/東南亞/港澳/北美/歐洲 (§13) with metadata (§8.2).
-- `deals.ts` — seeded RNG generates a reproducible deal pool; ranked by Deal Score.
+- `deals.ts` — 讀 `data/sim/deals.json`（模擬器輸出），用 `scoring.ts` 算 Deal Score 後排名。
 - `scoring.ts` — z-score, normal-CDF percentile, weighted Deal Score.
 
 ## Phase 1 — 真實票價抓取（進行中）
@@ -76,8 +84,25 @@ npm run dev      # http://localhost:3000
 **Travelpayouts 在 CI 會 401**——同一把 token 本機（台灣 IP）正常，但從 GitHub Actions 的雲端 IP 被擋，
 故**排程預設只跑 TalorData**；TP 留作本機/手動補充。
 
-**已知待辦**：TalorData 價格回成 USD（需換匯成 TWD）、每日抓取仍只存原始快照（z-score 基準與接上
-`lib/scoring.ts`、改寫 `lib/deals.ts` 讀 DB 為後續步驟）。
+**2026-12 更新**：TalorData 成功率 11 月下旬掉到約兩成，12/4 起回 `Package has expired`，
+所以網站改用模擬資料。真實資料的定位（可行但需補充）與「買二手爬蟲資料」的法律風險見
+[`docs/real-data-feasibility.md`](docs/real-data-feasibility.md)。
 
-## Not in scope (Phase 0)
-Real fare APIs, persistence, auth, actual notifications. See PRD §14 Phase 1–3.
+**已知待辦**：抓取改成「固定出發日每天重抓」（偵測器需要同一張票的軌跡）、存全部航班、USD→TWD、
+寫 adapter 把快照轉成模擬器的觀測 schema、換有授權的資料源。
+
+## Phase 1.5 — 票價模擬器（`sim/`）
+
+| 模組 | 做什麼 |
+| --- | --- |
+| `sim/config.py` | 全部假設：航空公司（FSC/LCC）、紅眼折扣、提前天數曲線、季節、波動、缺值、異常事件 |
+| `sim/simulate.py` | 每條航線 × 每個航班 × 每個出發日 × 每個觀測日的單程價 |
+| `sim/detect.py` | 四種「平常價」基準：天真版 / 同類版 / 軌跡版 / 混合版 |
+| `sim/evaluate.py` | 用 ground truth 算 precision / recall / AP、事件層級 recall |
+| `sim/export_deals.py` | 組來回票 → `data/sim/deals.json`（網站讀這個） |
+
+結果摘要：混合版 AP 0.97（天真版 0.40）；上線規則在評估期內 93 個促銷事件全數抓到、當天就抓到。
+細節與限制見 [`docs/simulation/README.md`](docs/simulation/README.md)。
+
+## Not in scope (yet)
+Persistence, real auth, actual notifications. See PRD §14 Phase 1–3.

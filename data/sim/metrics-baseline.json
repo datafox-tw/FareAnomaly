@@ -1,0 +1,388 @@
+{
+  "scenario": "baseline",
+  "seed": 42,
+  "n_obs": 1122133,
+  "n_pos": 22840,
+  "pos_rate": 0.0204,
+  "eval_days": 30,
+  "average_precision": {
+    "naive": 0.403,
+    "peer": 0.629,
+    "trajectory": 0.973,
+    "hybrid": 0.968
+  },
+  "table": [
+    {
+      "detector": "naive",
+      "rule": "z ≤ -1.0",
+      "tp": 15773,
+      "fp": 146080,
+      "fn": 7067,
+      "precision": 0.097,
+      "recall": 0.691,
+      "f1": 0.171,
+      "alerts_per_day": 5395.1
+    },
+    {
+      "detector": "naive",
+      "rule": "z ≤ -1.0 且便宜 ≥ 15%",
+      "tp": 15773,
+      "fp": 146080,
+      "fn": 7067,
+      "precision": 0.097,
+      "recall": 0.691,
+      "f1": 0.171,
+      "alerts_per_day": 5395.1
+    },
+    {
+      "detector": "naive",
+      "rule": "z ≤ -1.5",
+      "tp": 10840,
+      "fp": 25208,
+      "fn": 12000,
+      "precision": 0.301,
+      "recall": 0.475,
+      "f1": 0.368,
+      "alerts_per_day": 1201.6
+    },
+    {
+      "detector": "naive",
+      "rule": "z ≤ -1.5 且便宜 ≥ 15%",
+      "tp": 10840,
+      "fp": 25208,
+      "fn": 12000,
+      "precision": 0.301,
+      "recall": 0.475,
+      "f1": 0.368,
+      "alerts_per_day": 1201.6
+    },
+    {
+      "detector": "naive",
+      "rule": "z ≤ -2.0",
+      "tp": 3787,
+      "fp": 342,
+      "fn": 19053,
+      "precision": 0.917,
+      "recall": 0.166,
+      "f1": 0.281,
+      "alerts_per_day": 137.633
+    },
+    {
+      "detector": "naive",
+      "rule": "z ≤ -2.0 且便宜 ≥ 15%",
+      "tp": 3787,
+      "fp": 342,
+      "fn": 19053,
+      "precision": 0.917,
+      "recall": 0.166,
+      "f1": 0.281,
+      "alerts_per_day": 137.633
+    },
+    {
+      "detector": "naive",
+      "rule": "z ≤ -3.0",
+      "tp": 0,
+      "fp": 0,
+      "fn": 22840,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "alerts_per_day": 0.0
+    },
+    {
+      "detector": "naive",
+      "rule": "z ≤ -3.0 且便宜 ≥ 15%",
+      "tp": 0,
+      "fp": 0,
+      "fn": 22840,
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1": 0.0,
+      "alerts_per_day": 0.0
+    },
+    {
+      "detector": "peer",
+      "rule": "z ≤ -1.0",
+      "tp": 18887,
+      "fp": 116592,
+      "fn": 3953,
+      "precision": 0.139,
+      "recall": 0.827,
+      "f1": 0.239,
+      "alerts_per_day": 4515.967
+    },
+    {
+      "detector": "peer",
+      "rule": "z ≤ -1.0 且便宜 ≥ 15%",
+      "tp": 18468,
+      "fp": 84048,
+      "fn": 4372,
+      "precision": 0.18,
+      "recall": 0.809,
+      "f1": 0.295,
+      "alerts_per_day": 3417.2
+    },
+    {
+      "detector": "peer",
+      "rule": "z ≤ -1.5",
+      "tp": 16609,
+      "fp": 33693,
+      "fn": 6231,
+      "precision": 0.33,
+      "recall": 0.727,
+      "f1": 0.454,
+      "alerts_per_day": 1676.733
+    },
+    {
+      "detector": "peer",
+      "rule": "z ≤ -1.5 且便宜 ≥ 15%",
+      "tp": 16607,
+      "fp": 33537,
+      "fn": 6233,
+      "precision": 0.331,
+      "recall": 0.727,
+      "f1": 0.455,
+      "alerts_per_day": 1671.467
+    },
+    {
+      "detector": "peer",
+      "rule": "z ≤ -2.0",
+      "tp": 13947,
+      "fp": 11384,
+      "fn": 8893,
+      "precision": 0.551,
+      "recall": 0.611,
+      "f1": 0.579,
+      "alerts_per_day": 844.367
+    },
+    {
+      "detector": "peer",
+      "rule": "z ≤ -2.0 且便宜 ≥ 15%",
+      "tp": 13946,
+      "fp": 11276,
+      "fn": 8894,
+      "precision": 0.553,
+      "recall": 0.611,
+      "f1": 0.58,
+      "alerts_per_day": 840.733
+    },
+    {
+      "detector": "peer",
+      "rule": "z ≤ -3.0",
+      "tp": 6845,
+      "fp": 534,
+      "fn": 15995,
+      "precision": 0.928,
+      "recall": 0.3,
+      "f1": 0.453,
+      "alerts_per_day": 245.967
+    },
+    {
+      "detector": "peer",
+      "rule": "z ≤ -3.0 且便宜 ≥ 15%",
+      "tp": 6845,
+      "fp": 534,
+      "fn": 15995,
+      "precision": 0.928,
+      "recall": 0.3,
+      "f1": 0.453,
+      "alerts_per_day": 245.967
+    },
+    {
+      "detector": "trajectory",
+      "rule": "z ≤ -1.0",
+      "tp": 22749,
+      "fp": 91301,
+      "fn": 91,
+      "precision": 0.199,
+      "recall": 0.996,
+      "f1": 0.332,
+      "alerts_per_day": 3801.667
+    },
+    {
+      "detector": "trajectory",
+      "rule": "z ≤ -1.0 且便宜 ≥ 15%",
+      "tp": 22452,
+      "fp": 1674,
+      "fn": 388,
+      "precision": 0.931,
+      "recall": 0.983,
+      "f1": 0.956,
+      "alerts_per_day": 804.2
+    },
+    {
+      "detector": "trajectory",
+      "rule": "z ≤ -1.5",
+      "tp": 22578,
+      "fp": 31072,
+      "fn": 262,
+      "precision": 0.421,
+      "recall": 0.989,
+      "f1": 0.59,
+      "alerts_per_day": 1788.333
+    },
+    {
+      "detector": "trajectory",
+      "rule": "z ≤ -1.5 且便宜 ≥ 15%",
+      "tp": 22348,
+      "fp": 1621,
+      "fn": 492,
+      "precision": 0.932,
+      "recall": 0.978,
+      "f1": 0.955,
+      "alerts_per_day": 798.967
+    },
+    {
+      "detector": "trajectory",
+      "rule": "z ≤ -2.0",
+      "tp": 22388,
+      "fp": 23986,
+      "fn": 452,
+      "precision": 0.483,
+      "recall": 0.98,
+      "f1": 0.647,
+      "alerts_per_day": 1545.8
+    },
+    {
+      "detector": "trajectory",
+      "rule": "z ≤ -2.0 且便宜 ≥ 15%",
+      "tp": 22170,
+      "fp": 1363,
+      "fn": 670,
+      "precision": 0.942,
+      "recall": 0.971,
+      "f1": 0.956,
+      "alerts_per_day": 784.433
+    },
+    {
+      "detector": "trajectory",
+      "rule": "z ≤ -3.0",
+      "tp": 21440,
+      "fp": 2407,
+      "fn": 1400,
+      "precision": 0.899,
+      "recall": 0.939,
+      "f1": 0.918,
+      "alerts_per_day": 794.9
+    },
+    {
+      "detector": "trajectory",
+      "rule": "z ≤ -3.0 且便宜 ≥ 15%",
+      "tp": 21421,
+      "fp": 1110,
+      "fn": 1419,
+      "precision": 0.951,
+      "recall": 0.938,
+      "f1": 0.944,
+      "alerts_per_day": 751.033
+    },
+    {
+      "detector": "hybrid",
+      "rule": "z ≤ -1.0",
+      "tp": 22703,
+      "fp": 11889,
+      "fn": 137,
+      "precision": 0.656,
+      "recall": 0.994,
+      "f1": 0.791,
+      "alerts_per_day": 1153.067
+    },
+    {
+      "detector": "hybrid",
+      "rule": "z ≤ -1.0 且便宜 ≥ 15%",
+      "tp": 22701,
+      "fp": 9449,
+      "fn": 139,
+      "precision": 0.706,
+      "recall": 0.994,
+      "f1": 0.826,
+      "alerts_per_day": 1071.667
+    },
+    {
+      "detector": "hybrid",
+      "rule": "z ≤ -1.5",
+      "tp": 21196,
+      "fp": 2773,
+      "fn": 1644,
+      "precision": 0.884,
+      "recall": 0.928,
+      "f1": 0.906,
+      "alerts_per_day": 798.967
+    },
+    {
+      "detector": "hybrid",
+      "rule": "z ≤ -1.5 且便宜 ≥ 15%",
+      "tp": 21196,
+      "fp": 2773,
+      "fn": 1644,
+      "precision": 0.884,
+      "recall": 0.928,
+      "f1": 0.906,
+      "alerts_per_day": 798.967
+    },
+    {
+      "detector": "hybrid",
+      "rule": "z ≤ -2.0",
+      "tp": 16782,
+      "fp": 854,
+      "fn": 6058,
+      "precision": 0.952,
+      "recall": 0.735,
+      "f1": 0.829,
+      "alerts_per_day": 587.867
+    },
+    {
+      "detector": "hybrid",
+      "rule": "z ≤ -2.0 且便宜 ≥ 15%",
+      "tp": 16782,
+      "fp": 854,
+      "fn": 6058,
+      "precision": 0.952,
+      "recall": 0.735,
+      "f1": 0.829,
+      "alerts_per_day": 587.867
+    },
+    {
+      "detector": "hybrid",
+      "rule": "z ≤ -3.0",
+      "tp": 6551,
+      "fp": 18,
+      "fn": 16289,
+      "precision": 0.997,
+      "recall": 0.287,
+      "f1": 0.446,
+      "alerts_per_day": 218.967
+    },
+    {
+      "detector": "hybrid",
+      "rule": "z ≤ -3.0 且便宜 ≥ 15%",
+      "tp": 6551,
+      "fp": 18,
+      "fn": 16289,
+      "precision": 0.997,
+      "recall": 0.287,
+      "f1": 0.446,
+      "alerts_per_day": 218.967
+    }
+  ],
+  "events_prod": {
+    "events": 93,
+    "detected": 93,
+    "recall": 1.0,
+    "median_latency_days": 0.0,
+    "by_kind": {
+      "錯誤票價": "9/9",
+      "閃購促銷": "84/84"
+    }
+  },
+  "events_naive": {
+    "events": 93,
+    "detected": 58,
+    "recall": 0.6236559139784946,
+    "median_latency_days": 0.0,
+    "by_kind": {
+      "錯誤票價": "7/9",
+      "閃購促銷": "51/84"
+    }
+  }
+}
