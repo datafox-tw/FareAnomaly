@@ -11,6 +11,26 @@ import {
 } from "@/lib/format";
 import ScoreGauge from "@/components/ScoreGauge";
 import ScoreBreakdown from "@/components/ScoreBreakdown";
+import PriceHistory from "@/components/PriceHistory";
+import type { LegInfo, TruthEvent } from "@/lib/deals";
+
+function Leg({ title, date, leg }: { title: string; date: string; leg: LegInfo }) {
+  return (
+    <div className="kv">
+      <span className="k">{title}</span>
+      <span className="v">
+        {slashDate(date).slice(5)} {leg.departTime} · {leg.flightNo} {leg.airline}
+        {leg.kind === "LCC" ? "（廉航）" : ""}
+        {leg.redEye ? " · 紅眼" : ""} · {ntd(leg.price)}
+      </span>
+    </div>
+  );
+}
+
+function truthText(e: TruthEvent | null): string {
+  if (!e) return "正常價格（沒有促銷）";
+  return `${e.kind} ${Math.round(e.discount * 100)}% off（${slashDate(e.saleFrom).slice(5)}–${slashDate(e.saleTo).slice(5)}）`;
+}
 
 export function generateStaticParams() {
   return DEALS.map((d) => ({ id: d.id }));
@@ -113,8 +133,24 @@ export default async function DealDetail({
 
             <div className="notice">
               最後檢查：{checkedAtLabel(deal.checkedAt)}（來源：{deal.source}）。
-              票價可能隨時變動，請以訂票頁面為準。Flight Fox 不負責訂票，僅提供外部查詢連結。
+              目前為模擬資料，價格不是真實報價；外部連結僅供示意。FareAnomaly 不負責訂票。{" "}
+              <Link href="/status" style={{ color: "inherit", textDecoration: "underline" }}>
+                資料狀態與我們的保證
+              </Link>
             </div>
+          </div>
+
+          <div className="panel" style={{ marginTop: 20 }}>
+            <h3 style={{ marginTop: 0 }}>這張票最近 30 天</h3>
+            <p className="panel-sub">
+              基準不是「整條航線的平均」，而是<strong>同一張票自己的歷史</strong>
+              （先扣掉「越接近出發越貴」的趨勢）— 所以春節、週五這些天生就貴的日期不會被誤判。
+            </p>
+            <PriceHistory
+              points={deal.priceHistory}
+              baseline={deal.historicalMedian}
+              std={deal.historicalStd}
+            />
           </div>
 
           <div className="panel" style={{ marginTop: 20 }}>
@@ -163,12 +199,40 @@ export default async function DealDetail({
             </div>
           </div>
 
+          <div className="panel truth-panel" style={{ marginTop: 20 }}>
+            <h3 style={{ marginTop: 0 }}>🧪 模擬真值</h3>
+            <p className="panel-sub">只有模擬器知道、偵測器看不到 — 拿來檢查系統有沒有判對。</p>
+            <div className="kv">
+              <span className="k">系統判斷</span>
+              <span className="v">{deal.label}</span>
+            </div>
+            <div className="kv">
+              <span className="k">真相</span>
+              <span
+                className="v"
+                style={{ color: deal.truth.anomalous ? "var(--cheap)" : "var(--text-dim)" }}
+              >
+                {deal.truth.anomalous ? "真的有促銷 / 錯誤票價" : "只是正常波動"}
+              </span>
+            </div>
+            <div className="kv">
+              <span className="k">去程</span>
+              <span className="v">{truthText(deal.truth.outbound)}</span>
+            </div>
+            <div className="kv">
+              <span className="k">回程</span>
+              <span className="v">{truthText(deal.truth.inbound)}</span>
+            </div>
+            <div className="kv">
+              <span className="k">模擬器的真實期望價</span>
+              <span className="v">{ntd(deal.truth.expectedPrice)}</span>
+            </div>
+          </div>
+
           <div className="panel" style={{ marginTop: 20 }}>
             <h3 style={{ marginTop: 0 }}>航班資訊</h3>
-            <div className="kv">
-              <span className="k">航空公司</span>
-              <span className="v">{deal.airline}</span>
-            </div>
+            <Leg title="去程" date={deal.departureDate} leg={deal.outbound} />
+            <Leg title="回程" date={deal.returnDate} leg={deal.inbound} />
             <div className="kv">
               <span className="k">轉機</span>
               <span className="v">
@@ -201,17 +265,6 @@ export default async function DealDetail({
                 </div>
               </>
             )}
-            <div className="kv">
-              <span className="k">已重新驗證</span>
-              <span
-                className="v"
-                style={{
-                  color: deal.revalidated ? "var(--cheap)" : "var(--text-faint)",
-                }}
-              >
-                {deal.revalidated ? "是 ✓" : "尚未"}
-              </span>
-            </div>
           </div>
         </aside>
       </div>

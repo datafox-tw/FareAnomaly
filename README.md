@@ -2,17 +2,30 @@
 
 > 不要問去哪裡，先看哪裡便宜到不合理。
 
-**Phase 0 fake-data prototype** (PRD §14). A daily-updating dashboard that surfaces
-statistically *abnormally cheap* round-trip flights from Taiwan (TPE/TSA/KHH), ranked by an
-anomaly-driven Deal Score. No real fares yet — everything is deterministic demo data,
-so the UI validates the product narrative without any API cost. (Fox mascot kept; named
+A daily-updating dashboard that surfaces statistically *abnormally cheap* round-trip flights
+from Taiwan (TPE/TSA/KHH), ranked by an anomaly-driven Deal Score. (Fox mascot kept; named
 FareAnomaly since the FlightFox name was taken.)
+
+**目前資料：Python 票價模擬器**（`sim/`）— 36 條航線、每天多個航班、336 萬筆模擬報價，
+並埋入已知的促銷/錯誤票價當 ground truth，用來量化異常偵測器準不準。
+→ [模擬器假設、實驗與結果](docs/simulation/README.md) ·
+[真實資料可行性與法律風險](docs/real-data-feasibility.md)
 
 ## Run
 
 ```bash
 npm install
-npm run dev      # http://localhost:3000
+npm run dev              # http://localhost:3000
+
+# 重新產生模擬資料（需要 Python 3.10+、numpy、pandas、matplotlib）
+pip install -r sim/requirements.txt
+python3 -m sim.run                    # 模擬 → 偵測 → 評估 → 圖表 → data/sim/deals.json
+python3 -m sim.run --scenario hard    # 敏感度分析：折扣較淺、雜訊較大
+python3 -m sim.run --as-of 2026-12-15 # 把「今天」設成指定日期重新產生（網站最後更新日跟著變）
+
+# 票價雷達 → Discord 推播（設定見下方「Phase 2 — 通知」）
+npm run notify -- --dry-run           # 只印出會發什麼
+npm run notify                        # 真的送出（同一張票同價只通知一次）
 ```
 
 ## What's here
@@ -23,13 +36,14 @@ npm run dev      # http://localhost:3000
 | Deal detail (new score gauge + weighted breakdown, stats, trust) | `/deals/[id]` | §11.2, §11.4 |
 | 票價雷達 alert setup (multi-channel) + saved radars | `/alerts` | §7.5, User Story 6 |
 | Simple email login (mock magic-link) | `/login` | new |
+| 資料狀態與保證：最後更新、真實收集紀錄（每日成功率）、我們保證／不保證什麼 | `/status` | new |
 
 ### Recent decisions (from product owner)
 - **Name:** FlightFox → **FareAnomaly** (fox mascot + 狐狸銳評 retained).
 - **Origins:** TPE **and** TSA/KHH — Taiwan-wide.
 - **Auth:** simple `email`-only mock magic-link (localStorage). Real magic-link + DB in Phase 3;
   intent is an email list of subscribers.
-- **Notifications:** LINE (ideal) / Telegram (fast prototype via @BotFather) / Discord / Email — channel picker with per-channel setup notes.
+- **Notifications:** **Discord 已接通**（bot 私訊或頻道 webhook，見「Phase 2 — 通知」）；LINE / Telegram / Email 仍只有設定畫面。
 - **Deal Score:** kept, with a **new UI** — circular gauge + a stacked bar where each segment's
   width *is* its weighted contribution to the final score.
 - **Scoring factors:** hotel cost dropped; **請假天數 (leave days)** shown as a reference factor.
@@ -48,7 +62,7 @@ npm run dev      # http://localhost:3000
 
 ### Data model (`lib/`)
 - `airports.ts` — 30 destinations across 日本/韓國/東南亞/港澳/北美/歐洲 (§13) with metadata (§8.2).
-- `deals.ts` — seeded RNG generates a reproducible deal pool; ranked by Deal Score.
+- `deals.ts` — 讀 `data/sim/deals.json`（模擬器輸出），用 `scoring.ts` 算 Deal Score 後排名。
 - `scoring.ts` — z-score, normal-CDF percentile, weighted Deal Score.
 
 ## Phase 1 — 真實票價抓取（進行中）
@@ -59,7 +73,8 @@ npm run dev      # http://localhost:3000
 **每日快照排程**（TPE 出發，`lib/airports.ts` 全部 29 條 × 出發 30/60/90 天 = 87 查詢/天，月額度 5000 內約用 2,700）
 - `scripts/fetch-daily.mjs` — 對 TPE→29 個目的地（日韓、東南亞、港澳、北美、歐洲），
   抓 TalorData（Google Flights）+ Travelpayouts，存成 `data/snapshots/<date>.json`。
-- `.github/workflows/fetch-daily.yml` — 每天 01:00 UTC（09:00 台灣）自動跑並把快照 commit 回 repo。
+- `.github/workflows/fetch-daily.yml` — 原本每天 01:00 UTC（09:00 台灣）自動跑並把快照 commit 回 repo；
+  **2026-12 起排程已暫停**（見下方），只保留手動觸發。
 - `scripts/lib/flight-sources.mjs` — 兩個資料源的呼叫/正規化（含 TalorData 間歇性失敗的重試）。
 - `scripts/probe-data-sources.mjs` — 一次性的覆蓋實測工具（選型階段用）。
 
@@ -76,8 +91,47 @@ npm run dev      # http://localhost:3000
 **Travelpayouts 在 CI 會 401**——同一把 token 本機（台灣 IP）正常，但從 GitHub Actions 的雲端 IP 被擋，
 故**排程預設只跑 TalorData**；TP 留作本機/手動補充。
 
-**已知待辦**：TalorData 價格回成 USD（需換匯成 TWD）、每日抓取仍只存原始快照（z-score 基準與接上
-`lib/scoring.ts`、改寫 `lib/deals.ts` 讀 DB 為後續步驟）。
+**2026-12 更新**：TalorData 成功率 11 月下旬掉到約兩成，12/4 起回 `Package has expired`，
+所以網站改用模擬資料，每日排程也暫停（之後每次都會失敗）。手上有一個月的真實紀錄
+（11/03–12/02，30 天快照、5,676 筆航班報價），網站 `/status` 直接從 `data/snapshots/` 算出每日成功率公開
+（`lib/collection.ts`）。真實資料的定位（可行但需補充）與「買二手爬蟲資料」的法律風險見
+[`docs/real-data-feasibility.md`](docs/real-data-feasibility.md)。
 
-## Not in scope (Phase 0)
-Real fare APIs, persistence, auth, actual notifications. See PRD §14 Phase 1–3.
+**資料新鮮度保證**：每頁都看得到最後更新日；資料超過 48 小時沒更新，每一頁頂端會出現警示
+（`components/Freshness.tsx`，在使用者瀏覽器用當下時間判斷，所以靜態網站放久了也抓得到）。
+demo 當天想讓資料是「今天」，跑 `python3 -m sim.run --as-of <當天日期>` 再重新 build。
+
+**已知待辦**：抓取改成「固定出發日每天重抓」（偵測器需要同一張票的軌跡）、存全部航班、USD→TWD、
+寫 adapter 把快照轉成模擬器的觀測 schema、換有授權的資料源。
+
+## Phase 1.5 — 票價模擬器（`sim/`）
+
+| 模組 | 做什麼 |
+| --- | --- |
+| `sim/config.py` | 全部假設：航空公司（FSC/LCC）、紅眼折扣、提前天數曲線、季節、波動、缺值、異常事件 |
+| `sim/simulate.py` | 每條航線 × 每個航班 × 每個出發日 × 每個觀測日的單程價 |
+| `sim/detect.py` | 四種「平常價」基準：天真版 / 同類版 / 軌跡版 / 混合版 |
+| `sim/evaluate.py` | 用 ground truth 算 precision / recall / AP、事件層級 recall |
+| `sim/export_deals.py` | 組來回票 → `data/sim/deals.json`（網站讀這個） |
+
+結果摘要：混合版 AP 0.97（天真版 0.40）；上線規則在評估期內 93 個促銷事件全數抓到、當天就抓到。
+細節與限制見 [`docs/simulation/README.md`](docs/simulation/README.md)。
+
+## Phase 2 — 通知（Discord）
+
+`scripts/notify-discord.ts` 讀網站同一份榜單（`lib/deals.ts`，Deal Score 與標籤完全一致），
+挑出符合 [`config/radars.json`](config/radars.json) 條件、還沒通知過的票，整理成一則 Discord 訊息
+（每張票一張卡片：價格 vs 平常價、日期與請假天數、航班、Deal Score、z-score、命中哪個雷達，標題連到 Deal 詳情頁）。
+
+- **雷達條件放設定檔**：網站 `/alerts` 的雷達存在瀏覽器 localStorage，伺服器端讀不到；
+  在 `/alerts` 按「複製成設定檔」貼進 `config/radars.json` 即可。
+- **公平分配**：每則最多 `maxPerRun` 張，每個雷達先保證拿到自己最好的一張，剩下名額依 Deal Score 補。
+- **去重**：`data/alerts/sent.json` 記錄 `票 id@價格`，同一張票同價不重發、降價會再通知；送出失敗不記錄。`--force` 忽略去重（demo 用）。
+- **送到哪裡**（`.env.local`，擇一）：
+  - `DISCORD_WEBHOOK_URL` — 頻道 webhook（頻道設定 → 整合 → Webhook → 複製網址）
+  - `DISCORD_BOT_TOKEN` + `DISCORD_USER_ID` — 用 bot 私訊（bot 必須和你在同一個伺服器，否則 Discord 回 50278）
+  - `DISCORD_BOT_TOKEN` + `DISCORD_CHANNEL_ID` — 用 bot 發到頻道（需要 Send Messages 權限）
+- 網址連結用 `SITE_URL`（預設 `http://localhost:3000`）。
+
+## Not in scope (yet)
+資料庫與真正的登入（雷達仍需手動貼進設定檔）、LINE / Telegram / Email 推播、排程自動推播。See PRD §14 Phase 3.
