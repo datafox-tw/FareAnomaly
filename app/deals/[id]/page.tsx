@@ -140,6 +140,18 @@ export default async function DealDetail({
             </div>
           </div>
 
+          <div className="panel tp-cta" style={{ marginTop: 20 }}>
+            <div>
+              <h3>這張票值得你去嗎？</h3>
+              <p>
+                告訴 TripPicks 誰要去、各自喜歡什麼，AI 會依這張票的落地與回程時間，判斷值不值得，並排出行程。
+              </p>
+            </div>
+            <Link href={`/trip/${deal.id}`} className="btn btn-primary">
+              用 TripPicks 規劃 →
+            </Link>
+          </div>
+
           <div className="panel" style={{ marginTop: 20 }}>
             <h3 style={{ marginTop: 0 }}>這張票最近 30 天</h3>
             <p className="panel-sub">

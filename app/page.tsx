@@ -16,10 +16,27 @@ export default function Home() {
             FareAnomaly 每天掃描台灣出發的機票市場，找出低於平常價格的異常便宜旅行機會。
             不要問去哪裡，先看哪裡便宜到不合理。
           </p>
+          <ol className="tp-steps" style={{ justifyContent: "center" }}>
+            <li className="now">
+              <span>1</span>選你有空的日子
+            </li>
+            <li className="now">
+              <span>2</span>找異常便宜的票
+            </li>
+            <li>
+              <span>3</span>TripPicks 判斷值不值得去
+            </li>
+            <li>
+              <span>4</span>變成一趟旅行
+            </li>
+          </ol>
           <div className="cta-row">
             <a href="#board" className="btn btn-primary">
               查看今日神票
             </a>
+            <Link href="/trip" className="btn">
+              用 TripPicks 規劃行程
+            </Link>
             <Link href="/alerts" className="btn">
               設定我的票價雷達
             </Link>

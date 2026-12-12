@@ -2,6 +2,8 @@
 
 > 不要問去哪裡，先看哪裡便宜到不合理。
 
+**線上版：https://fareanomaly.vercel.app**（Vercel，用 `npx vercel deploy --prod` 部署）
+
 A daily-updating dashboard that surfaces statistically *abnormally cheap* round-trip flights
 from Taiwan (TPE/TSA/KHH), ranked by an anomaly-driven Deal Score. (Fox mascot kept; named
 FareAnomaly since the FlightFox name was taken.)
@@ -37,6 +39,7 @@ npm run notify                        # 真的送出（同一張票同價只通�
 | 票價雷達 alert setup (multi-channel) + saved radars | `/alerts` | §7.5, User Story 6 |
 | Simple email login (mock magic-link) | `/login` | new |
 | 資料狀態與保證：最後更新、真實收集紀錄（每日成功率）、我們保證／不保證什麼 | `/status` | new |
+| TripPicks：挑一張便宜票 → 同行者偏好 → AI 判斷值不值得去＋排行程 | `/trip`、`/trip/[id]` | new |
 
 ### Recent decisions (from product owner)
 - **Name:** FlightFox → **FareAnomaly** (fox mascot + 狐狸銳評 retained).
@@ -132,6 +135,30 @@ demo 當天想讓資料是「今天」，跑 `python3 -m sim.run --as-of <當天
   - `DISCORD_BOT_TOKEN` + `DISCORD_USER_ID` — 用 bot 私訊（bot 必須和你在同一個伺服器，否則 Discord 回 50278）
   - `DISCORD_BOT_TOKEN` + `DISCORD_CHANNEL_ID` — 用 bot 發到頻道（需要 Send Messages 權限）
 - 網址連結用 `SITE_URL`（預設 `http://localhost:3000`）。
+
+## TripPicks — 從便宜機票到決定好的旅行（Gemini）
+
+> FareAnomaly finds the opportunity. TripPicks turns it into a trip.
+
+每張票的詳情頁都有「用 TripPicks 規劃」。填 1–4 位同行者的偏好（喜歡什麼、預算、步調、一定要／不想要），
+`POST /api/trippicks` 把**這張票的確定事實**（程式算好的當地落地／回程起飛時間、晚數、請假天數、簽證、
+省多少錢）和偏好一起交給 Gemini，用 JSON schema 拿回結構化結果：
+
+- **值不值得去**：go / maybe / skip，附理由與要注意的事（便宜但不適合這群人就直說）
+- **實際可玩時間、季節、住哪一區、每人總花費（含機票）**
+- **多人取捨**：每個人得到什麼、讓步什麼；行程每一段標示是為誰排的
+- **逐日行程**：第一天從落地時間開始、最後一天提早 3 小時到機場
+
+| 檔案 | 作用 |
+| --- | --- |
+| `lib/trippicks/context.ts` | Deal → 行程事實（時差換算、日期清單），不讓模型自己猜 |
+| `lib/trippicks/prompt.ts` | system prompt、user prompt、回傳 JSON schema；`PROMPT_VERSION` 會顯示在每份行程上 |
+| `lib/trippicks/gemini.ts` | 呼叫 Gemini（`@google/genai`，預設 `gemini-3.5-flash`，thinking level LOW） |
+| `app/api/trippicks/route.ts` | 只接受站內 deal id、偏好白名單與長度上限、相同請求快取 6 小時、IP 限流 |
+| `components/TripPicks.tsx` | 偏好問答與結果呈現 |
+
+設定：`.env.local` 放 `GEMINI_API_KEY`（Google AI Studio 取得）；可選 `GEMINI_MODEL` 換模型。
+部署到 Vercel 時在專案的 Environment Variables 設同一個變數，並建議在 Google AI Studio 設花費上限。
 
 ## Not in scope (yet)
 資料庫與真正的登入（雷達仍需手動貼進設定檔）、LINE / Telegram / Email 推播、排程自動推播。See PRD §14 Phase 3.

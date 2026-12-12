@@ -121,6 +121,7 @@ export interface Deal {
   durationMinutes: number; // one-way
   airline: string;
   redEye: boolean;
+  lccNoBaggage: boolean;
   direct: boolean;
   label: DealLabel;
   score: ScoreBreakdown;

@@ -31,6 +31,7 @@ export default function RootLayout({
             </Link>
             <nav className="nav">
               <Link href="/">今日神票榜</Link>
+              <Link href="/trip">TripPicks</Link>
               <Link href="/alerts">票價雷達</Link>
               <Link href="/status">資料狀態</Link>
               <AccountButton />
