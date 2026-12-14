@@ -2,12 +2,16 @@ name: Daily fare snapshot
 
 # 每天抓一次 TPE 出發的票價快照，commit 回 repo 累積歷史。
 # 需要在 repo Secrets 設定 TP_TOKEN、TALOR_TOKEN（見 README）。
+#
+# ⏸ 排程已暫停（2026-12）：TalorData 方案 12/4 起回 "Package has expired"，之後每次執行都失敗。
+#   真實紀錄停在 data/snapshots/2026-11-03 … 2026-12-02（12/4–12/6 的快照是 0 筆的過期紀錄）。
+#   網站改用模擬資料，見 docs/real-data-feasibility.md。換到有授權的資料源後，把下面的 schedule 加回來即可：
+#     schedule:
+#       - cron: "0 1 * * *" # 01:00 UTC = 09:00 台灣時間
+#       - cron: "0 8 * * *" # 08:00 UTC = 16:00 台灣時間（補洞：同日快照加性合併）
 
 on:
-  schedule:
-    - cron: "0 1 * * *" # 01:00 UTC = 09:00 台灣時間
-    - cron: "0 8 * * *" # 08:00 UTC = 16:00 台灣時間（補洞：同日快照加性合併）
-  workflow_dispatch: # 也可在 Actions 頁手動觸發（可覆寫範圍，省額度測試用）
+  workflow_dispatch: # 仍可在 Actions 頁手動觸發（可覆寫範圍，省額度測試用）
     inputs:
       only:
         description: "資料源：talor / both / tp（註：TP 從 GitHub IP 會 401，CI 用 talor）"

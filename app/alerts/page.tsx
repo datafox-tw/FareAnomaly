@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import type { AlertSub } from "@/lib/useAuth";
 import Link from "next/link";
 import { ORIGINS, ORIGIN_LABEL, REGIONS, type Region } from "@/lib/airports";
 import { ntd } from "@/lib/format";
@@ -40,9 +41,9 @@ const CHANNELS: {
     key: "discord",
     emoji: "🎮",
     label: "Discord",
-    targetLabel: "Discord webhook URL",
-    placeholder: "https://discord.com/api/webhooks/...",
-    note: "在頻道設定建立 Webhook，貼上網址即可。適合丟到旅遊社群頻道。",
+    targetLabel: "Discord 使用者 ID（bot 私訊）或頻道 webhook URL",
+    placeholder: "例如 123456789012345678 或 https://discord.com/api/webhooks/...",
+    note: "✅ 目前唯一真的接通的管道：scripts/notify-discord.ts 每次產生資料後比對雷達，用 FareAnomaly bot 私訊你（或發到頻道 webhook），同一張票同價只通知一次。",
   },
   {
     key: "email",
@@ -60,15 +61,41 @@ export default function AlertsPage() {
 
   const [origin, setOrigin] = useState<(typeof ORIGINS)[number]>("TPE");
   const [region, setRegion] = useState<Region | "ALL">("日本");
-  const [dateStart, setDateStart] = useState("2026-08-01");
-  const [dateEnd, setDateEnd] = useState("2026-09-30");
+  const [dateStart, setDateStart] = useState("2027-01-01");
+  const [dateEnd, setDateEnd] = useState("2027-04-10");
   const [maxPrice, setMaxPrice] = useState(6000);
   const [maxZ, setMaxZ] = useState(-2);
   const [tripMin, setTripMin] = useState(2);
   const [tripMax, setTripMax] = useState(8);
-  const [channel, setChannel] = useState<Channel>("line");
+  const [channel, setChannel] = useState<Channel>("discord");
   const [target, setTarget] = useState("");
   const [justSaved, setJustSaved] = useState(false);
+  const [copied, setCopied] = useState(false);
+  const [configText, setConfigText] = useState<string | null>(null);
+
+  async function copyAsConfig(list: AlertSub[]) {
+    // 伺服器端腳本讀不到 localStorage，所以由使用者把雷達貼進 config/radars.json。
+    const radars = list.map((a) => ({
+      name: `${a.origin} → ${a.region === "ALL" ? "任何區域" : a.region}（z ≤ ${a.maxZ}）`,
+      origin: a.origin,
+      region: a.region,
+      dateStart: a.dateStart,
+      dateEnd: a.dateEnd,
+      tripMin: a.tripMin,
+      tripMax: a.tripMax,
+      maxPrice: a.maxPrice,
+      maxZ: a.maxZ,
+    }));
+    const text = JSON.stringify(radars, null, 2);
+    setConfigText(text); // 也顯示在頁面上：瀏覽器擋剪貼簿時可以手動複製
+    try {
+      await navigator.clipboard.writeText(text);
+      setCopied(true);
+      setTimeout(() => setCopied(false), 2000);
+    } catch {
+      setCopied(false);
+    }
+  }
 
   const ch = CHANNELS.find((c) => c.key === channel)!;
   const pct = Math.round((1 - normalCdf(maxZ)) * 100);
@@ -77,7 +104,7 @@ export default function AlertsPage() {
 
   const preview = `🦊 發現神票：${origin} → FUK，來回 ${ntd(3900)}
 比過去 ${pct}% 的同類票都便宜，低於平常約 ${Math.abs(maxZ).toFixed(1)} 個標準差。
-出發：2026/09/12，回程：2026/09/16
+出發：2027/01/16，回程：2027/01/19
 狐狸銳評：短途、價格漂亮、時間正常，值得點進去確認。
 查詢連結：fareanomaly.app/deals/...`;
 
@@ -289,14 +316,46 @@ export default function AlertsPage() {
       </button>
       {justSaved && (
         <p style={{ color: "var(--text-faint)", fontSize: 12, marginTop: 10 }}>
-          Phase 0 原型：雷達存在你的瀏覽器，尚未真正推播。Phase 3 會接上{" "}
-          {ch.label} 並做去重，避免重複通知。
+          雷達先存在你的瀏覽器（還沒有後端資料庫）。
+          {channel === "discord"
+            ? "按下方「複製成設定檔」貼進 config/radars.json，下次執行 npm run notify 就會推播到 Discord。"
+            : `${ch.label} 推播尚未接通，目前只有 Discord 是真的會送出。`}
         </p>
       )}
 
       {myAlerts.length > 0 && (
         <>
-          <div className="section-title">我的雷達（{myAlerts.length}）</div>
+          <div className="section-title" style={{ display: "flex", alignItems: "center", gap: 12 }}>
+            我的雷達（{myAlerts.length}）
+            <button
+              className="alert-remove"
+              style={{ marginLeft: "auto" }}
+              onClick={() => copyAsConfig(myAlerts)}
+              title="複製成 config/radars.json 的 radars 陣列格式"
+            >
+              {copied ? "✓ 已複製" : "複製成設定檔"}
+            </button>
+          </div>
+          {configText && (
+            <textarea
+              readOnly
+              value={configText}
+              onFocus={(e) => e.currentTarget.select()}
+              rows={Math.min(14, configText.split("\n").length)}
+              aria-label="config/radars.json 的 radars 陣列"
+              style={{
+                width: "100%",
+                fontFamily: "ui-monospace, Menlo, monospace",
+                fontSize: 12,
+                marginBottom: 12,
+                background: "var(--bg-soft)",
+                color: "inherit",
+                border: "1px solid var(--border)",
+                borderRadius: 8,
+                padding: 10,
+              }}
+            />
+          )}
           <div className="alert-list">
             {myAlerts.map((a) => {
               const c = CHANNELS.find((x) => x.key === a.channel)!;

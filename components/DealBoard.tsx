@@ -40,6 +40,11 @@ export default function DealBoard({ deals }: { deals: Deal[] }) {
   const [directOnly, setDirectOnly] = useState(DEFAULTS.directOnly);
   const [maxStops, setMaxStops] = useState(DEFAULTS.maxStops);
   const [sort, setSort] = useState<SortKey>(DEFAULTS.sort);
+  // 日期選單的範圍跟著資料走（模擬資料會隨 --as-of 往後移）。
+  const [dateMin, dateMax] = useMemo(() => {
+    const ds = deals.map((d) => d.departureDate).sort();
+    return [ds[0] ?? "", ds[ds.length - 1] ?? ""];
+  }, [deals]);
 
   function toggleRegion(r: Region) {
     setRegions((cur) =>
@@ -158,20 +163,20 @@ export default function DealBoard({ deals }: { deals: Deal[] }) {
         </div>
 
         <div className="field">
-          <label>出發日期範圍</label>
+          <label>我有空的日子（出發日）</label>
           <input
             type="date"
             value={dateStart}
-            min="2026-06-12"
-            max="2026-12-31"
+            min={dateMin}
+            max={dateMax}
             onChange={(e) => setDateStart(e.target.value)}
           />
           <div style={{ height: 8 }} />
           <input
             type="date"
             value={dateEnd}
-            min="2026-06-12"
-            max="2026-12-31"
+            min={dateMin}
+            max={dateMax}
             onChange={(e) => setDateEnd(e.target.value)}
           />
         </div>

@@ -1,0 +1,6689 @@
+{
+ "meta": {
+  "dataMode": "simulated",
+  "asOf": "2026-12-12",
+  "seed": 42,
+  "scenario": "baseline",
+  "generatedAt": "2026-12-11T17:06:50+00:00",
+  "detector": "hybrid",
+  "rule": "混合版 z ≤ -2 且比基準便宜 ≥ 15%",
+  "routes": 36,
+  "flights": 292,
+  "observations": 3363745,
+  "events": 267,
+  "eval": {
+   "precision": 0.952,
+   "recall": 0.735,
+   "ap": 0.968,
+   "eventRecall": 1.0,
+   "evalEvents": 93,
+   "evalDays": 30,
+   "naiveAp": 0.403
+  }
+ },
+ "deals": [
+  {
+   "id": "TPE-NRT-2027-01-17-7",
+   "origin": "TPE",
+   "destination": "NRT",
+   "destCity": "東京成田",
+   "region": "日本",
+   "departureDate": "2027-01-17",
+   "returnDate": "2027-01-24",
+   "tripLength": 7,
+   "price": 3162,
+   "historicalMedian": 6131,
+   "historicalMean": 5890,
+   "historicalStd": 872,
+   "sampleSize": 51,
+   "z": -3.4,
+   "stops": 0,
+   "durationMinutes": 200,
+   "airline": "台灣虎航",
+   "outbound": {
+    "flightNo": "IT108",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "06:50",
+    "redEye": false,
+    "price": 1525
+   },
+   "inbound": {
+    "flightNo": "IT109",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "12:20",
+    "redEye": false,
+    "price": 1637
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 5652
+    },
+    {
+     "date": "2026-11-14",
+     "price": 5761
+    },
+    {
+     "date": "2026-11-15",
+     "price": 5883
+    },
+    {
+     "date": "2026-11-16",
+     "price": 5883
+    },
+    {
+     "date": "2026-11-17",
+     "price": 5883
+    },
+    {
+     "date": "2026-11-18",
+     "price": 5996
+    },
+    {
+     "date": "2026-11-19",
+     "price": 6009
+    },
+    {
+     "date": "2026-11-20",
+     "price": 6122
+    },
+    {
+     "date": "2026-11-21",
+     "price": 6141
+    },
+    {
+     "date": "2026-11-22",
+     "price": 6032
+    },
+    {
+     "date": "2026-11-23",
+     "price": 6009
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": 6032
+    },
+    {
+     "date": "2026-11-26",
+     "price": 5900
+    },
+    {
+     "date": "2026-11-27",
+     "price": 6170
+    },
+    {
+     "date": "2026-11-28",
+     "price": 6009
+    },
+    {
+     "date": "2026-11-29",
+     "price": 6114
+    },
+    {
+     "date": "2026-11-30",
+     "price": 6114
+    },
+    {
+     "date": "2026-12-01",
+     "price": null
+    },
+    {
+     "date": "2026-12-02",
+     "price": 5886
+    },
+    {
+     "date": "2026-12-03",
+     "price": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5537
+    },
+    {
+     "date": "2026-12-05",
+     "price": 5424
+    },
+    {
+     "date": "2026-12-06",
+     "price": 5532
+    },
+    {
+     "date": "2026-12-07",
+     "price": 5645
+    },
+    {
+     "date": "2026-12-08",
+     "price": 5992
+    },
+    {
+     "date": "2026-12-09",
+     "price": null
+    },
+    {
+     "date": "2026-12-10",
+     "price": null
+    },
+    {
+     "date": "2026-12-11",
+     "price": 5644
+    },
+    {
+     "date": "2026-12-12",
+     "price": 3162
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 6294,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.426,
+     "saleFrom": "2026-12-12",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.426,
+     "saleFrom": "2026-12-12",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "TPE-NRT-2027-02-16-4",
+   "origin": "TPE",
+   "destination": "NRT",
+   "destCity": "東京成田",
+   "region": "日本",
+   "departureDate": "2027-02-16",
+   "returnDate": "2027-02-20",
+   "tripLength": 4,
+   "price": 2382,
+   "historicalMedian": 4643,
+   "historicalMean": 4629,
+   "historicalStd": 674,
+   "sampleSize": 51,
+   "z": -3.35,
+   "stops": 0,
+   "durationMinutes": 200,
+   "airline": "台灣虎航",
+   "outbound": {
+    "flightNo": "IT110",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "02:30",
+    "redEye": true,
+    "price": 1042
+   },
+   "inbound": {
+    "flightNo": "IT109",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "12:20",
+    "redEye": false,
+    "price": 1340
+   },
+   "redEye": true,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 4873
+    },
+    {
+     "date": "2026-11-14",
+     "price": 4964
+    },
+    {
+     "date": "2026-11-15",
+     "price": 4769
+    },
+    {
+     "date": "2026-11-16",
+     "price": 4769
+    },
+    {
+     "date": "2026-11-17",
+     "price": 4582
+    },
+    {
+     "date": "2026-11-18",
+     "price": 4682
+    },
+    {
+     "date": "2026-11-19",
+     "price": 4669
+    },
+    {
+     "date": "2026-11-20",
+     "price": 4669
+    },
+    {
+     "date": "2026-11-21",
+     "price": 4682
+    },
+    {
+     "date": "2026-11-22",
+     "price": 4786
+    },
+    {
+     "date": "2026-11-23",
+     "price": 4669
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": 4769
+    },
+    {
+     "date": "2026-11-26",
+     "price": 4873
+    },
+    {
+     "date": "2026-11-27",
+     "price": 4810
+    },
+    {
+     "date": "2026-11-28",
+     "price": 4652
+    },
+    {
+     "date": "2026-11-29",
+     "price": 4544
+    },
+    {
+     "date": "2026-11-30",
+     "price": 4578
+    },
+    {
+     "date": "2026-12-01",
+     "price": null
+    },
+    {
+     "date": "2026-12-02",
+     "price": 4366
+    },
+    {
+     "date": "2026-12-03",
+     "price": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4518
+    },
+    {
+     "date": "2026-12-05",
+     "price": 4498
+    },
+    {
+     "date": "2026-12-06",
+     "price": 4498
+    },
+    {
+     "date": "2026-12-07",
+     "price": 4518
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4340
+    },
+    {
+     "date": "2026-12-09",
+     "price": null
+    },
+    {
+     "date": "2026-12-10",
+     "price": null
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4007
+    },
+    {
+     "date": "2026-12-12",
+     "price": 2382
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 5887,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.426,
+     "saleFrom": "2026-12-12",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.426,
+     "saleFrom": "2026-12-12",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "TPE-NRT-2027-01-30-2",
+   "origin": "TPE",
+   "destination": "NRT",
+   "destCity": "東京成田",
+   "region": "日本",
+   "departureDate": "2027-01-30",
+   "returnDate": "2027-02-01",
+   "tripLength": 2,
+   "price": 3668,
+   "historicalMedian": 6862,
+   "historicalMean": 6617,
+   "historicalStd": 963,
+   "sampleSize": 51,
+   "z": -3.32,
+   "stops": 0,
+   "durationMinutes": 200,
+   "airline": "台灣虎航",
+   "outbound": {
+    "flightNo": "IT108",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "06:50",
+    "redEye": false,
+    "price": 1587
+   },
+   "inbound": {
+    "flightNo": "IT109",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "12:20",
+    "redEye": false,
+    "price": 2081
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 7167
+    },
+    {
+     "date": "2026-11-14",
+     "price": 7641
+    },
+    {
+     "date": "2026-11-15",
+     "price": 7117
+    },
+    {
+     "date": "2026-11-16",
+     "price": 7117
+    },
+    {
+     "date": "2026-11-17",
+     "price": 6886
+    },
+    {
+     "date": "2026-11-18",
+     "price": 6511
+    },
+    {
+     "date": "2026-11-19",
+     "price": 6356
+    },
+    {
+     "date": "2026-11-20",
+     "price": 6725
+    },
+    {
+     "date": "2026-11-21",
+     "price": 6461
+    },
+    {
+     "date": "2026-11-22",
+     "price": 6279
+    },
+    {
+     "date": "2026-11-23",
+     "price": 6392
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": 6616
+    },
+    {
+     "date": "2026-11-26",
+     "price": 6570
+    },
+    {
+     "date": "2026-11-27",
+     "price": 5016
+    },
+    {
+     "date": "2026-11-28",
+     "price": 4924
+    },
+    {
+     "date": "2026-11-29",
+     "price": 6422
+    },
+    {
+     "date": "2026-11-30",
+     "price": 6422
+    },
+    {
+     "date": "2026-12-01",
+     "price": null
+    },
+    {
+     "date": "2026-12-02",
+     "price": 6956
+    },
+    {
+     "date": "2026-12-03",
+     "price": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 7240
+    },
+    {
+     "date": "2026-12-05",
+     "price": 6956
+    },
+    {
+     "date": "2026-12-06",
+     "price": 6838
+    },
+    {
+     "date": "2026-12-07",
+     "price": 6838
+    },
+    {
+     "date": "2026-12-08",
+     "price": 6956
+    },
+    {
+     "date": "2026-12-09",
+     "price": null
+    },
+    {
+     "date": "2026-12-10",
+     "price": null
+    },
+    {
+     "date": "2026-12-11",
+     "price": 6392
+    },
+    {
+     "date": "2026-12-12",
+     "price": 3668
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 6801,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.426,
+     "saleFrom": "2026-12-12",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.426,
+     "saleFrom": "2026-12-12",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "TPE-HND-2027-04-11-7",
+   "origin": "TPE",
+   "destination": "HND",
+   "destCity": "東京羽田",
+   "region": "日本",
+   "departureDate": "2027-04-11",
+   "returnDate": "2027-04-18",
+   "tripLength": 7,
+   "price": 5037,
+   "historicalMedian": 6166,
+   "historicalMean": 5604,
+   "historicalStd": 919,
+   "sampleSize": 2490,
+   "z": -1.23,
+   "stops": 0,
+   "durationMinutes": 195,
+   "airline": "樂桃航空",
+   "outbound": {
+    "flightNo": "MM143",
+    "airline": "樂桃航空",
+    "kind": "LCC",
+    "departTime": "01:50",
+    "redEye": true,
+    "price": 2420
+   },
+   "inbound": {
+    "flightNo": "MM144",
+    "airline": "樂桃航空",
+    "kind": "LCC",
+    "departTime": "22:20",
+    "redEye": false,
+    "price": 2617
+   },
+   "redEye": true,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": null
+    },
+    {
+     "date": "2026-11-14",
+     "price": null
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": null
+    },
+    {
+     "date": "2026-11-17",
+     "price": null
+    },
+    {
+     "date": "2026-11-18",
+     "price": null
+    },
+    {
+     "date": "2026-11-19",
+     "price": null
+    },
+    {
+     "date": "2026-11-20",
+     "price": null
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": null
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": null
+    },
+    {
+     "date": "2026-11-26",
+     "price": null
+    },
+    {
+     "date": "2026-11-27",
+     "price": null
+    },
+    {
+     "date": "2026-11-28",
+     "price": null
+    },
+    {
+     "date": "2026-11-29",
+     "price": null
+    },
+    {
+     "date": "2026-11-30",
+     "price": null
+    },
+    {
+     "date": "2026-12-01",
+     "price": null
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5675
+    },
+    {
+     "date": "2026-12-05",
+     "price": 5675
+    },
+    {
+     "date": "2026-12-06",
+     "price": 5911
+    },
+    {
+     "date": "2026-12-07",
+     "price": 5675
+    },
+    {
+     "date": "2026-12-08",
+     "price": null
+    },
+    {
+     "date": "2026-12-09",
+     "price": null
+    },
+    {
+     "date": "2026-12-10",
+     "price": 5345
+    },
+    {
+     "date": "2026-12-11",
+     "price": 5345
+    },
+    {
+     "date": "2026-12-12",
+     "price": 5037
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 6033,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-KIX-2027-03-08-2",
+   "origin": "TPE",
+   "destination": "KIX",
+   "destCity": "大阪關西",
+   "region": "日本",
+   "departureDate": "2027-03-08",
+   "returnDate": "2027-03-10",
+   "tripLength": 2,
+   "price": 2034,
+   "historicalMedian": 4474,
+   "historicalMean": 4482,
+   "historicalStd": 708,
+   "sampleSize": 52,
+   "z": -3.45,
+   "stops": 0,
+   "durationMinutes": 175,
+   "airline": "台灣虎航",
+   "outbound": {
+    "flightNo": "IT180",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "06:40",
+    "redEye": false,
+    "price": 1052
+   },
+   "inbound": {
+    "flightNo": "IT181",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "11:10",
+    "redEye": false,
+    "price": 982
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 4351
+    },
+    {
+     "date": "2026-11-14",
+     "price": 4436
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": 4349
+    },
+    {
+     "date": "2026-11-17",
+     "price": 4179
+    },
+    {
+     "date": "2026-11-18",
+     "price": 4179
+    },
+    {
+     "date": "2026-11-19",
+     "price": 4347
+    },
+    {
+     "date": "2026-11-20",
+     "price": 4435
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": 4616
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": 4524
+    },
+    {
+     "date": "2026-11-25",
+     "price": 4617
+    },
+    {
+     "date": "2026-11-26",
+     "price": 4709
+    },
+    {
+     "date": "2026-11-27",
+     "price": 4623
+    },
+    {
+     "date": "2026-11-28",
+     "price": 4616
+    },
+    {
+     "date": "2026-11-29",
+     "price": 4616
+    },
+    {
+     "date": "2026-11-30",
+     "price": 4712
+    },
+    {
+     "date": "2026-12-01",
+     "price": 4616
+    },
+    {
+     "date": "2026-12-02",
+     "price": 4616
+    },
+    {
+     "date": "2026-12-03",
+     "price": 4524
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4436
+    },
+    {
+     "date": "2026-12-05",
+     "price": 4435
+    },
+    {
+     "date": "2026-12-06",
+     "price": null
+    },
+    {
+     "date": "2026-12-07",
+     "price": 4527
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4616
+    },
+    {
+     "date": "2026-12-09",
+     "price": 4435
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4435
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4094
+    },
+    {
+     "date": "2026-12-12",
+     "price": 2034
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 5045,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.502,
+     "saleFrom": "2026-12-12",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.502,
+     "saleFrom": "2026-12-12",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "TPE-KIX-2027-02-15-2",
+   "origin": "TPE",
+   "destination": "KIX",
+   "destCity": "大阪關西",
+   "region": "日本",
+   "departureDate": "2027-02-15",
+   "returnDate": "2027-02-17",
+   "tripLength": 2,
+   "price": 2402,
+   "historicalMedian": 5266,
+   "historicalMean": 5302,
+   "historicalStd": 835,
+   "sampleSize": 52,
+   "z": -3.43,
+   "stops": 0,
+   "durationMinutes": 175,
+   "airline": "台灣虎航",
+   "outbound": {
+    "flightNo": "IT180",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "06:40",
+    "redEye": false,
+    "price": 1338
+   },
+   "inbound": {
+    "flightNo": "IT181",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "11:10",
+    "redEye": false,
+    "price": 1064
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 5008
+    },
+    {
+     "date": "2026-11-14",
+     "price": 5212
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": 5212
+    },
+    {
+     "date": "2026-11-17",
+     "price": 5312
+    },
+    {
+     "date": "2026-11-18",
+     "price": 5312
+    },
+    {
+     "date": "2026-11-19",
+     "price": 5425
+    },
+    {
+     "date": "2026-11-20",
+     "price": 5325
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": 5312
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": 5466
+    },
+    {
+     "date": "2026-11-25",
+     "price": 5541
+    },
+    {
+     "date": "2026-11-26",
+     "price": 5425
+    },
+    {
+     "date": "2026-11-27",
+     "price": 5530
+    },
+    {
+     "date": "2026-11-28",
+     "price": 5530
+    },
+    {
+     "date": "2026-11-29",
+     "price": 5755
+    },
+    {
+     "date": "2026-11-30",
+     "price": 5530
+    },
+    {
+     "date": "2026-12-01",
+     "price": 5646
+    },
+    {
+     "date": "2026-12-02",
+     "price": 5325
+    },
+    {
+     "date": "2026-12-03",
+     "price": 5205
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5105
+    },
+    {
+     "date": "2026-12-05",
+     "price": 5205
+    },
+    {
+     "date": "2026-12-06",
+     "price": null
+    },
+    {
+     "date": "2026-12-07",
+     "price": 5105
+    },
+    {
+     "date": "2026-12-08",
+     "price": 5105
+    },
+    {
+     "date": "2026-12-09",
+     "price": 5008
+    },
+    {
+     "date": "2026-12-10",
+     "price": 5022
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4933
+    },
+    {
+     "date": "2026-12-12",
+     "price": 2402
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 5692,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.502,
+     "saleFrom": "2026-12-12",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.502,
+     "saleFrom": "2026-12-12",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "TPE-KIX-2027-01-06-7",
+   "origin": "TPE",
+   "destination": "KIX",
+   "destCity": "大阪關西",
+   "region": "日本",
+   "departureDate": "2027-01-06",
+   "returnDate": "2027-01-13",
+   "tripLength": 7,
+   "price": 2116,
+   "historicalMedian": 4454,
+   "historicalMean": 4000,
+   "historicalStd": 703,
+   "sampleSize": 52,
+   "z": -3.32,
+   "stops": 0,
+   "durationMinutes": 175,
+   "airline": "台灣虎航",
+   "outbound": {
+    "flightNo": "IT180",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "06:40",
+    "redEye": false,
+    "price": 1052
+   },
+   "inbound": {
+    "flightNo": "IT181",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "11:10",
+    "redEye": false,
+    "price": 1064
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 4068
+    },
+    {
+     "date": "2026-11-14",
+     "price": 4044
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": 2447
+    },
+    {
+     "date": "2026-11-17",
+     "price": 2502
+    },
+    {
+     "date": "2026-11-18",
+     "price": 2547
+    },
+    {
+     "date": "2026-11-19",
+     "price": 3975
+    },
+    {
+     "date": "2026-11-20",
+     "price": 4116
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": 4137
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": 4192
+    },
+    {
+     "date": "2026-11-25",
+     "price": 4209
+    },
+    {
+     "date": "2026-11-26",
+     "price": 4209
+    },
+    {
+     "date": "2026-11-27",
+     "price": 4165
+    },
+    {
+     "date": "2026-11-28",
+     "price": 4460
+    },
+    {
+     "date": "2026-11-29",
+     "price": 4181
+    },
+    {
+     "date": "2026-11-30",
+     "price": 4181
+    },
+    {
+     "date": "2026-12-01",
+     "price": 4192
+    },
+    {
+     "date": "2026-12-02",
+     "price": 4270
+    },
+    {
+     "date": "2026-12-03",
+     "price": 4192
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4192
+    },
+    {
+     "date": "2026-12-05",
+     "price": 4192
+    },
+    {
+     "date": "2026-12-06",
+     "price": null
+    },
+    {
+     "date": "2026-12-07",
+     "price": 4382
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4351
+    },
+    {
+     "date": "2026-12-09",
+     "price": 4351
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4262
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4179
+    },
+    {
+     "date": "2026-12-12",
+     "price": 2116
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 5022,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.502,
+     "saleFrom": "2026-12-12",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.502,
+     "saleFrom": "2026-12-12",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "TPE-CTS-2027-04-11-9",
+   "origin": "TPE",
+   "destination": "CTS",
+   "destCity": "札幌新千歲",
+   "region": "日本",
+   "departureDate": "2027-04-11",
+   "returnDate": "2027-04-20",
+   "tripLength": 9,
+   "price": 8184,
+   "historicalMedian": 9971,
+   "historicalMean": 8429,
+   "historicalStd": 1372,
+   "sampleSize": 2624,
+   "z": -1.3,
+   "stops": 0,
+   "durationMinutes": 240,
+   "airline": "酷航 / 長榮航空",
+   "outbound": {
+    "flightNo": "TR254",
+    "airline": "酷航",
+    "kind": "LCC",
+    "departTime": "13:20",
+    "redEye": false,
+    "price": 3038
+   },
+   "inbound": {
+    "flightNo": "BR249",
+    "airline": "長榮航空",
+    "kind": "FSC",
+    "departTime": "14:30",
+    "redEye": false,
+    "price": 5146
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": null
+    },
+    {
+     "date": "2026-11-14",
+     "price": null
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": null
+    },
+    {
+     "date": "2026-11-17",
+     "price": null
+    },
+    {
+     "date": "2026-11-18",
+     "price": null
+    },
+    {
+     "date": "2026-11-19",
+     "price": null
+    },
+    {
+     "date": "2026-11-20",
+     "price": null
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": null
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": null
+    },
+    {
+     "date": "2026-11-26",
+     "price": null
+    },
+    {
+     "date": "2026-11-27",
+     "price": null
+    },
+    {
+     "date": "2026-11-28",
+     "price": null
+    },
+    {
+     "date": "2026-11-29",
+     "price": null
+    },
+    {
+     "date": "2026-11-30",
+     "price": null
+    },
+    {
+     "date": "2026-12-01",
+     "price": null
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": null
+    },
+    {
+     "date": "2026-12-05",
+     "price": null
+    },
+    {
+     "date": "2026-12-06",
+     "price": 8647
+    },
+    {
+     "date": "2026-12-07",
+     "price": 8647
+    },
+    {
+     "date": "2026-12-08",
+     "price": 8518
+    },
+    {
+     "date": "2026-12-09",
+     "price": 8394
+    },
+    {
+     "date": "2026-12-10",
+     "price": 8184
+    },
+    {
+     "date": "2026-12-11",
+     "price": 8184
+    },
+    {
+     "date": "2026-12-12",
+     "price": 8184
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 9664,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-OKA-2026-12-30-7",
+   "origin": "TPE",
+   "destination": "OKA",
+   "destCity": "沖繩那霸",
+   "region": "日本",
+   "departureDate": "2026-12-30",
+   "returnDate": "2027-01-06",
+   "tripLength": 7,
+   "price": 7407,
+   "historicalMedian": 8829,
+   "historicalMean": 7908,
+   "historicalStd": 1145,
+   "sampleSize": 54,
+   "z": -1.24,
+   "stops": 0,
+   "durationMinutes": 110,
+   "airline": "台灣虎航 / 長榮航空",
+   "outbound": {
+    "flightNo": "IT291",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "07:30",
+    "redEye": false,
+    "price": 2947
+   },
+   "inbound": {
+    "flightNo": "BR288",
+    "airline": "長榮航空",
+    "kind": "FSC",
+    "departTime": "13:50",
+    "redEye": false,
+    "price": 4460
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 7244
+    },
+    {
+     "date": "2026-11-14",
+     "price": 7244
+    },
+    {
+     "date": "2026-11-15",
+     "price": 7342
+    },
+    {
+     "date": "2026-11-16",
+     "price": 7643
+    },
+    {
+     "date": "2026-11-17",
+     "price": 7442
+    },
+    {
+     "date": "2026-11-18",
+     "price": 7848
+    },
+    {
+     "date": "2026-11-19",
+     "price": 7861
+    },
+    {
+     "date": "2026-11-20",
+     "price": 7861
+    },
+    {
+     "date": "2026-11-21",
+     "price": 8301
+    },
+    {
+     "date": "2026-11-22",
+     "price": 7976
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": 8427
+    },
+    {
+     "date": "2026-11-25",
+     "price": 8834
+    },
+    {
+     "date": "2026-11-26",
+     "price": 8629
+    },
+    {
+     "date": "2026-11-27",
+     "price": 8629
+    },
+    {
+     "date": "2026-11-28",
+     "price": 8101
+    },
+    {
+     "date": "2026-11-29",
+     "price": 8154
+    },
+    {
+     "date": "2026-11-30",
+     "price": 8154
+    },
+    {
+     "date": "2026-12-01",
+     "price": 7965
+    },
+    {
+     "date": "2026-12-02",
+     "price": 8101
+    },
+    {
+     "date": "2026-12-03",
+     "price": 7919
+    },
+    {
+     "date": "2026-12-04",
+     "price": 7885
+    },
+    {
+     "date": "2026-12-05",
+     "price": 7744
+    },
+    {
+     "date": "2026-12-06",
+     "price": 7717
+    },
+    {
+     "date": "2026-12-07",
+     "price": null
+    },
+    {
+     "date": "2026-12-08",
+     "price": 7744
+    },
+    {
+     "date": "2026-12-09",
+     "price": 7608
+    },
+    {
+     "date": "2026-12-10",
+     "price": 7608
+    },
+    {
+     "date": "2026-12-11",
+     "price": 7527
+    },
+    {
+     "date": "2026-12-12",
+     "price": 7407
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 6837,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-NGO-2027-01-05-4",
+   "origin": "TPE",
+   "destination": "NGO",
+   "destCity": "名古屋中部",
+   "region": "日本",
+   "departureDate": "2027-01-05",
+   "returnDate": "2027-01-09",
+   "tripLength": 4,
+   "price": 4105,
+   "historicalMedian": 5114,
+   "historicalMean": 4610,
+   "historicalStd": 750,
+   "sampleSize": 54,
+   "z": -1.35,
+   "stops": 0,
+   "durationMinutes": 180,
+   "airline": "酷航 / 台灣虎航",
+   "outbound": {
+    "flightNo": "TR328",
+    "airline": "酷航",
+    "kind": "LCC",
+    "departTime": "16:40",
+    "redEye": false,
+    "price": 2457
+   },
+   "inbound": {
+    "flightNo": "IT327",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "11:40",
+    "redEye": false,
+    "price": 1648
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 4275
+    },
+    {
+     "date": "2026-11-14",
+     "price": 4631
+    },
+    {
+     "date": "2026-11-15",
+     "price": 4638
+    },
+    {
+     "date": "2026-11-16",
+     "price": 4738
+    },
+    {
+     "date": "2026-11-17",
+     "price": 4842
+    },
+    {
+     "date": "2026-11-18",
+     "price": 4951
+    },
+    {
+     "date": "2026-11-19",
+     "price": 4738
+    },
+    {
+     "date": "2026-11-20",
+     "price": 4652
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": 4756
+    },
+    {
+     "date": "2026-11-23",
+     "price": 4842
+    },
+    {
+     "date": "2026-11-24",
+     "price": 4738
+    },
+    {
+     "date": "2026-11-25",
+     "price": 4638
+    },
+    {
+     "date": "2026-11-26",
+     "price": 4727
+    },
+    {
+     "date": "2026-11-27",
+     "price": 4756
+    },
+    {
+     "date": "2026-11-28",
+     "price": 4652
+    },
+    {
+     "date": "2026-11-29",
+     "price": null
+    },
+    {
+     "date": "2026-11-30",
+     "price": 4827
+    },
+    {
+     "date": "2026-12-01",
+     "price": 4842
+    },
+    {
+     "date": "2026-12-02",
+     "price": 4951
+    },
+    {
+     "date": "2026-12-03",
+     "price": 4842
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4552
+    },
+    {
+     "date": "2026-12-05",
+     "price": 4470
+    },
+    {
+     "date": "2026-12-06",
+     "price": 4315
+    },
+    {
+     "date": "2026-12-07",
+     "price": 4219
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4315
+    },
+    {
+     "date": "2026-12-09",
+     "price": 4315
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4242
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4009
+    },
+    {
+     "date": "2026-12-12",
+     "price": 4105
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 5358,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-ICN-2027-01-09-4",
+   "origin": "TPE",
+   "destination": "ICN",
+   "destCity": "首爾仁川",
+   "region": "韓國",
+   "departureDate": "2027-01-09",
+   "returnDate": "2027-01-13",
+   "tripLength": 4,
+   "price": 4296,
+   "historicalMedian": 5706,
+   "historicalMean": 5079,
+   "historicalStd": 831,
+   "sampleSize": 56,
+   "z": -1.7,
+   "stops": 0,
+   "durationMinutes": 155,
+   "airline": "真航空 / 濟州航空",
+   "outbound": {
+    "flightNo": "LJ369",
+    "airline": "真航空",
+    "kind": "LCC",
+    "departTime": "16:20",
+    "redEye": false,
+    "price": 2333
+   },
+   "inbound": {
+    "flightNo": "7C368",
+    "airline": "濟州航空",
+    "kind": "LCC",
+    "departTime": "09:40",
+    "redEye": false,
+    "price": 1963
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 2997
+    },
+    {
+     "date": "2026-11-14",
+     "price": 4397
+    },
+    {
+     "date": "2026-11-15",
+     "price": 4397
+    },
+    {
+     "date": "2026-11-16",
+     "price": 4397
+    },
+    {
+     "date": "2026-11-17",
+     "price": 5132
+    },
+    {
+     "date": "2026-11-18",
+     "price": 5341
+    },
+    {
+     "date": "2026-11-19",
+     "price": 5231
+    },
+    {
+     "date": "2026-11-20",
+     "price": 5456
+    },
+    {
+     "date": "2026-11-21",
+     "price": 5476
+    },
+    {
+     "date": "2026-11-22",
+     "price": 5357
+    },
+    {
+     "date": "2026-11-23",
+     "price": 5444
+    },
+    {
+     "date": "2026-11-24",
+     "price": 5444
+    },
+    {
+     "date": "2026-11-25",
+     "price": 5341
+    },
+    {
+     "date": "2026-11-26",
+     "price": 5559
+    },
+    {
+     "date": "2026-11-27",
+     "price": 5559
+    },
+    {
+     "date": "2026-11-28",
+     "price": 5785
+    },
+    {
+     "date": "2026-11-29",
+     "price": 5666
+    },
+    {
+     "date": "2026-11-30",
+     "price": 5678
+    },
+    {
+     "date": "2026-12-01",
+     "price": 5559
+    },
+    {
+     "date": "2026-12-02",
+     "price": 5334
+    },
+    {
+     "date": "2026-12-03",
+     "price": 5334
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5228
+    },
+    {
+     "date": "2026-12-05",
+     "price": 5023
+    },
+    {
+     "date": "2026-12-06",
+     "price": 5023
+    },
+    {
+     "date": "2026-12-07",
+     "price": 4934
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4757
+    },
+    {
+     "date": "2026-12-09",
+     "price": 4571
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4491
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4392
+    },
+    {
+     "date": "2026-12-12",
+     "price": 4296
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 4367,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-PUS-2027-01-09-5",
+   "origin": "TPE",
+   "destination": "PUS",
+   "destCity": "釜山",
+   "region": "韓國",
+   "departureDate": "2027-01-09",
+   "returnDate": "2027-01-14",
+   "tripLength": 5,
+   "price": 3446,
+   "historicalMedian": 4013,
+   "historicalMean": 3798,
+   "historicalStd": 530,
+   "sampleSize": 54,
+   "z": -1.07,
+   "stops": 0,
+   "durationMinutes": 140,
+   "airline": "台灣虎航 / 釜山航空",
+   "outbound": {
+    "flightNo": "IT398",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "06:30",
+    "redEye": false,
+    "price": 1532
+   },
+   "inbound": {
+    "flightNo": "BX401",
+    "airline": "釜山航空",
+    "kind": "LCC",
+    "departTime": "09:30",
+    "redEye": false,
+    "price": 1914
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 3802
+    },
+    {
+     "date": "2026-11-14",
+     "price": 3669
+    },
+    {
+     "date": "2026-11-15",
+     "price": 3669
+    },
+    {
+     "date": "2026-11-16",
+     "price": 3887
+    },
+    {
+     "date": "2026-11-17",
+     "price": 3872
+    },
+    {
+     "date": "2026-11-18",
+     "price": 4031
+    },
+    {
+     "date": "2026-11-19",
+     "price": 3946
+    },
+    {
+     "date": "2026-11-20",
+     "price": 4022
+    },
+    {
+     "date": "2026-11-21",
+     "price": 3865
+    },
+    {
+     "date": "2026-11-22",
+     "price": null
+    },
+    {
+     "date": "2026-11-23",
+     "price": 3946
+    },
+    {
+     "date": "2026-11-24",
+     "price": 3887
+    },
+    {
+     "date": "2026-11-25",
+     "price": 3669
+    },
+    {
+     "date": "2026-11-26",
+     "price": 3754
+    },
+    {
+     "date": "2026-11-27",
+     "price": 3669
+    },
+    {
+     "date": "2026-11-28",
+     "price": 3754
+    },
+    {
+     "date": "2026-11-29",
+     "price": 3819
+    },
+    {
+     "date": "2026-11-30",
+     "price": 3887
+    },
+    {
+     "date": "2026-12-01",
+     "price": 3887
+    },
+    {
+     "date": "2026-12-02",
+     "price": 3887
+    },
+    {
+     "date": "2026-12-03",
+     "price": 3887
+    },
+    {
+     "date": "2026-12-04",
+     "price": 3887
+    },
+    {
+     "date": "2026-12-05",
+     "price": 3872
+    },
+    {
+     "date": "2026-12-06",
+     "price": 3642
+    },
+    {
+     "date": "2026-12-07",
+     "price": 3588
+    },
+    {
+     "date": "2026-12-08",
+     "price": 3653
+    },
+    {
+     "date": "2026-12-09",
+     "price": 3574
+    },
+    {
+     "date": "2026-12-10",
+     "price": 3509
+    },
+    {
+     "date": "2026-12-11",
+     "price": null
+    },
+    {
+     "date": "2026-12-12",
+     "price": 3446
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 4182,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-CJU-2027-02-17-7",
+   "origin": "TPE",
+   "destination": "CJU",
+   "destCity": "濟州",
+   "region": "韓國",
+   "departureDate": "2027-02-17",
+   "returnDate": "2027-02-24",
+   "tripLength": 7,
+   "price": 3127,
+   "historicalMedian": 3657,
+   "historicalMean": 3453,
+   "historicalStd": 485,
+   "sampleSize": 50,
+   "z": -1.09,
+   "stops": 0,
+   "durationMinutes": 130,
+   "airline": "濟州航空",
+   "outbound": {
+    "flightNo": "7C437",
+    "airline": "濟州航空",
+    "kind": "LCC",
+    "departTime": "02:10",
+    "redEye": true,
+    "price": 1446
+   },
+   "inbound": {
+    "flightNo": "7C438",
+    "airline": "濟州航空",
+    "kind": "LCC",
+    "departTime": "22:30",
+    "redEye": false,
+    "price": 1681
+   },
+   "redEye": true,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 3341
+    },
+    {
+     "date": "2026-11-14",
+     "price": 3400
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": 3361
+    },
+    {
+     "date": "2026-11-17",
+     "price": 3641
+    },
+    {
+     "date": "2026-11-18",
+     "price": 3602
+    },
+    {
+     "date": "2026-11-19",
+     "price": null
+    },
+    {
+     "date": "2026-11-20",
+     "price": 3602
+    },
+    {
+     "date": "2026-11-21",
+     "price": 3819
+    },
+    {
+     "date": "2026-11-22",
+     "price": 3891
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": 3602
+    },
+    {
+     "date": "2026-11-25",
+     "price": 3668
+    },
+    {
+     "date": "2026-11-26",
+     "price": 3819
+    },
+    {
+     "date": "2026-11-27",
+     "price": null
+    },
+    {
+     "date": "2026-11-28",
+     "price": 3538
+    },
+    {
+     "date": "2026-11-29",
+     "price": null
+    },
+    {
+     "date": "2026-11-30",
+     "price": 3525
+    },
+    {
+     "date": "2026-12-01",
+     "price": 3668
+    },
+    {
+     "date": "2026-12-02",
+     "price": 3517
+    },
+    {
+     "date": "2026-12-03",
+     "price": 3451
+    },
+    {
+     "date": "2026-12-04",
+     "price": 3379
+    },
+    {
+     "date": "2026-12-05",
+     "price": 3326
+    },
+    {
+     "date": "2026-12-06",
+     "price": 3195
+    },
+    {
+     "date": "2026-12-07",
+     "price": 3127
+    },
+    {
+     "date": "2026-12-08",
+     "price": 3127
+    },
+    {
+     "date": "2026-12-09",
+     "price": 2997
+    },
+    {
+     "date": "2026-12-10",
+     "price": 3127
+    },
+    {
+     "date": "2026-12-11",
+     "price": 3138
+    },
+    {
+     "date": "2026-12-12",
+     "price": 3127
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 4252,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-BKK-2027-04-11-9",
+   "origin": "TPE",
+   "destination": "BKK",
+   "destCity": "曼谷蘇凡納布",
+   "region": "東南亞",
+   "departureDate": "2027-04-11",
+   "returnDate": "2027-04-20",
+   "tripLength": 9,
+   "price": 3851,
+   "historicalMedian": 4829,
+   "historicalMean": 3922,
+   "historicalStd": 608,
+   "sampleSize": 2623,
+   "z": -1.61,
+   "stops": 0,
+   "durationMinutes": 230,
+   "airline": "泰國越捷 / 台灣虎航",
+   "outbound": {
+    "flightNo": "VZ478",
+    "airline": "泰國越捷",
+    "kind": "LCC",
+    "departTime": "15:10",
+    "redEye": false,
+    "price": 2081
+   },
+   "inbound": {
+    "flightNo": "IT481",
+    "airline": "台灣虎航",
+    "kind": "LCC",
+    "departTime": "12:10",
+    "redEye": false,
+    "price": 1770
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": null
+    },
+    {
+     "date": "2026-11-14",
+     "price": null
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": null
+    },
+    {
+     "date": "2026-11-17",
+     "price": null
+    },
+    {
+     "date": "2026-11-18",
+     "price": null
+    },
+    {
+     "date": "2026-11-19",
+     "price": null
+    },
+    {
+     "date": "2026-11-20",
+     "price": null
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": null
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": null
+    },
+    {
+     "date": "2026-11-26",
+     "price": null
+    },
+    {
+     "date": "2026-11-27",
+     "price": null
+    },
+    {
+     "date": "2026-11-28",
+     "price": null
+    },
+    {
+     "date": "2026-11-29",
+     "price": null
+    },
+    {
+     "date": "2026-11-30",
+     "price": null
+    },
+    {
+     "date": "2026-12-01",
+     "price": null
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": null
+    },
+    {
+     "date": "2026-12-05",
+     "price": null
+    },
+    {
+     "date": "2026-12-06",
+     "price": 3842
+    },
+    {
+     "date": "2026-12-07",
+     "price": 3998
+    },
+    {
+     "date": "2026-12-08",
+     "price": 3998
+    },
+    {
+     "date": "2026-12-09",
+     "price": 3923
+    },
+    {
+     "date": "2026-12-10",
+     "price": 3923
+    },
+    {
+     "date": "2026-12-11",
+     "price": 3851
+    },
+    {
+     "date": "2026-12-12",
+     "price": 3851
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 4705,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-DMK-2027-01-11-7",
+   "origin": "TPE",
+   "destination": "DMK",
+   "destCity": "曼谷廊曼",
+   "region": "東南亞",
+   "departureDate": "2027-01-11",
+   "returnDate": "2027-01-18",
+   "tripLength": 7,
+   "price": 3519,
+   "historicalMedian": 4195,
+   "historicalMean": 3989,
+   "historicalStd": 537,
+   "sampleSize": 54,
+   "z": -1.26,
+   "stops": 0,
+   "durationMinutes": 230,
+   "airline": "泰國亞洲航空",
+   "outbound": {
+    "flightNo": "FD507",
+    "airline": "泰國亞洲航空",
+    "kind": "LCC",
+    "departTime": "11:50",
+    "redEye": false,
+    "price": 1898
+   },
+   "inbound": {
+    "flightNo": "FD508",
+    "airline": "泰國亞洲航空",
+    "kind": "LCC",
+    "departTime": "04:10",
+    "redEye": true,
+    "price": 1621
+   },
+   "redEye": true,
+   "lccNoBaggage": true,
+   "remoteAirport": true,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 3883
+    },
+    {
+     "date": "2026-11-14",
+     "price": 3956
+    },
+    {
+     "date": "2026-11-15",
+     "price": 3956
+    },
+    {
+     "date": "2026-11-16",
+     "price": 3956
+    },
+    {
+     "date": "2026-11-17",
+     "price": 3958
+    },
+    {
+     "date": "2026-11-18",
+     "price": 3958
+    },
+    {
+     "date": "2026-11-19",
+     "price": 3958
+    },
+    {
+     "date": "2026-11-20",
+     "price": null
+    },
+    {
+     "date": "2026-11-21",
+     "price": 4042
+    },
+    {
+     "date": "2026-11-22",
+     "price": 4200
+    },
+    {
+     "date": "2026-11-23",
+     "price": 4285
+    },
+    {
+     "date": "2026-11-24",
+     "price": 4120
+    },
+    {
+     "date": "2026-11-25",
+     "price": 4036
+    },
+    {
+     "date": "2026-11-26",
+     "price": null
+    },
+    {
+     "date": "2026-11-27",
+     "price": 4116
+    },
+    {
+     "date": "2026-11-28",
+     "price": 4201
+    },
+    {
+     "date": "2026-11-29",
+     "price": 4130
+    },
+    {
+     "date": "2026-11-30",
+     "price": 4130
+    },
+    {
+     "date": "2026-12-01",
+     "price": 3969
+    },
+    {
+     "date": "2026-12-02",
+     "price": 3956
+    },
+    {
+     "date": "2026-12-03",
+     "price": 4036
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4121
+    },
+    {
+     "date": "2026-12-05",
+     "price": 4201
+    },
+    {
+     "date": "2026-12-06",
+     "price": 3956
+    },
+    {
+     "date": "2026-12-07",
+     "price": 3958
+    },
+    {
+     "date": "2026-12-08",
+     "price": 3732
+    },
+    {
+     "date": "2026-12-09",
+     "price": 3803
+    },
+    {
+     "date": "2026-12-10",
+     "price": 3511
+    },
+    {
+     "date": "2026-12-11",
+     "price": 3585
+    },
+    {
+     "date": "2026-12-12",
+     "price": 3519
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 4237,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-SIN-2027-02-04-5",
+   "origin": "TPE",
+   "destination": "SIN",
+   "destCity": "新加坡樟宜",
+   "region": "東南亞",
+   "departureDate": "2027-02-04",
+   "returnDate": "2027-02-09",
+   "tripLength": 5,
+   "price": 5348,
+   "historicalMedian": 11004,
+   "historicalMean": 8910,
+   "historicalStd": 1548,
+   "sampleSize": 56,
+   "z": -3.65,
+   "stops": 0,
+   "durationMinutes": 280,
+   "airline": "酷航",
+   "outbound": {
+    "flightNo": "TR550",
+    "airline": "酷航",
+    "kind": "LCC",
+    "departTime": "01:20",
+    "redEye": true,
+    "price": 3203
+   },
+   "inbound": {
+    "flightNo": "TR551",
+    "airline": "酷航",
+    "kind": "LCC",
+    "departTime": "18:50",
+    "redEye": false,
+    "price": 2145
+   },
+   "redEye": true,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 10660
+    },
+    {
+     "date": "2026-11-14",
+     "price": 10908
+    },
+    {
+     "date": "2026-11-15",
+     "price": 11166
+    },
+    {
+     "date": "2026-11-16",
+     "price": 11081
+    },
+    {
+     "date": "2026-11-17",
+     "price": 10813
+    },
+    {
+     "date": "2026-11-18",
+     "price": 11353
+    },
+    {
+     "date": "2026-11-19",
+     "price": 11621
+    },
+    {
+     "date": "2026-11-20",
+     "price": 11621
+    },
+    {
+     "date": "2026-11-21",
+     "price": 11434
+    },
+    {
+     "date": "2026-11-22",
+     "price": 11434
+    },
+    {
+     "date": "2026-11-23",
+     "price": 11901
+    },
+    {
+     "date": "2026-11-24",
+     "price": 11714
+    },
+    {
+     "date": "2026-11-25",
+     "price": 6029
+    },
+    {
+     "date": "2026-11-26",
+     "price": 5934
+    },
+    {
+     "date": "2026-11-27",
+     "price": 5792
+    },
+    {
+     "date": "2026-11-28",
+     "price": 5792
+    },
+    {
+     "date": "2026-11-29",
+     "price": 6081
+    },
+    {
+     "date": "2026-11-30",
+     "price": 11534
+    },
+    {
+     "date": "2026-12-01",
+     "price": 11254
+    },
+    {
+     "date": "2026-12-02",
+     "price": 10986
+    },
+    {
+     "date": "2026-12-03",
+     "price": 10986
+    },
+    {
+     "date": "2026-12-04",
+     "price": 11254
+    },
+    {
+     "date": "2026-12-05",
+     "price": 5565
+    },
+    {
+     "date": "2026-12-06",
+     "price": 5435
+    },
+    {
+     "date": "2026-12-07",
+     "price": 5188
+    },
+    {
+     "date": "2026-12-08",
+     "price": 5101
+    },
+    {
+     "date": "2026-12-09",
+     "price": 5101
+    },
+    {
+     "date": "2026-12-10",
+     "price": 5309
+    },
+    {
+     "date": "2026-12-11",
+     "price": 5348
+    },
+    {
+     "date": "2026-12-12",
+     "price": 5348
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 9601,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.484,
+     "saleFrom": "2026-12-10",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.484,
+     "saleFrom": "2026-12-10",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "TPE-SIN-2027-01-18-3",
+   "origin": "TPE",
+   "destination": "SIN",
+   "destCity": "新加坡樟宜",
+   "region": "東南亞",
+   "departureDate": "2027-01-18",
+   "returnDate": "2027-01-21",
+   "tripLength": 3,
+   "price": 2710,
+   "historicalMedian": 5404,
+   "historicalMean": 4305,
+   "historicalStd": 758,
+   "sampleSize": 56,
+   "z": -3.56,
+   "stops": 0,
+   "durationMinutes": 280,
+   "airline": "酷航",
+   "outbound": {
+    "flightNo": "TR550",
+    "airline": "酷航",
+    "kind": "LCC",
+    "departTime": "01:20",
+    "redEye": true,
+    "price": 1383
+   },
+   "inbound": {
+    "flightNo": "TR551",
+    "airline": "酷航",
+    "kind": "LCC",
+    "departTime": "18:50",
+    "redEye": false,
+    "price": 1327
+   },
+   "redEye": true,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 5575
+    },
+    {
+     "date": "2026-11-14",
+     "price": 5460
+    },
+    {
+     "date": "2026-11-15",
+     "price": 5460
+    },
+    {
+     "date": "2026-11-16",
+     "price": 5241
+    },
+    {
+     "date": "2026-11-17",
+     "price": 5241
+    },
+    {
+     "date": "2026-11-18",
+     "price": 5245
+    },
+    {
+     "date": "2026-11-19",
+     "price": 5679
+    },
+    {
+     "date": "2026-11-20",
+     "price": 5455
+    },
+    {
+     "date": "2026-11-21",
+     "price": 5567
+    },
+    {
+     "date": "2026-11-22",
+     "price": 5348
+    },
+    {
+     "date": "2026-11-23",
+     "price": 5348
+    },
+    {
+     "date": "2026-11-24",
+     "price": 5358
+    },
+    {
+     "date": "2026-11-25",
+     "price": 2773
+    },
+    {
+     "date": "2026-11-26",
+     "price": 2820
+    },
+    {
+     "date": "2026-11-27",
+     "price": 2820
+    },
+    {
+     "date": "2026-11-28",
+     "price": 2879
+    },
+    {
+     "date": "2026-11-29",
+     "price": 2879
+    },
+    {
+     "date": "2026-11-30",
+     "price": 5455
+    },
+    {
+     "date": "2026-12-01",
+     "price": 5460
+    },
+    {
+     "date": "2026-12-02",
+     "price": 5455
+    },
+    {
+     "date": "2026-12-03",
+     "price": 5348
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5567
+    },
+    {
+     "date": "2026-12-05",
+     "price": 2710
+    },
+    {
+     "date": "2026-12-06",
+     "price": 2709
+    },
+    {
+     "date": "2026-12-07",
+     "price": 2553
+    },
+    {
+     "date": "2026-12-08",
+     "price": 2501
+    },
+    {
+     "date": "2026-12-09",
+     "price": 2451
+    },
+    {
+     "date": "2026-12-10",
+     "price": 2764
+    },
+    {
+     "date": "2026-12-11",
+     "price": 2710
+    },
+    {
+     "date": "2026-12-12",
+     "price": 2710
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 5595,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.484,
+     "saleFrom": "2026-12-10",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.484,
+     "saleFrom": "2026-12-10",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "TPE-SIN-2027-02-20-3",
+   "origin": "TPE",
+   "destination": "SIN",
+   "destCity": "新加坡樟宜",
+   "region": "東南亞",
+   "departureDate": "2027-02-20",
+   "returnDate": "2027-02-23",
+   "tripLength": 3,
+   "price": 3006,
+   "historicalMedian": 5811,
+   "historicalMean": 5344,
+   "historicalStd": 813,
+   "sampleSize": 56,
+   "z": -3.45,
+   "stops": 0,
+   "durationMinutes": 280,
+   "airline": "酷航",
+   "outbound": {
+    "flightNo": "TR550",
+    "airline": "酷航",
+    "kind": "LCC",
+    "departTime": "01:20",
+    "redEye": true,
+    "price": 1829
+   },
+   "inbound": {
+    "flightNo": "TR551",
+    "airline": "酷航",
+    "kind": "LCC",
+    "departTime": "18:50",
+    "redEye": false,
+    "price": 1177
+   },
+   "redEye": true,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 5887
+    },
+    {
+     "date": "2026-11-14",
+     "price": 5986
+    },
+    {
+     "date": "2026-11-15",
+     "price": 5986
+    },
+    {
+     "date": "2026-11-16",
+     "price": 6230
+    },
+    {
+     "date": "2026-11-17",
+     "price": 6029
+    },
+    {
+     "date": "2026-11-18",
+     "price": 5934
+    },
+    {
+     "date": "2026-11-19",
+     "price": 6176
+    },
+    {
+     "date": "2026-11-20",
+     "price": 6330
+    },
+    {
+     "date": "2026-11-21",
+     "price": 6235
+    },
+    {
+     "date": "2026-11-22",
+     "price": 6081
+    },
+    {
+     "date": "2026-11-23",
+     "price": 6176
+    },
+    {
+     "date": "2026-11-24",
+     "price": 5887
+    },
+    {
+     "date": "2026-11-25",
+     "price": 5656
+    },
+    {
+     "date": "2026-11-26",
+     "price": 5565
+    },
+    {
+     "date": "2026-11-27",
+     "price": 5526
+    },
+    {
+     "date": "2026-11-28",
+     "price": 5751
+    },
+    {
+     "date": "2026-11-29",
+     "price": 5952
+    },
+    {
+     "date": "2026-11-30",
+     "price": 5720
+    },
+    {
+     "date": "2026-12-01",
+     "price": 5720
+    },
+    {
+     "date": "2026-12-02",
+     "price": 5850
+    },
+    {
+     "date": "2026-12-03",
+     "price": 5720
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5473
+    },
+    {
+     "date": "2026-12-05",
+     "price": 4254
+    },
+    {
+     "date": "2026-12-06",
+     "price": 3194
+    },
+    {
+     "date": "2026-12-07",
+     "price": 3149
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4289
+    },
+    {
+     "date": "2026-12-09",
+     "price": 4289
+    },
+    {
+     "date": "2026-12-10",
+     "price": 3035
+    },
+    {
+     "date": "2026-12-11",
+     "price": 2889
+    },
+    {
+     "date": "2026-12-12",
+     "price": 3006
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 5864,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.413,
+     "saleFrom": "2026-12-10",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.484,
+     "saleFrom": "2026-12-10",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "TPE-SGN-2027-04-11-9",
+   "origin": "TPE",
+   "destination": "SGN",
+   "destCity": "胡志明市",
+   "region": "東南亞",
+   "departureDate": "2027-04-11",
+   "returnDate": "2027-04-20",
+   "tripLength": 9,
+   "price": 4854,
+   "historicalMedian": 5726,
+   "historicalMean": 4780,
+   "historicalStd": 600,
+   "sampleSize": 2580,
+   "z": -1.45,
+   "stops": 0,
+   "durationMinutes": 210,
+   "airline": "越捷航空 / 中華航空",
+   "outbound": {
+    "flightNo": "VJ624",
+    "airline": "越捷航空",
+    "kind": "LCC",
+    "departTime": "14:40",
+    "redEye": false,
+    "price": 1636
+   },
+   "inbound": {
+    "flightNo": "CI621",
+    "airline": "中華航空",
+    "kind": "FSC",
+    "departTime": "14:10",
+    "redEye": false,
+    "price": 3218
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": null
+    },
+    {
+     "date": "2026-11-14",
+     "price": null
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": null
+    },
+    {
+     "date": "2026-11-17",
+     "price": null
+    },
+    {
+     "date": "2026-11-18",
+     "price": null
+    },
+    {
+     "date": "2026-11-19",
+     "price": null
+    },
+    {
+     "date": "2026-11-20",
+     "price": null
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": null
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": null
+    },
+    {
+     "date": "2026-11-26",
+     "price": null
+    },
+    {
+     "date": "2026-11-27",
+     "price": null
+    },
+    {
+     "date": "2026-11-28",
+     "price": null
+    },
+    {
+     "date": "2026-11-29",
+     "price": null
+    },
+    {
+     "date": "2026-11-30",
+     "price": null
+    },
+    {
+     "date": "2026-12-01",
+     "price": null
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": null
+    },
+    {
+     "date": "2026-12-05",
+     "price": null
+    },
+    {
+     "date": "2026-12-06",
+     "price": 4795
+    },
+    {
+     "date": "2026-12-07",
+     "price": 4854
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4728
+    },
+    {
+     "date": "2026-12-09",
+     "price": 4795
+    },
+    {
+     "date": "2026-12-10",
+     "price": null
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4728
+    },
+    {
+     "date": "2026-12-12",
+     "price": 4854
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 5687,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-HAN-2027-03-13-5",
+   "origin": "TPE",
+   "destination": "HAN",
+   "destCity": "河內",
+   "region": "東南亞",
+   "departureDate": "2027-03-13",
+   "returnDate": "2027-03-18",
+   "tripLength": 5,
+   "price": 3888,
+   "historicalMedian": 4678,
+   "historicalMean": 4533,
+   "historicalStd": 662,
+   "sampleSize": 51,
+   "z": -1.19,
+   "stops": 0,
+   "durationMinutes": 200,
+   "airline": "越捷航空",
+   "outbound": {
+    "flightNo": "VJ661",
+    "airline": "越捷航空",
+    "kind": "LCC",
+    "departTime": "23:30",
+    "redEye": true,
+    "price": 1917
+   },
+   "inbound": {
+    "flightNo": "VJ662",
+    "airline": "越捷航空",
+    "kind": "LCC",
+    "departTime": "18:40",
+    "redEye": false,
+    "price": 1971
+   },
+   "redEye": true,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 4299
+    },
+    {
+     "date": "2026-11-14",
+     "price": 4140
+    },
+    {
+     "date": "2026-11-15",
+     "price": 4140
+    },
+    {
+     "date": "2026-11-16",
+     "price": 4053
+    },
+    {
+     "date": "2026-11-17",
+     "price": null
+    },
+    {
+     "date": "2026-11-18",
+     "price": 4131
+    },
+    {
+     "date": "2026-11-19",
+     "price": 4299
+    },
+    {
+     "date": "2026-11-20",
+     "price": 4749
+    },
+    {
+     "date": "2026-11-21",
+     "price": 4845
+    },
+    {
+     "date": "2026-11-22",
+     "price": 5045
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": 5056
+    },
+    {
+     "date": "2026-11-26",
+     "price": 5045
+    },
+    {
+     "date": "2026-11-27",
+     "price": 4847
+    },
+    {
+     "date": "2026-11-28",
+     "price": 4569
+    },
+    {
+     "date": "2026-11-29",
+     "price": 4755
+    },
+    {
+     "date": "2026-11-30",
+     "price": 4657
+    },
+    {
+     "date": "2026-12-01",
+     "price": null
+    },
+    {
+     "date": "2026-12-02",
+     "price": 4657
+    },
+    {
+     "date": "2026-12-03",
+     "price": 4657
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4569
+    },
+    {
+     "date": "2026-12-05",
+     "price": 4749
+    },
+    {
+     "date": "2026-12-06",
+     "price": 4749
+    },
+    {
+     "date": "2026-12-07",
+     "price": 4472
+    },
+    {
+     "date": "2026-12-08",
+     "price": null
+    },
+    {
+     "date": "2026-12-09",
+     "price": 4297
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4047
+    },
+    {
+     "date": "2026-12-11",
+     "price": 3966
+    },
+    {
+     "date": "2026-12-12",
+     "price": 3888
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 3669,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-DAD-2027-03-24-3",
+   "origin": "TPE",
+   "destination": "DAD",
+   "destCity": "峴港",
+   "region": "東南亞",
+   "departureDate": "2027-03-24",
+   "returnDate": "2027-03-27",
+   "tripLength": 3,
+   "price": 4736,
+   "historicalMedian": 5740,
+   "historicalMean": 5565,
+   "historicalStd": 703,
+   "sampleSize": 51,
+   "z": -1.43,
+   "stops": 0,
+   "durationMinutes": 175,
+   "airline": "越捷航空 / 中華航空",
+   "outbound": {
+    "flightNo": "VJ694",
+    "airline": "越捷航空",
+    "kind": "LCC",
+    "departTime": "15:20",
+    "redEye": false,
+    "price": 1657
+   },
+   "inbound": {
+    "flightNo": "CI693",
+    "airline": "中華航空",
+    "kind": "FSC",
+    "departTime": "13:00",
+    "redEye": false,
+    "price": 3079
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 5486
+    },
+    {
+     "date": "2026-11-14",
+     "price": 5486
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": 5630
+    },
+    {
+     "date": "2026-11-17",
+     "price": 5783
+    },
+    {
+     "date": "2026-11-18",
+     "price": null
+    },
+    {
+     "date": "2026-11-19",
+     "price": 5859
+    },
+    {
+     "date": "2026-11-20",
+     "price": 6019
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": 5869
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": 5799
+    },
+    {
+     "date": "2026-11-25",
+     "price": 5869
+    },
+    {
+     "date": "2026-11-26",
+     "price": 5799
+    },
+    {
+     "date": "2026-11-27",
+     "price": 5869
+    },
+    {
+     "date": "2026-11-28",
+     "price": 5799
+    },
+    {
+     "date": "2026-11-29",
+     "price": 5639
+    },
+    {
+     "date": "2026-11-30",
+     "price": 5709
+    },
+    {
+     "date": "2026-12-01",
+     "price": 5486
+    },
+    {
+     "date": "2026-12-02",
+     "price": 5482
+    },
+    {
+     "date": "2026-12-03",
+     "price": 5556
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5338
+    },
+    {
+     "date": "2026-12-05",
+     "price": 5270
+    },
+    {
+     "date": "2026-12-06",
+     "price": null
+    },
+    {
+     "date": "2026-12-07",
+     "price": 5482
+    },
+    {
+     "date": "2026-12-08",
+     "price": 5341
+    },
+    {
+     "date": "2026-12-09",
+     "price": 5267
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4930
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4804
+    },
+    {
+     "date": "2026-12-12",
+     "price": 4736
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 5372,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-CEB-2026-12-28-3",
+   "origin": "TPE",
+   "destination": "CEB",
+   "destCity": "宿霧",
+   "region": "東南亞",
+   "departureDate": "2026-12-28",
+   "returnDate": "2026-12-31",
+   "tripLength": 3,
+   "price": 9951,
+   "historicalMedian": 11362,
+   "historicalMean": 10441,
+   "historicalStd": 1374,
+   "sampleSize": 52,
+   "z": -1.03,
+   "stops": 0,
+   "durationMinutes": 175,
+   "airline": "中華航空 / 菲律賓航空",
+   "outbound": {
+    "flightNo": "CI770",
+    "airline": "中華航空",
+    "kind": "FSC",
+    "departTime": "09:40",
+    "redEye": false,
+    "price": 5566
+   },
+   "inbound": {
+    "flightNo": "PR767",
+    "airline": "菲律賓航空",
+    "kind": "FSC",
+    "departTime": "07:40",
+    "redEye": false,
+    "price": 4385
+   },
+   "redEye": false,
+   "lccNoBaggage": false,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": null
+    },
+    {
+     "date": "2026-11-14",
+     "price": 10488
+    },
+    {
+     "date": "2026-11-15",
+     "price": 10242
+    },
+    {
+     "date": "2026-11-16",
+     "price": 10488
+    },
+    {
+     "date": "2026-11-17",
+     "price": 10744
+    },
+    {
+     "date": "2026-11-18",
+     "price": 10744
+    },
+    {
+     "date": "2026-11-19",
+     "price": 10744
+    },
+    {
+     "date": "2026-11-20",
+     "price": 10323
+    },
+    {
+     "date": "2026-11-21",
+     "price": 10488
+    },
+    {
+     "date": "2026-11-22",
+     "price": 10488
+    },
+    {
+     "date": "2026-11-23",
+     "price": 10414
+    },
+    {
+     "date": "2026-11-24",
+     "price": 10242
+    },
+    {
+     "date": "2026-11-25",
+     "price": 10242
+    },
+    {
+     "date": "2026-11-26",
+     "price": null
+    },
+    {
+     "date": "2026-11-27",
+     "price": 10242
+    },
+    {
+     "date": "2026-11-28",
+     "price": 10916
+    },
+    {
+     "date": "2026-11-29",
+     "price": 10916
+    },
+    {
+     "date": "2026-11-30",
+     "price": 11282
+    },
+    {
+     "date": "2026-12-01",
+     "price": 11362
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": 9512
+    },
+    {
+     "date": "2026-12-04",
+     "price": 9789
+    },
+    {
+     "date": "2026-12-05",
+     "price": 9512
+    },
+    {
+     "date": "2026-12-06",
+     "price": 9405
+    },
+    {
+     "date": "2026-12-07",
+     "price": 10744
+    },
+    {
+     "date": "2026-12-08",
+     "price": null
+    },
+    {
+     "date": "2026-12-09",
+     "price": 10916
+    },
+    {
+     "date": "2026-12-10",
+     "price": 10593
+    },
+    {
+     "date": "2026-12-11",
+     "price": 10178
+    },
+    {
+     "date": "2026-12-12",
+     "price": 9951
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 11120,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-HKG-2027-03-29-2",
+   "origin": "TPE",
+   "destination": "HKG",
+   "destCity": "香港",
+   "region": "港澳",
+   "departureDate": "2027-03-29",
+   "returnDate": "2027-03-31",
+   "tripLength": 2,
+   "price": 4247,
+   "historicalMedian": 5073,
+   "historicalMean": 4990,
+   "historicalStd": 678,
+   "sampleSize": 54,
+   "z": -1.22,
+   "stops": 0,
+   "durationMinutes": 95,
+   "airline": "國泰航空 / 香港快運",
+   "outbound": {
+    "flightNo": "CX807",
+    "airline": "國泰航空",
+    "kind": "FSC",
+    "departTime": "10:00",
+    "redEye": false,
+    "price": 2585
+   },
+   "inbound": {
+    "flightNo": "UO810",
+    "airline": "香港快運",
+    "kind": "LCC",
+    "departTime": "09:50",
+    "redEye": false,
+    "price": 1662
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": null
+    },
+    {
+     "date": "2026-11-14",
+     "price": null
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": 4984
+    },
+    {
+     "date": "2026-11-17",
+     "price": 4984
+    },
+    {
+     "date": "2026-11-18",
+     "price": 5064
+    },
+    {
+     "date": "2026-11-19",
+     "price": 5064
+    },
+    {
+     "date": "2026-11-20",
+     "price": 5187
+    },
+    {
+     "date": "2026-11-21",
+     "price": 5236
+    },
+    {
+     "date": "2026-11-22",
+     "price": 5316
+    },
+    {
+     "date": "2026-11-23",
+     "price": 5107
+    },
+    {
+     "date": "2026-11-24",
+     "price": 5107
+    },
+    {
+     "date": "2026-11-25",
+     "price": 5187
+    },
+    {
+     "date": "2026-11-26",
+     "price": 5064
+    },
+    {
+     "date": "2026-11-27",
+     "price": 4908
+    },
+    {
+     "date": "2026-11-28",
+     "price": 4865
+    },
+    {
+     "date": "2026-11-29",
+     "price": 5147
+    },
+    {
+     "date": "2026-11-30",
+     "price": 5147
+    },
+    {
+     "date": "2026-12-01",
+     "price": 5147
+    },
+    {
+     "date": "2026-12-02",
+     "price": 5270
+    },
+    {
+     "date": "2026-12-03",
+     "price": 5233
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5147
+    },
+    {
+     "date": "2026-12-05",
+     "price": 5028
+    },
+    {
+     "date": "2026-12-06",
+     "price": 4804
+    },
+    {
+     "date": "2026-12-07",
+     "price": 4721
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4721
+    },
+    {
+     "date": "2026-12-09",
+     "price": 4535
+    },
+    {
+     "date": "2026-12-10",
+     "price": 4459
+    },
+    {
+     "date": "2026-12-11",
+     "price": 4315
+    },
+    {
+     "date": "2026-12-12",
+     "price": 4247
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 4883,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-LAX-2027-04-07-14",
+   "origin": "TPE",
+   "destination": "LAX",
+   "destCity": "洛杉磯",
+   "region": "北美",
+   "departureDate": "2027-04-07",
+   "returnDate": "2027-04-21",
+   "tripLength": 14,
+   "price": 25316,
+   "historicalMedian": 29499,
+   "historicalMean": 26315,
+   "historicalStd": 3183,
+   "sampleSize": 2628,
+   "z": -1.31,
+   "stops": 0,
+   "durationMinutes": 720,
+   "airline": "星宇航空",
+   "outbound": {
+    "flightNo": "JX881",
+    "airline": "星宇航空",
+    "kind": "FSC",
+    "departTime": "21:20",
+    "redEye": false,
+    "price": 14283
+   },
+   "inbound": {
+    "flightNo": "JX882",
+    "airline": "星宇航空",
+    "kind": "FSC",
+    "departTime": "01:30",
+    "redEye": true,
+    "price": 11033
+   },
+   "redEye": true,
+   "lccNoBaggage": false,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": null
+    },
+    {
+     "date": "2026-11-14",
+     "price": null
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": null
+    },
+    {
+     "date": "2026-11-17",
+     "price": null
+    },
+    {
+     "date": "2026-11-18",
+     "price": null
+    },
+    {
+     "date": "2026-11-19",
+     "price": null
+    },
+    {
+     "date": "2026-11-20",
+     "price": null
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": null
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": null
+    },
+    {
+     "date": "2026-11-26",
+     "price": null
+    },
+    {
+     "date": "2026-11-27",
+     "price": null
+    },
+    {
+     "date": "2026-11-28",
+     "price": null
+    },
+    {
+     "date": "2026-11-29",
+     "price": null
+    },
+    {
+     "date": "2026-11-30",
+     "price": null
+    },
+    {
+     "date": "2026-12-01",
+     "price": null
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": null
+    },
+    {
+     "date": "2026-12-05",
+     "price": null
+    },
+    {
+     "date": "2026-12-06",
+     "price": null
+    },
+    {
+     "date": "2026-12-07",
+     "price": 26506
+    },
+    {
+     "date": "2026-12-08",
+     "price": 26957
+    },
+    {
+     "date": "2026-12-09",
+     "price": null
+    },
+    {
+     "date": "2026-12-10",
+     "price": 25899
+    },
+    {
+     "date": "2026-12-11",
+     "price": 25899
+    },
+    {
+     "date": "2026-12-12",
+     "price": 25316
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 28104,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-SFO-2027-04-06-14",
+   "origin": "TPE",
+   "destination": "SFO",
+   "destCity": "舊金山",
+   "region": "北美",
+   "departureDate": "2027-04-06",
+   "returnDate": "2027-04-20",
+   "tripLength": 14,
+   "price": 19110,
+   "historicalMedian": 22885,
+   "historicalMean": 20003,
+   "historicalStd": 2271,
+   "sampleSize": 2629,
+   "z": -1.66,
+   "stops": 1,
+   "durationMinutes": 955,
+   "airline": "ZIPAIR / 星宇航空",
+   "outbound": {
+    "flightNo": "ZG122",
+    "airline": "ZIPAIR",
+    "kind": "LCC",
+    "departTime": "08:30",
+    "redEye": false,
+    "price": 7489
+   },
+   "inbound": {
+    "flightNo": "JX121",
+    "airline": "星宇航空",
+    "kind": "FSC",
+    "departTime": "00:30",
+    "redEye": true,
+    "price": 11621
+   },
+   "redEye": true,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": null
+    },
+    {
+     "date": "2026-11-14",
+     "price": null
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": null
+    },
+    {
+     "date": "2026-11-17",
+     "price": null
+    },
+    {
+     "date": "2026-11-18",
+     "price": null
+    },
+    {
+     "date": "2026-11-19",
+     "price": null
+    },
+    {
+     "date": "2026-11-20",
+     "price": null
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": null
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": null
+    },
+    {
+     "date": "2026-11-26",
+     "price": null
+    },
+    {
+     "date": "2026-11-27",
+     "price": null
+    },
+    {
+     "date": "2026-11-28",
+     "price": null
+    },
+    {
+     "date": "2026-11-29",
+     "price": null
+    },
+    {
+     "date": "2026-11-30",
+     "price": null
+    },
+    {
+     "date": "2026-12-01",
+     "price": null
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": null
+    },
+    {
+     "date": "2026-12-05",
+     "price": null
+    },
+    {
+     "date": "2026-12-06",
+     "price": 19889
+    },
+    {
+     "date": "2026-12-07",
+     "price": 20539
+    },
+    {
+     "date": "2026-12-08",
+     "price": 20539
+    },
+    {
+     "date": "2026-12-09",
+     "price": 20207
+    },
+    {
+     "date": "2026-12-10",
+     "price": 19733
+    },
+    {
+     "date": "2026-12-11",
+     "price": 19110
+    },
+    {
+     "date": "2026-12-12",
+     "price": 19110
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 20427,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-YVR-2027-01-11-10",
+   "origin": "TPE",
+   "destination": "YVR",
+   "destCity": "溫哥華",
+   "region": "北美",
+   "departureDate": "2027-01-11",
+   "returnDate": "2027-01-21",
+   "tripLength": 10,
+   "price": 18842,
+   "historicalMedian": 27457,
+   "historicalMean": 26142,
+   "historicalStd": 3330,
+   "sampleSize": 52,
+   "z": -2.59,
+   "stops": 0,
+   "durationMinutes": 660,
+   "airline": "加拿大航空",
+   "outbound": {
+    "flightNo": "AC153",
+    "airline": "加拿大航空",
+    "kind": "FSC",
+    "departTime": "19:40",
+    "redEye": false,
+    "price": 9319
+   },
+   "inbound": {
+    "flightNo": "AC154",
+    "airline": "加拿大航空",
+    "kind": "FSC",
+    "departTime": "13:30",
+    "redEye": false,
+    "price": 9523
+   },
+   "redEye": false,
+   "lccNoBaggage": false,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 27016
+    },
+    {
+     "date": "2026-11-14",
+     "price": 26502
+    },
+    {
+     "date": "2026-11-15",
+     "price": 26502
+    },
+    {
+     "date": "2026-11-16",
+     "price": 27583
+    },
+    {
+     "date": "2026-11-17",
+     "price": 27016
+    },
+    {
+     "date": "2026-11-18",
+     "price": 27552
+    },
+    {
+     "date": "2026-11-19",
+     "price": 27552
+    },
+    {
+     "date": "2026-11-20",
+     "price": 27564
+    },
+    {
+     "date": "2026-11-21",
+     "price": 27564
+    },
+    {
+     "date": "2026-11-22",
+     "price": 27040
+    },
+    {
+     "date": "2026-11-23",
+     "price": 27564
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": 27040
+    },
+    {
+     "date": "2026-11-26",
+     "price": 26483
+    },
+    {
+     "date": "2026-11-27",
+     "price": null
+    },
+    {
+     "date": "2026-11-28",
+     "price": 26483
+    },
+    {
+     "date": "2026-11-29",
+     "price": 26483
+    },
+    {
+     "date": "2026-11-30",
+     "price": 26483
+    },
+    {
+     "date": "2026-12-01",
+     "price": 26483
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": 27564
+    },
+    {
+     "date": "2026-12-04",
+     "price": null
+    },
+    {
+     "date": "2026-12-05",
+     "price": 26471
+    },
+    {
+     "date": "2026-12-06",
+     "price": 25947
+    },
+    {
+     "date": "2026-12-07",
+     "price": 25444
+    },
+    {
+     "date": "2026-12-08",
+     "price": 25947
+    },
+    {
+     "date": "2026-12-09",
+     "price": 25957
+    },
+    {
+     "date": "2026-12-10",
+     "price": 18469
+    },
+    {
+     "date": "2026-12-11",
+     "price": 18849
+    },
+    {
+     "date": "2026-12-12",
+     "price": 18842
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 26915,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.263,
+     "saleFrom": "2026-12-10",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.263,
+     "saleFrom": "2026-12-10",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "TPE-YVR-2027-03-16-7",
+   "origin": "TPE",
+   "destination": "YVR",
+   "destCity": "溫哥華",
+   "region": "北美",
+   "departureDate": "2027-03-16",
+   "returnDate": "2027-03-23",
+   "tripLength": 7,
+   "price": 18514,
+   "historicalMedian": 26557,
+   "historicalMean": 25304,
+   "historicalStd": 3214,
+   "sampleSize": 52,
+   "z": -2.5,
+   "stops": 0,
+   "durationMinutes": 660,
+   "airline": "加拿大航空",
+   "outbound": {
+    "flightNo": "AC153",
+    "airline": "加拿大航空",
+    "kind": "FSC",
+    "departTime": "19:40",
+    "redEye": false,
+    "price": 8602
+   },
+   "inbound": {
+    "flightNo": "AC154",
+    "airline": "加拿大航空",
+    "kind": "FSC",
+    "departTime": "13:30",
+    "redEye": false,
+    "price": 9912
+   },
+   "redEye": false,
+   "lccNoBaggage": false,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 25947
+    },
+    {
+     "date": "2026-11-14",
+     "price": 25444
+    },
+    {
+     "date": "2026-11-15",
+     "price": 25947
+    },
+    {
+     "date": "2026-11-16",
+     "price": 25444
+    },
+    {
+     "date": "2026-11-17",
+     "price": 24960
+    },
+    {
+     "date": "2026-11-18",
+     "price": 25444
+    },
+    {
+     "date": "2026-11-19",
+     "price": 25444
+    },
+    {
+     "date": "2026-11-20",
+     "price": 25433
+    },
+    {
+     "date": "2026-11-21",
+     "price": 25463
+    },
+    {
+     "date": "2026-11-22",
+     "price": 24988
+    },
+    {
+     "date": "2026-11-23",
+     "price": 24988
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": 24939
+    },
+    {
+     "date": "2026-11-26",
+     "price": 25957
+    },
+    {
+     "date": "2026-11-27",
+     "price": null
+    },
+    {
+     "date": "2026-11-28",
+     "price": 26502
+    },
+    {
+     "date": "2026-11-29",
+     "price": 27016
+    },
+    {
+     "date": "2026-11-30",
+     "price": 26471
+    },
+    {
+     "date": "2026-12-01",
+     "price": 26471
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": 27007
+    },
+    {
+     "date": "2026-12-04",
+     "price": null
+    },
+    {
+     "date": "2026-12-05",
+     "price": 26471
+    },
+    {
+     "date": "2026-12-06",
+     "price": 27007
+    },
+    {
+     "date": "2026-12-07",
+     "price": 26483
+    },
+    {
+     "date": "2026-12-08",
+     "price": 25444
+    },
+    {
+     "date": "2026-12-09",
+     "price": 25980
+    },
+    {
+     "date": "2026-12-10",
+     "price": 18476
+    },
+    {
+     "date": "2026-12-11",
+     "price": 18865
+    },
+    {
+     "date": "2026-12-12",
+     "price": 18514
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 25953,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.263,
+     "saleFrom": "2026-12-10",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.263,
+     "saleFrom": "2026-12-10",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "TPE-YVR-2027-02-11-14",
+   "origin": "TPE",
+   "destination": "YVR",
+   "destCity": "溫哥華",
+   "region": "北美",
+   "departureDate": "2027-02-11",
+   "returnDate": "2027-02-25",
+   "tripLength": 14,
+   "price": 23067,
+   "historicalMedian": 32460,
+   "historicalMean": 31817,
+   "historicalStd": 3920,
+   "sampleSize": 52,
+   "z": -2.4,
+   "stops": 0,
+   "durationMinutes": 660,
+   "airline": "加拿大航空",
+   "outbound": {
+    "flightNo": "AC153",
+    "airline": "加拿大航空",
+    "kind": "FSC",
+    "departTime": "19:40",
+    "redEye": false,
+    "price": 12330
+   },
+   "inbound": {
+    "flightNo": "AC154",
+    "airline": "加拿大航空",
+    "kind": "FSC",
+    "departTime": "13:30",
+    "redEye": false,
+    "price": 10737
+   },
+   "redEye": false,
+   "lccNoBaggage": false,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 31767
+    },
+    {
+     "date": "2026-11-14",
+     "price": 31767
+    },
+    {
+     "date": "2026-11-15",
+     "price": 32460
+    },
+    {
+     "date": "2026-11-16",
+     "price": 33063
+    },
+    {
+     "date": "2026-11-17",
+     "price": 33063
+    },
+    {
+     "date": "2026-11-18",
+     "price": 33691
+    },
+    {
+     "date": "2026-11-19",
+     "price": 33784
+    },
+    {
+     "date": "2026-11-20",
+     "price": 32460
+    },
+    {
+     "date": "2026-11-21",
+     "price": 32460
+    },
+    {
+     "date": "2026-11-22",
+     "price": 33063
+    },
+    {
+     "date": "2026-11-23",
+     "price": 32460
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": 33063
+    },
+    {
+     "date": "2026-11-26",
+     "price": 33691
+    },
+    {
+     "date": "2026-11-27",
+     "price": null
+    },
+    {
+     "date": "2026-11-28",
+     "price": 33784
+    },
+    {
+     "date": "2026-11-29",
+     "price": 33063
+    },
+    {
+     "date": "2026-11-30",
+     "price": 32460
+    },
+    {
+     "date": "2026-12-01",
+     "price": 32460
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": 32460
+    },
+    {
+     "date": "2026-12-04",
+     "price": null
+    },
+    {
+     "date": "2026-12-05",
+     "price": 32370
+    },
+    {
+     "date": "2026-12-06",
+     "price": 31767
+    },
+    {
+     "date": "2026-12-07",
+     "price": 31187
+    },
+    {
+     "date": "2026-12-08",
+     "price": 31187
+    },
+    {
+     "date": "2026-12-09",
+     "price": 31767
+    },
+    {
+     "date": "2026-12-10",
+     "price": 23067
+    },
+    {
+     "date": "2026-12-11",
+     "price": 23067
+    },
+    {
+     "date": "2026-12-12",
+     "price": 23067
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 31882,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.263,
+     "saleFrom": "2026-12-10",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.263,
+     "saleFrom": "2026-12-10",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "TPE-CDG-2027-04-07-14",
+   "origin": "TPE",
+   "destination": "CDG",
+   "destCity": "巴黎",
+   "region": "歐洲",
+   "departureDate": "2027-04-07",
+   "returnDate": "2027-04-21",
+   "tripLength": 14,
+   "price": 20957,
+   "historicalMedian": 23870,
+   "historicalMean": 21288,
+   "historicalStd": 2264,
+   "sampleSize": 2629,
+   "z": -1.29,
+   "stops": 1,
+   "durationMinutes": 1150,
+   "airline": "國泰航空 / 長榮航空",
+   "outbound": {
+    "flightNo": "CX227",
+    "airline": "國泰航空",
+    "kind": "FSC",
+    "departTime": "16:10",
+    "redEye": false,
+    "price": 9568
+   },
+   "inbound": {
+    "flightNo": "BR226",
+    "airline": "長榮航空",
+    "kind": "FSC",
+    "departTime": "11:20",
+    "redEye": false,
+    "price": 11389
+   },
+   "redEye": false,
+   "lccNoBaggage": false,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": null
+    },
+    {
+     "date": "2026-11-14",
+     "price": null
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": null
+    },
+    {
+     "date": "2026-11-17",
+     "price": null
+    },
+    {
+     "date": "2026-11-18",
+     "price": null
+    },
+    {
+     "date": "2026-11-19",
+     "price": null
+    },
+    {
+     "date": "2026-11-20",
+     "price": null
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": null
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": null
+    },
+    {
+     "date": "2026-11-26",
+     "price": null
+    },
+    {
+     "date": "2026-11-27",
+     "price": null
+    },
+    {
+     "date": "2026-11-28",
+     "price": null
+    },
+    {
+     "date": "2026-11-29",
+     "price": null
+    },
+    {
+     "date": "2026-11-30",
+     "price": null
+    },
+    {
+     "date": "2026-12-01",
+     "price": null
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": null
+    },
+    {
+     "date": "2026-12-05",
+     "price": null
+    },
+    {
+     "date": "2026-12-06",
+     "price": null
+    },
+    {
+     "date": "2026-12-07",
+     "price": 21813
+    },
+    {
+     "date": "2026-12-08",
+     "price": 21422
+    },
+    {
+     "date": "2026-12-09",
+     "price": 21348
+    },
+    {
+     "date": "2026-12-10",
+     "price": 20902
+    },
+    {
+     "date": "2026-12-11",
+     "price": 20957
+    },
+    {
+     "date": "2026-12-12",
+     "price": 20957
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 24419,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-AMS-2027-04-07-14",
+   "origin": "TPE",
+   "destination": "AMS",
+   "destCity": "阿姆斯特丹",
+   "region": "歐洲",
+   "departureDate": "2027-04-07",
+   "returnDate": "2027-04-21",
+   "tripLength": 14,
+   "price": 19853,
+   "historicalMedian": 23712,
+   "historicalMean": 20615,
+   "historicalStd": 2384,
+   "sampleSize": 2584,
+   "z": -1.62,
+   "stops": 1,
+   "durationMinutes": 1128,
+   "airline": "土耳其航空 / 中華航空",
+   "outbound": {
+    "flightNo": "TK266",
+    "airline": "土耳其航空",
+    "kind": "FSC",
+    "departTime": "22:30",
+    "redEye": false,
+    "price": 9052
+   },
+   "inbound": {
+    "flightNo": "CI263",
+    "airline": "中華航空",
+    "kind": "FSC",
+    "departTime": "11:30",
+    "redEye": false,
+    "price": 10801
+   },
+   "redEye": false,
+   "lccNoBaggage": false,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": null
+    },
+    {
+     "date": "2026-11-14",
+     "price": null
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": null
+    },
+    {
+     "date": "2026-11-17",
+     "price": null
+    },
+    {
+     "date": "2026-11-18",
+     "price": null
+    },
+    {
+     "date": "2026-11-19",
+     "price": null
+    },
+    {
+     "date": "2026-11-20",
+     "price": null
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": null
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": null
+    },
+    {
+     "date": "2026-11-26",
+     "price": null
+    },
+    {
+     "date": "2026-11-27",
+     "price": null
+    },
+    {
+     "date": "2026-11-28",
+     "price": null
+    },
+    {
+     "date": "2026-11-29",
+     "price": null
+    },
+    {
+     "date": "2026-11-30",
+     "price": null
+    },
+    {
+     "date": "2026-12-01",
+     "price": null
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": null
+    },
+    {
+     "date": "2026-12-05",
+     "price": null
+    },
+    {
+     "date": "2026-12-06",
+     "price": null
+    },
+    {
+     "date": "2026-12-07",
+     "price": null
+    },
+    {
+     "date": "2026-12-08",
+     "price": 20752
+    },
+    {
+     "date": "2026-12-09",
+     "price": 20752
+    },
+    {
+     "date": "2026-12-10",
+     "price": 20662
+    },
+    {
+     "date": "2026-12-11",
+     "price": 20293
+    },
+    {
+     "date": "2026-12-12",
+     "price": 19853
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 21541,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TPE-HEL-2027-04-09-14",
+   "origin": "TPE",
+   "destination": "HEL",
+   "destCity": "赫爾辛基",
+   "region": "歐洲",
+   "departureDate": "2027-04-09",
+   "returnDate": "2027-04-23",
+   "tripLength": 14,
+   "price": 17605,
+   "historicalMedian": 20641,
+   "historicalMean": 17850,
+   "historicalStd": 2112,
+   "sampleSize": 2581,
+   "z": -1.44,
+   "stops": 1,
+   "durationMinutes": 1070,
+   "airline": "土耳其航空 / 阿聯酋航空",
+   "outbound": {
+    "flightNo": "TK301",
+    "airline": "土耳其航空",
+    "kind": "FSC",
+    "departTime": "22:30",
+    "redEye": false,
+    "price": 9399
+   },
+   "inbound": {
+    "flightNo": "EK304",
+    "airline": "阿聯酋航空",
+    "kind": "FSC",
+    "departTime": "09:10",
+    "redEye": false,
+    "price": 8206
+   },
+   "redEye": false,
+   "lccNoBaggage": false,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": null
+    },
+    {
+     "date": "2026-11-14",
+     "price": null
+    },
+    {
+     "date": "2026-11-15",
+     "price": null
+    },
+    {
+     "date": "2026-11-16",
+     "price": null
+    },
+    {
+     "date": "2026-11-17",
+     "price": null
+    },
+    {
+     "date": "2026-11-18",
+     "price": null
+    },
+    {
+     "date": "2026-11-19",
+     "price": null
+    },
+    {
+     "date": "2026-11-20",
+     "price": null
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": null
+    },
+    {
+     "date": "2026-11-23",
+     "price": null
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": null
+    },
+    {
+     "date": "2026-11-26",
+     "price": null
+    },
+    {
+     "date": "2026-11-27",
+     "price": null
+    },
+    {
+     "date": "2026-11-28",
+     "price": null
+    },
+    {
+     "date": "2026-11-29",
+     "price": null
+    },
+    {
+     "date": "2026-11-30",
+     "price": null
+    },
+    {
+     "date": "2026-12-01",
+     "price": null
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": null
+    },
+    {
+     "date": "2026-12-05",
+     "price": null
+    },
+    {
+     "date": "2026-12-06",
+     "price": null
+    },
+    {
+     "date": "2026-12-07",
+     "price": null
+    },
+    {
+     "date": "2026-12-08",
+     "price": null
+    },
+    {
+     "date": "2026-12-09",
+     "price": 18324
+    },
+    {
+     "date": "2026-12-10",
+     "price": 17989
+    },
+    {
+     "date": "2026-12-11",
+     "price": 17236
+    },
+    {
+     "date": "2026-12-12",
+     "price": 17605
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 19713,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TSA-HND-2027-03-04-7",
+   "origin": "TSA",
+   "destination": "HND",
+   "destCity": "東京羽田",
+   "region": "日本",
+   "departureDate": "2027-03-04",
+   "returnDate": "2027-03-11",
+   "tripLength": 7,
+   "price": 10895,
+   "historicalMedian": 12044,
+   "historicalMean": 11859,
+   "historicalStd": 1515,
+   "sampleSize": 53,
+   "z": -0.76,
+   "stops": 0,
+   "durationMinutes": 195,
+   "airline": "全日空 / 長榮航空",
+   "outbound": {
+    "flightNo": "NH342",
+    "airline": "全日空",
+    "kind": "FSC",
+    "departTime": "16:10",
+    "redEye": false,
+    "price": 5446
+   },
+   "inbound": {
+    "flightNo": "BR337",
+    "airline": "長榮航空",
+    "kind": "FSC",
+    "departTime": "11:30",
+    "redEye": false,
+    "price": 5449
+   },
+   "redEye": false,
+   "lccNoBaggage": false,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 12285
+    },
+    {
+     "date": "2026-11-14",
+     "price": 12285
+    },
+    {
+     "date": "2026-11-15",
+     "price": 12535
+    },
+    {
+     "date": "2026-11-16",
+     "price": null
+    },
+    {
+     "date": "2026-11-17",
+     "price": 12294
+    },
+    {
+     "date": "2026-11-18",
+     "price": 12044
+    },
+    {
+     "date": "2026-11-19",
+     "price": 12044
+    },
+    {
+     "date": "2026-11-20",
+     "price": 12044
+    },
+    {
+     "date": "2026-11-21",
+     "price": null
+    },
+    {
+     "date": "2026-11-22",
+     "price": 12044
+    },
+    {
+     "date": "2026-11-23",
+     "price": 12044
+    },
+    {
+     "date": "2026-11-24",
+     "price": 12285
+    },
+    {
+     "date": "2026-11-25",
+     "price": 12535
+    },
+    {
+     "date": "2026-11-26",
+     "price": 12535
+    },
+    {
+     "date": "2026-11-27",
+     "price": 12294
+    },
+    {
+     "date": "2026-11-28",
+     "price": 11812
+    },
+    {
+     "date": "2026-11-29",
+     "price": 11812
+    },
+    {
+     "date": "2026-11-30",
+     "price": 11571
+    },
+    {
+     "date": "2026-12-01",
+     "price": 11571
+    },
+    {
+     "date": "2026-12-02",
+     "price": 11339
+    },
+    {
+     "date": "2026-12-03",
+     "price": 11349
+    },
+    {
+     "date": "2026-12-04",
+     "price": 11339
+    },
+    {
+     "date": "2026-12-05",
+     "price": null
+    },
+    {
+     "date": "2026-12-06",
+     "price": 11571
+    },
+    {
+     "date": "2026-12-07",
+     "price": 11339
+    },
+    {
+     "date": "2026-12-08",
+     "price": 11339
+    },
+    {
+     "date": "2026-12-09",
+     "price": 11117
+    },
+    {
+     "date": "2026-12-10",
+     "price": 11571
+    },
+    {
+     "date": "2026-12-11",
+     "price": 11339
+    },
+    {
+     "date": "2026-12-12",
+     "price": 10895
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 12847,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "TSA-GMP-2027-02-15-4",
+   "origin": "TSA",
+   "destination": "GMP",
+   "destCity": "首爾金浦",
+   "region": "韓國",
+   "departureDate": "2027-02-15",
+   "returnDate": "2027-02-19",
+   "tripLength": 4,
+   "price": 9739,
+   "historicalMedian": 10876,
+   "historicalMean": 10555,
+   "historicalStd": 1196,
+   "sampleSize": 55,
+   "z": -0.95,
+   "stops": 0,
+   "durationMinutes": 155,
+   "airline": "中華航空 / 長榮航空",
+   "outbound": {
+    "flightNo": "CI375",
+    "airline": "中華航空",
+    "kind": "FSC",
+    "departTime": "13:10",
+    "redEye": false,
+    "price": 4862
+   },
+   "inbound": {
+    "flightNo": "BR374",
+    "airline": "長榮航空",
+    "kind": "FSC",
+    "departTime": "11:20",
+    "redEye": false,
+    "price": 4877
+   },
+   "redEye": false,
+   "lccNoBaggage": false,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 10137
+    },
+    {
+     "date": "2026-11-14",
+     "price": null
+    },
+    {
+     "date": "2026-11-15",
+     "price": 10551
+    },
+    {
+     "date": "2026-11-16",
+     "price": 10551
+    },
+    {
+     "date": "2026-11-17",
+     "price": 10980
+    },
+    {
+     "date": "2026-11-18",
+     "price": 10980
+    },
+    {
+     "date": "2026-11-19",
+     "price": 11205
+    },
+    {
+     "date": "2026-11-20",
+     "price": 11204
+    },
+    {
+     "date": "2026-11-21",
+     "price": 10765
+    },
+    {
+     "date": "2026-11-22",
+     "price": 10765
+    },
+    {
+     "date": "2026-11-23",
+     "price": 10980
+    },
+    {
+     "date": "2026-11-24",
+     "price": 10782
+    },
+    {
+     "date": "2026-11-25",
+     "price": 10980
+    },
+    {
+     "date": "2026-11-26",
+     "price": 10980
+    },
+    {
+     "date": "2026-11-27",
+     "price": 11204
+    },
+    {
+     "date": "2026-11-28",
+     "price": 11204
+    },
+    {
+     "date": "2026-11-29",
+     "price": 10765
+    },
+    {
+     "date": "2026-11-30",
+     "price": 11204
+    },
+    {
+     "date": "2026-12-01",
+     "price": 11204
+    },
+    {
+     "date": "2026-12-02",
+     "price": 11204
+    },
+    {
+     "date": "2026-12-03",
+     "price": 10980
+    },
+    {
+     "date": "2026-12-04",
+     "price": 10766
+    },
+    {
+     "date": "2026-12-05",
+     "price": 10551
+    },
+    {
+     "date": "2026-12-06",
+     "price": 10765
+    },
+    {
+     "date": "2026-12-07",
+     "price": 8469
+    },
+    {
+     "date": "2026-12-08",
+     "price": 8407
+    },
+    {
+     "date": "2026-12-09",
+     "price": 8269
+    },
+    {
+     "date": "2026-12-10",
+     "price": 9953
+    },
+    {
+     "date": "2026-12-11",
+     "price": 9746
+    },
+    {
+     "date": "2026-12-12",
+     "price": 9739
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 9505,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "KHH-KIX-2027-01-13-5",
+   "origin": "KHH",
+   "destination": "KIX",
+   "destCity": "大阪關西",
+   "region": "日本",
+   "departureDate": "2027-01-13",
+   "returnDate": "2027-01-18",
+   "tripLength": 5,
+   "price": 2180,
+   "historicalMedian": 4293,
+   "historicalMean": 3819,
+   "historicalStd": 648,
+   "sampleSize": 55,
+   "z": -3.26,
+   "stops": 0,
+   "durationMinutes": 175,
+   "airline": "樂桃航空",
+   "outbound": {
+    "flightNo": "MM451",
+    "airline": "樂桃航空",
+    "kind": "LCC",
+    "departTime": "01:30",
+    "redEye": true,
+    "price": 1144
+   },
+   "inbound": {
+    "flightNo": "MM452",
+    "airline": "樂桃航空",
+    "kind": "LCC",
+    "departTime": "21:50",
+    "redEye": false,
+    "price": 1036
+   },
+   "redEye": true,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 4218
+    },
+    {
+     "date": "2026-11-14",
+     "price": 4218
+    },
+    {
+     "date": "2026-11-15",
+     "price": 4402
+    },
+    {
+     "date": "2026-11-16",
+     "price": 4308
+    },
+    {
+     "date": "2026-11-17",
+     "price": null
+    },
+    {
+     "date": "2026-11-18",
+     "price": 4218
+    },
+    {
+     "date": "2026-11-19",
+     "price": 4214
+    },
+    {
+     "date": "2026-11-20",
+     "price": 4129
+    },
+    {
+     "date": "2026-11-21",
+     "price": 4213
+    },
+    {
+     "date": "2026-11-22",
+     "price": 4218
+    },
+    {
+     "date": "2026-11-23",
+     "price": 4300
+    },
+    {
+     "date": "2026-11-24",
+     "price": 4213
+    },
+    {
+     "date": "2026-11-25",
+     "price": 4298
+    },
+    {
+     "date": "2026-11-26",
+     "price": 4213
+    },
+    {
+     "date": "2026-11-27",
+     "price": 4213
+    },
+    {
+     "date": "2026-11-28",
+     "price": 4053
+    },
+    {
+     "date": "2026-11-29",
+     "price": 3969
+    },
+    {
+     "date": "2026-11-30",
+     "price": 3418
+    },
+    {
+     "date": "2026-12-01",
+     "price": 3387
+    },
+    {
+     "date": "2026-12-02",
+     "price": 3334
+    },
+    {
+     "date": "2026-12-03",
+     "price": 3418
+    },
+    {
+     "date": "2026-12-04",
+     "price": 3813
+    },
+    {
+     "date": "2026-12-05",
+     "price": 3741
+    },
+    {
+     "date": "2026-12-06",
+     "price": 3889
+    },
+    {
+     "date": "2026-12-07",
+     "price": 3967
+    },
+    {
+     "date": "2026-12-08",
+     "price": 3816
+    },
+    {
+     "date": "2026-12-09",
+     "price": 2276
+    },
+    {
+     "date": "2026-12-10",
+     "price": 2276
+    },
+    {
+     "date": "2026-12-11",
+     "price": 2196
+    },
+    {
+     "date": "2026-12-12",
+     "price": 2180
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 4782,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.408,
+     "saleFrom": "2026-12-09",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.408,
+     "saleFrom": "2026-12-09",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "KHH-KIX-2027-02-24-5",
+   "origin": "KHH",
+   "destination": "KIX",
+   "destCity": "大阪關西",
+   "region": "日本",
+   "departureDate": "2027-02-24",
+   "returnDate": "2027-03-01",
+   "tripLength": 5,
+   "price": 2841,
+   "historicalMedian": 5324,
+   "historicalMean": 5177,
+   "historicalStd": 815,
+   "sampleSize": 55,
+   "z": -3.05,
+   "stops": 0,
+   "durationMinutes": 175,
+   "airline": "樂桃航空",
+   "outbound": {
+    "flightNo": "MM451",
+    "airline": "樂桃航空",
+    "kind": "LCC",
+    "departTime": "01:30",
+    "redEye": true,
+    "price": 1099
+   },
+   "inbound": {
+    "flightNo": "MM452",
+    "airline": "樂桃航空",
+    "kind": "LCC",
+    "departTime": "21:50",
+    "redEye": false,
+    "price": 1742
+   },
+   "redEye": true,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 5655
+    },
+    {
+     "date": "2026-11-14",
+     "price": 5525
+    },
+    {
+     "date": "2026-11-15",
+     "price": 5497
+    },
+    {
+     "date": "2026-11-16",
+     "price": 5525
+    },
+    {
+     "date": "2026-11-17",
+     "price": null
+    },
+    {
+     "date": "2026-11-18",
+     "price": 5525
+    },
+    {
+     "date": "2026-11-19",
+     "price": 5525
+    },
+    {
+     "date": "2026-11-20",
+     "price": 5433
+    },
+    {
+     "date": "2026-11-21",
+     "price": 5525
+    },
+    {
+     "date": "2026-11-22",
+     "price": 5655
+    },
+    {
+     "date": "2026-11-23",
+     "price": 5401
+    },
+    {
+     "date": "2026-11-24",
+     "price": 5621
+    },
+    {
+     "date": "2026-11-25",
+     "price": 5525
+    },
+    {
+     "date": "2026-11-26",
+     "price": 5401
+    },
+    {
+     "date": "2026-11-27",
+     "price": 5497
+    },
+    {
+     "date": "2026-11-28",
+     "price": 5751
+    },
+    {
+     "date": "2026-11-29",
+     "price": 5621
+    },
+    {
+     "date": "2026-11-30",
+     "price": 5401
+    },
+    {
+     "date": "2026-12-01",
+     "price": 5401
+    },
+    {
+     "date": "2026-12-02",
+     "price": 5189
+    },
+    {
+     "date": "2026-12-03",
+     "price": 5189
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5401
+    },
+    {
+     "date": "2026-12-05",
+     "price": 5309
+    },
+    {
+     "date": "2026-12-06",
+     "price": 5281
+    },
+    {
+     "date": "2026-12-07",
+     "price": 5309
+    },
+    {
+     "date": "2026-12-08",
+     "price": 4985
+    },
+    {
+     "date": "2026-12-09",
+     "price": 2964
+    },
+    {
+     "date": "2026-12-10",
+     "price": 2982
+    },
+    {
+     "date": "2026-12-11",
+     "price": 2865
+    },
+    {
+     "date": "2026-12-12",
+     "price": 2841
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 5208,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.408,
+     "saleFrom": "2026-12-09",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.408,
+     "saleFrom": "2026-12-09",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "KHH-KIX-2027-01-28-5",
+   "origin": "KHH",
+   "destination": "KIX",
+   "destCity": "大阪關西",
+   "region": "日本",
+   "departureDate": "2027-01-28",
+   "returnDate": "2027-02-02",
+   "tripLength": 5,
+   "price": 2570,
+   "historicalMedian": 4779,
+   "historicalMean": 4498,
+   "historicalStd": 738,
+   "sampleSize": 55,
+   "z": -2.99,
+   "stops": 0,
+   "durationMinutes": 175,
+   "airline": "樂桃航空",
+   "outbound": {
+    "flightNo": "MM451",
+    "airline": "樂桃航空",
+    "kind": "LCC",
+    "departTime": "01:30",
+    "redEye": true,
+    "price": 1144
+   },
+   "inbound": {
+    "flightNo": "MM452",
+    "airline": "樂桃航空",
+    "kind": "LCC",
+    "departTime": "21:50",
+    "redEye": false,
+    "price": 1426
+   },
+   "redEye": true,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 5053
+    },
+    {
+     "date": "2026-11-14",
+     "price": 5177
+    },
+    {
+     "date": "2026-11-15",
+     "price": 5099
+    },
+    {
+     "date": "2026-11-16",
+     "price": 4855
+    },
+    {
+     "date": "2026-11-17",
+     "price": null
+    },
+    {
+     "date": "2026-11-18",
+     "price": 5023
+    },
+    {
+     "date": "2026-11-19",
+     "price": 5023
+    },
+    {
+     "date": "2026-11-20",
+     "price": 5023
+    },
+    {
+     "date": "2026-11-21",
+     "price": 4975
+    },
+    {
+     "date": "2026-11-22",
+     "price": 4818
+    },
+    {
+     "date": "2026-11-23",
+     "price": 4900
+    },
+    {
+     "date": "2026-11-24",
+     "price": 4985
+    },
+    {
+     "date": "2026-11-25",
+     "price": 5281
+    },
+    {
+     "date": "2026-11-26",
+     "price": 4790
+    },
+    {
+     "date": "2026-11-27",
+     "price": 4684
+    },
+    {
+     "date": "2026-11-28",
+     "price": 4684
+    },
+    {
+     "date": "2026-11-29",
+     "price": 4756
+    },
+    {
+     "date": "2026-11-30",
+     "price": 3256
+    },
+    {
+     "date": "2026-12-01",
+     "price": 3256
+    },
+    {
+     "date": "2026-12-02",
+     "price": 3197
+    },
+    {
+     "date": "2026-12-03",
+     "price": 3140
+    },
+    {
+     "date": "2026-12-04",
+     "price": 4790
+    },
+    {
+     "date": "2026-12-05",
+     "price": 4950
+    },
+    {
+     "date": "2026-12-06",
+     "price": 5166
+    },
+    {
+     "date": "2026-12-07",
+     "price": 5362
+    },
+    {
+     "date": "2026-12-08",
+     "price": 5262
+    },
+    {
+     "date": "2026-12-09",
+     "price": 2888
+    },
+    {
+     "date": "2026-12-10",
+     "price": 2888
+    },
+    {
+     "date": "2026-12-11",
+     "price": 2666
+    },
+    {
+     "date": "2026-12-12",
+     "price": 2570
+    }
+   ],
+   "truth": {
+    "anomalous": true,
+    "expectedPrice": 4956,
+    "outbound": {
+     "kind": "閃購促銷",
+     "discount": 0.408,
+     "saleFrom": "2026-12-09",
+     "saleTo": "2026-12-12"
+    },
+    "inbound": {
+     "kind": "閃購促銷",
+     "discount": 0.408,
+     "saleFrom": "2026-12-09",
+     "saleTo": "2026-12-12"
+    }
+   }
+  },
+  {
+   "id": "KHH-ICN-2027-02-10-7",
+   "origin": "KHH",
+   "destination": "ICN",
+   "destCity": "首爾仁川",
+   "region": "韓國",
+   "departureDate": "2027-02-10",
+   "returnDate": "2027-02-17",
+   "tripLength": 7,
+   "price": 5734,
+   "historicalMedian": 6856,
+   "historicalMean": 6664,
+   "historicalStd": 898,
+   "sampleSize": 53,
+   "z": -1.25,
+   "stops": 0,
+   "durationMinutes": 155,
+   "airline": "濟州航空 / 中華航空",
+   "outbound": {
+    "flightNo": "7C488",
+    "airline": "濟州航空",
+    "kind": "LCC",
+    "departTime": "02:00",
+    "redEye": true,
+    "price": 2050
+   },
+   "inbound": {
+    "flightNo": "CI485",
+    "airline": "中華航空",
+    "kind": "FSC",
+    "departTime": "11:10",
+    "redEye": false,
+    "price": 3684
+   },
+   "redEye": true,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 6929
+    },
+    {
+     "date": "2026-11-14",
+     "price": 7213
+    },
+    {
+     "date": "2026-11-15",
+     "price": 7106
+    },
+    {
+     "date": "2026-11-16",
+     "price": 6827
+    },
+    {
+     "date": "2026-11-17",
+     "price": 6827
+    },
+    {
+     "date": "2026-11-18",
+     "price": 6827
+    },
+    {
+     "date": "2026-11-19",
+     "price": null
+    },
+    {
+     "date": "2026-11-20",
+     "price": 6929
+    },
+    {
+     "date": "2026-11-21",
+     "price": 6760
+    },
+    {
+     "date": "2026-11-22",
+     "price": 6827
+    },
+    {
+     "date": "2026-11-23",
+     "price": 6827
+    },
+    {
+     "date": "2026-11-24",
+     "price": 6760
+    },
+    {
+     "date": "2026-11-25",
+     "price": 6658
+    },
+    {
+     "date": "2026-11-26",
+     "price": 6658
+    },
+    {
+     "date": "2026-11-27",
+     "price": 6929
+    },
+    {
+     "date": "2026-11-28",
+     "price": 6929
+    },
+    {
+     "date": "2026-11-29",
+     "price": 6906
+    },
+    {
+     "date": "2026-11-30",
+     "price": 6994
+    },
+    {
+     "date": "2026-12-01",
+     "price": 6811
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": 6658
+    },
+    {
+     "date": "2026-12-04",
+     "price": 6560
+    },
+    {
+     "date": "2026-12-05",
+     "price": 6302
+    },
+    {
+     "date": "2026-12-06",
+     "price": 6125
+    },
+    {
+     "date": "2026-12-07",
+     "price": 6212
+    },
+    {
+     "date": "2026-12-08",
+     "price": 6125
+    },
+    {
+     "date": "2026-12-09",
+     "price": null
+    },
+    {
+     "date": "2026-12-10",
+     "price": 5818
+    },
+    {
+     "date": "2026-12-11",
+     "price": 5734
+    },
+    {
+     "date": "2026-12-12",
+     "price": 5734
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 6393,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "KHH-HKG-2027-01-17-5",
+   "origin": "KHH",
+   "destination": "HKG",
+   "destCity": "香港",
+   "region": "港澳",
+   "departureDate": "2027-01-17",
+   "returnDate": "2027-01-22",
+   "tripLength": 5,
+   "price": 5091,
+   "historicalMedian": 5688,
+   "historicalMean": 5450,
+   "historicalStd": 631,
+   "sampleSize": 53,
+   "z": -0.95,
+   "stops": 0,
+   "durationMinutes": 95,
+   "airline": "國泰航空 / 香港快運",
+   "outbound": {
+    "flightNo": "CX521",
+    "airline": "國泰航空",
+    "kind": "FSC",
+    "departTime": "09:50",
+    "redEye": false,
+    "price": 3368
+   },
+   "inbound": {
+    "flightNo": "UO526",
+    "airline": "香港快運",
+    "kind": "LCC",
+    "departTime": "11:40",
+    "redEye": false,
+    "price": 1723
+   },
+   "redEye": false,
+   "lccNoBaggage": true,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 5611
+    },
+    {
+     "date": "2026-11-14",
+     "price": 5528
+    },
+    {
+     "date": "2026-11-15",
+     "price": 5311
+    },
+    {
+     "date": "2026-11-16",
+     "price": 5311
+    },
+    {
+     "date": "2026-11-17",
+     "price": 5235
+    },
+    {
+     "date": "2026-11-18",
+     "price": 5611
+    },
+    {
+     "date": "2026-11-19",
+     "price": 5558
+    },
+    {
+     "date": "2026-11-20",
+     "price": 5611
+    },
+    {
+     "date": "2026-11-21",
+     "price": 5528
+    },
+    {
+     "date": "2026-11-22",
+     "price": null
+    },
+    {
+     "date": "2026-11-23",
+     "price": 5611
+    },
+    {
+     "date": "2026-11-24",
+     "price": null
+    },
+    {
+     "date": "2026-11-25",
+     "price": 5671
+    },
+    {
+     "date": "2026-11-26",
+     "price": 5611
+    },
+    {
+     "date": "2026-11-27",
+     "price": 5754
+    },
+    {
+     "date": "2026-11-28",
+     "price": 5671
+    },
+    {
+     "date": "2026-11-29",
+     "price": null
+    },
+    {
+     "date": "2026-11-30",
+     "price": 4616
+    },
+    {
+     "date": "2026-12-01",
+     "price": 4616
+    },
+    {
+     "date": "2026-12-02",
+     "price": 4759
+    },
+    {
+     "date": "2026-12-03",
+     "price": 5839
+    },
+    {
+     "date": "2026-12-04",
+     "price": 5754
+    },
+    {
+     "date": "2026-12-05",
+     "price": 5592
+    },
+    {
+     "date": "2026-12-06",
+     "price": 5671
+    },
+    {
+     "date": "2026-12-07",
+     "price": 5592
+    },
+    {
+     "date": "2026-12-08",
+     "price": 5516
+    },
+    {
+     "date": "2026-12-09",
+     "price": 5516
+    },
+    {
+     "date": "2026-12-10",
+     "price": 5373
+    },
+    {
+     "date": "2026-12-11",
+     "price": 5235
+    },
+    {
+     "date": "2026-12-12",
+     "price": 5091
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 5211,
+    "outbound": null,
+    "inbound": null
+   }
+  },
+  {
+   "id": "KHH-BKK-2027-01-05-9",
+   "origin": "KHH",
+   "destination": "BKK",
+   "destCity": "曼谷蘇凡納布",
+   "region": "東南亞",
+   "departureDate": "2027-01-05",
+   "returnDate": "2027-01-14",
+   "tripLength": 9,
+   "price": 7842,
+   "historicalMedian": 8834,
+   "historicalMean": 8389,
+   "historicalStd": 950,
+   "sampleSize": 52,
+   "z": -1.04,
+   "stops": 0,
+   "durationMinutes": 230,
+   "airline": "中華航空",
+   "outbound": {
+    "flightNo": "CI558",
+    "airline": "中華航空",
+    "kind": "FSC",
+    "departTime": "08:30",
+    "redEye": false,
+    "price": 3994
+   },
+   "inbound": {
+    "flightNo": "CI559",
+    "airline": "中華航空",
+    "kind": "FSC",
+    "departTime": "13:40",
+    "redEye": false,
+    "price": 3848
+   },
+   "redEye": false,
+   "lccNoBaggage": false,
+   "remoteAirport": false,
+   "checkedAt": "2026-12-12T01:00:00Z",
+   "priceHistory": [
+    {
+     "date": "2026-11-13",
+     "price": 8496
+    },
+    {
+     "date": "2026-11-14",
+     "price": null
+    },
+    {
+     "date": "2026-11-15",
+     "price": 8496
+    },
+    {
+     "date": "2026-11-16",
+     "price": 8496
+    },
+    {
+     "date": "2026-11-17",
+     "price": 8326
+    },
+    {
+     "date": "2026-11-18",
+     "price": 8333
+    },
+    {
+     "date": "2026-11-19",
+     "price": 8496
+    },
+    {
+     "date": "2026-11-20",
+     "price": 8496
+    },
+    {
+     "date": "2026-11-21",
+     "price": 8666
+    },
+    {
+     "date": "2026-11-22",
+     "price": 8666
+    },
+    {
+     "date": "2026-11-23",
+     "price": 8842
+    },
+    {
+     "date": "2026-11-24",
+     "price": 8672
+    },
+    {
+     "date": "2026-11-25",
+     "price": 8842
+    },
+    {
+     "date": "2026-11-26",
+     "price": 8672
+    },
+    {
+     "date": "2026-11-27",
+     "price": 8666
+    },
+    {
+     "date": "2026-11-28",
+     "price": 8842
+    },
+    {
+     "date": "2026-11-29",
+     "price": 8496
+    },
+    {
+     "date": "2026-11-30",
+     "price": 8496
+    },
+    {
+     "date": "2026-12-01",
+     "price": 8496
+    },
+    {
+     "date": "2026-12-02",
+     "price": null
+    },
+    {
+     "date": "2026-12-03",
+     "price": null
+    },
+    {
+     "date": "2026-12-04",
+     "price": 8163
+    },
+    {
+     "date": "2026-12-05",
+     "price": 8006
+    },
+    {
+     "date": "2026-12-06",
+     "price": 7842
+    },
+    {
+     "date": "2026-12-07",
+     "price": 7842
+    },
+    {
+     "date": "2026-12-08",
+     "price": 7692
+    },
+    {
+     "date": "2026-12-09",
+     "price": 7842
+    },
+    {
+     "date": "2026-12-10",
+     "price": null
+    },
+    {
+     "date": "2026-12-11",
+     "price": 7842
+    },
+    {
+     "date": "2026-12-12",
+     "price": 7842
+    }
+   ],
+   "truth": {
+    "anomalous": false,
+    "expectedPrice": 8902,
+    "outbound": null,
+    "inbound": null
+   }
+  }
+ ]
+}

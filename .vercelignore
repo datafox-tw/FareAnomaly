@@ -1,0 +1,12 @@
+# 部署到 Vercel 時不上傳的檔案。金鑰一律在 Vercel 專案設定的 Environment Variables 裡設。
+.env
+.env.*
+!.env.example
+node_modules
+.next
+scripts/probe-output
+data/alerts
+__pycache__
+*.pyc
+# 根目錄的個人／小組文件（網站用不到）
+/*.pdf
